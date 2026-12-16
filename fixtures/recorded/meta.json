@@ -1,0 +1,8 @@
+{
+  "recordedAt": "2026-12-16T00:57:21.393Z",
+  "source": "api.github.com, fine-grained public read-only token, read-only",
+  "idea": "A local-first memory layer for coding agents that stores facts in SQLite and lets the agent recall them through an MCP server.",
+  "requests": 49,
+  "status": "completed",
+  "error": null
+}
