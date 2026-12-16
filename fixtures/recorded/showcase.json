@@ -1,0 +1,461 @@
+{
+  "runId": "run_610a85705f104702",
+  "recordedAt": "2026-12-16T03:49:36.035Z",
+  "idea": "a ui repository to make non AI slop",
+  "mode": "live",
+  "strategy": "semantic:deepseek-flash",
+  "usage": {
+    "githubRequests": 74,
+    "modelCalls": 17,
+    "estimatedModelTokens": 32986,
+    "reportedModelTokens": 54661
+  },
+  "capabilities": [
+    {
+      "letter": "A",
+      "capability": "Distinctive UI component library",
+      "intent": "Provide ready-made interface components with an opinionated, non-generic visual character so an app does not look like default AI-generated shadcn/Tailwind output.",
+      "parts": 4
+    },
+    {
+      "letter": "B",
+      "capability": "Headless accessible primitives",
+      "intent": "Supply unstyled, accessible primitive components so the builder can apply their own look without fighting a default theme.",
+      "parts": 4
+    },
+    {
+      "letter": "C",
+      "capability": "Design token theming",
+      "intent": "Allow deep customization of colors, spacing, radius and type scales via design tokens so each project gets a unique visual identity.",
+      "parts": 3
+    },
+    {
+      "letter": "D",
+      "capability": "Motion and interaction polish",
+      "intent": "Add tasteful micro-interactions, transitions and animation utilities that make interfaces feel crafted rather than static and templated.",
+      "parts": 5
+    }
+  ],
+  "parts": [
+    {
+      "no": "A-1",
+      "capability": "Distinctive UI component library",
+      "repo": "MrRyzen/villain-ui",
+      "owner": "MrRyzen",
+      "plain": "A ready-made set of website building blocks such as buttons and menus, all styled to look dark, glossy and villain-like. Using it would give your app a striking, consistent look instead of the usual plain template appearance.",
+      "fit": "strong",
+      "fitReason": "It is an opinionated component library with a stated non-generic aesthetic (luxury dark theme) and real reusable components, which is exactly what the intent asks for.",
+      "license": "MIT",
+      "useMode": "adapt",
+      "via": "search",
+      "lineage": [
+        "Search \"distinctive ui components\" returned MrRyzen/villain-ui",
+        "Read src/components/buttons/Button.svelte at 5804528"
+      ],
+      "stars": 0,
+      "pushedAt": "2026-07-30T12:14:51Z",
+      "createdAt": null,
+      "evidence": {
+        "path": "src/components/buttons/Button.svelte",
+        "sha": "58045283161955357daa7559c2bdca0b17fc34a7",
+        "url": "https://github.com/MrRyzen/villain-ui/blob/58045283161955357daa7559c2bdca0b17fc34a7/src/components/buttons/Button.svelte#L1-L24",
+        "lineStart": 1,
+        "excerpt": "<script lang=\"ts\">\n  import { variantClasses, sizeClasses, disabledClasses } from './buttonClasses';\n\n  export interface Props {\n    variant?: 'primary' | 'secondary' | 'ghost' | 'danger';\n    size?: 'sm' | 'md' | 'lg';\n    disabled?: boolean;\n    type?: 'button' | 'submit' | 'reset';\n    onclick?: (event: MouseEvent) => void;\n    iconBefore?: import('svelte').Snippet;\n    iconAfter?: import('svelte').Snippet;\n    children?: import('svelte').Snippet;\n    class?: string;\n  }"
+      }
+    },
+    {
+      "no": "A-2",
+      "capability": "Distinctive UI component library",
+      "repo": "lumm-c/pixie-ui",
+      "owner": "lumm-c",
+      "plain": "A collection of cheerful, rounded, cartoon-like pieces for building apps, such as puffy buttons, all controlled from one shared style setting. Using it would make your product feel playful and hand-crafted rather than like a standard off-the-shelf template.",
+      "fit": "strong",
+      "fitReason": "It is a themed React component library explicitly aimed at a cute, distinctive look, so it directly serves the goal of avoiding generic default styling.",
+      "license": null,
+      "useMode": "study",
+      "via": "search",
+      "lineage": [
+        "Search \"distinctive ui components\" returned lumm-c/pixie-ui",
+        "Read src/components/buttons/PuffButton.jsx at b61d713"
+      ],
+      "stars": 0,
+      "pushedAt": "2024-09-01T15:18:03Z",
+      "createdAt": null,
+      "evidence": {
+        "path": "src/components/buttons/PuffButton.jsx",
+        "sha": "b61d7132329373b2778b2a210d658f698102b80c",
+        "url": "https://github.com/lumm-c/pixie-ui/blob/b61d7132329373b2778b2a210d658f698102b80c/src/components/buttons/PuffButton.jsx#L1-L24",
+        "lineStart": 1,
+        "excerpt": "// src/components/PuffButton.jsx\nimport React from 'react';\nimport PropTypes from 'prop-types';\nimport styles from './PuffButton.module.css';\nimport { useTheme } from '@/utils/ThemeProvider';\n\nconst PuffButton = ({\n    children,\n    state = 'normal',\n    onClick = () => { },\n    disabled = false,\n    ...props\n}) => {\n    const { fontFamily, fontWeight, colors } = useTheme();  // Get font and weight from the theme"
+      }
+    },
+    {
+      "no": "A-3",
+      "capability": "Distinctive UI component library",
+      "repo": "DavidHDev/canvas-ui",
+      "owner": "DavidHDev",
+      "plain": "This project gives you eye-catching animated visual effects that can sit behind or on top of normal web content. It would make parts of your app look memorable, but it doesn't supply a full set of everyday controls like buttons and forms.",
+      "fit": "partial",
+      "fitReason": "It offers distinctive visual effects (WebGL/WebGPU layered over real HTML) rather than a general set of themed UI controls, and the excerpt shows only renderer feature detection, so it is a useful ingredient for visual distinctiveness but not a full component library.",
+      "license": null,
+      "useMode": "study",
+      "via": "search",
+      "lineage": [
+        "Search \"creative react components\" returned DavidHDev/canvas-ui",
+        "Read src/components/docs/live-renderer.ts at 004b833"
+      ],
+      "stars": 5936,
+      "pushedAt": "2026-12-02T11:34:59Z",
+      "createdAt": null,
+      "evidence": {
+        "path": "src/components/docs/live-renderer.ts",
+        "sha": "004b8332a4cc63b49a0d56c62a5f34e1245c75ee",
+        "url": "https://github.com/DavidHDev/canvas-ui/blob/004b8332a4cc63b49a0d56c62a5f34e1245c75ee/src/components/docs/live-renderer.ts#L1-L16",
+        "lineStart": 1,
+        "excerpt": "\"use client\";\n\nimport { useRenderer, type RendererId } from \"@/components/docs/renderer\";\n\nexport function useLiveRenderer(): RendererId {\n  const [renderer] = useRenderer(true);\n  if (\n    renderer === \"webgpu\" &&\n    typeof navigator !== \"undefined\" &&\n    !navigator.gpu\n  ) {\n    return \"webgl\";\n  }\n  return renderer;"
+      }
+    },
+    {
+      "no": "A-4",
+      "capability": "Distinctive UI component library",
+      "repo": "krutikkkkkkkkk/creative-ui",
+      "owner": "krutikkkkkkkkk",
+      "plain": "This is a bundle of design recipes and a few components that you add to an existing website project; the part shown generates written design guidance about what to do and avoid. It could help your team choose a bolder visual direction, though the actual good-looking controls are only part of what it offers.",
+      "fit": "partial",
+      "fitReason": "The visible code produces design-guidance documents rather than styled interface components, so it helps steer toward a distinctive look but does not itself ship the themed components the intent is about.",
+      "license": "MIT",
+      "useMode": "adapt",
+      "via": "search",
+      "lineage": [
+        "Search \"creative react components\" returned krutikkkkkkkkk/creative-ui",
+        "Read cards/direction-card/main.ts at 40605f9"
+      ],
+      "stars": 37,
+      "pushedAt": "2026-11-30T15:23:57Z",
+      "createdAt": null,
+      "evidence": {
+        "path": "cards/direction-card/main.ts",
+        "sha": "40605f97220d5d506c79245f17b62386bfb95da5",
+        "url": "https://github.com/krutikkkkkkkkk/creative-ui/blob/40605f97220d5d506c79245f17b62386bfb95da5/cards/direction-card/main.ts#L151-L174",
+        "lineStart": 151,
+        "excerpt": "          \"section\",\n          {},\n          h(\n            \"div\",\n            { class: \"columns\" },\n            d.do.length ? h(\"div\", { class: \"do\" }, sectionHead(\"Do\"), bullets(d.do)) : null,\n            d.dont.length ? h(\"div\", { class: \"dont\" }, sectionHead(\"Don't\"), bullets(d.dont)) : null,\n          ),\n        ),\n      ),\n    )\n  }\n\n  if (d.components?.length) {"
+      }
+    },
+    {
+      "no": "B-1",
+      "capability": "Headless accessible primitives",
+      "repo": "tailwindlabs/headlessui",
+      "owner": "tailwindlabs",
+      "plain": "This is a well-known collection of interface pieces that come with no visual styling, just the accessibility and interaction logic, so you can apply your own design without fighting built-in looks.",
+      "fit": "strong",
+      "fitReason": "Directly serves the intent and is a well-known reference implementation; the excerpt confirms primitives that handle interaction and accessibility while remaining unstyled.",
+      "license": "MIT",
+      "useMode": "install",
+      "via": "search",
+      "lineage": [
+        "Search \"unstyled accessible components\" returned tailwindlabs/headlessui",
+        "Read packages/@headlessui-react/src/components/button/button.tsx at eea57cf"
+      ],
+      "stars": 28866,
+      "pushedAt": "2026-04-13T16:12:31Z",
+      "createdAt": null,
+      "evidence": {
+        "path": "packages/@headlessui-react/src/components/button/button.tsx",
+        "sha": "eea57cf46fd6767ed1059012f7073b88eb159fba",
+        "url": "https://github.com/tailwindlabs/headlessui/blob/eea57cf46fd6767ed1059012f7073b88eb159fba/packages/%40headlessui-react/src/components/button/button.tsx#L1-L24",
+        "lineStart": 1,
+        "excerpt": "'use client'\n\nimport { useFocusRing } from '@react-aria/focus'\nimport { useHover } from '@react-aria/interactions'\nimport { type ElementType, type Ref } from 'react'\nimport { useActivePress } from '../../hooks/use-active-press'\nimport { useSlot } from '../../hooks/use-slot'\nimport { useDisabled } from '../../internal/disabled'\nimport type { Props } from '../../types'\nimport {\n  forwardRefWithAs,\n  mergeProps,\n  useRender,\n  type HasDisplayName,"
+      }
+    },
+    {
+      "no": "B-2",
+      "capability": "Headless accessible primitives",
+      "repo": "chakra-ui/ark",
+      "owner": "chakra-ui",
+      "plain": "This project gives you the working parts of common interface widgets, like expandable sections, with all the accessibility built in but no visual design, so your team can style them however you like and reuse them across different web frameworks.",
+      "fit": "strong",
+      "fitReason": "Directly serves the intent and adds framework flexibility; the excerpt shows actual headless primitives wrapping behavior and accessibility logic without styling.",
+      "license": "MIT",
+      "useMode": "install",
+      "via": "search",
+      "lineage": [
+        "Search \"headless ui primitives\" returned chakra-ui/ark",
+        "Read packages/react/src/components/accordion/accordion-root.tsx at 987062b"
+      ],
+      "stars": 5516,
+      "pushedAt": "2026-12-15T22:30:29Z",
+      "createdAt": null,
+      "evidence": {
+        "path": "packages/react/src/components/accordion/accordion-root.tsx",
+        "sha": "987062be4dd26217071c7e070f7ac66435a44a2e",
+        "url": "https://github.com/chakra-ui/ark/blob/987062be4dd26217071c7e070f7ac66435a44a2e/packages/react/src/components/accordion/accordion-root.tsx#L1-L24",
+        "lineStart": 1,
+        "excerpt": "'use client'\n\nimport { mergeProps } from '@zag-js/react'\nimport { forwardRef } from 'react'\nimport type { Assign } from '../../types.ts'\nimport { createSplitProps } from '../../utils/create-split-props.ts'\nimport {\n  type RenderStrategyProps,\n  RenderStrategyPropsProvider,\n  splitRenderStrategyProps,\n} from '../../utils/render-strategy.ts'\nimport { type HTMLProps, type PolymorphicProps, ark } from '../factory.ts'\nimport { type UseAccordionProps, useAccordion } from './use-accordion.ts'\nimport { AccordionProvider } from './use-accordion-context.ts'"
+      }
+    },
+    {
+      "no": "B-3",
+      "capability": "Headless accessible primitives",
+      "repo": "mui/base-ui",
+      "owner": "mui",
+      "plain": "This is a set of ready-made interface building blocks that handle accessibility and behavior but come with no visual styling at all, so you can make them look exactly how you want for your product.",
+      "fit": "strong",
+      "fitReason": "Directly matches the intent: unstyled, accessible components from an established team, positioned explicitly as a no-theme foundation for custom design systems.",
+      "license": "MIT",
+      "useMode": "install",
+      "via": "search",
+      "lineage": [
+        "Search \"unstyled accessible components\" returned mui/base-ui",
+        "Read README.md at f4b2a21"
+      ],
+      "stars": 11656,
+      "pushedAt": "2026-12-16T00:33:20Z",
+      "createdAt": null,
+      "evidence": {
+        "path": "README.md",
+        "sha": "f4b2a21c6fd872ac9577b124934d8bd27ea7894c",
+        "url": "https://github.com/mui/base-ui/blob/f4b2a21c6fd872ac9577b124934d8bd27ea7894c/README.md#L1-L24",
+        "lineStart": 1,
+        "excerpt": "# Base UI\n\nFrom the creators of Radix, Floating UI, and Material UI, Base UI is an unstyled UI component library for building accessible user interfaces.\n\n---\n\n## Documentation\n\nTo get started, check out the [Base UI documentation](https://base-ui.com/react/overview/quick-start).\n\n## Contributing\n\nRead our [contributing guide](/CONTRIBUTING.md) to learn about our development process, how to propose bug fixes and improvements, and how to build and test your changes.\n"
+      }
+    },
+    {
+      "no": "B-4",
+      "capability": "Headless accessible primitives",
+      "repo": "unovue/reka-ui",
+      "owner": "unovue",
+      "plain": "This is a toolkit of ready-made interface components for websites built with a popular framework, where all the behavior and accessibility are handled but the look is left entirely to you.",
+      "fit": "strong",
+      "fitReason": "Matches the intent squarely for Vue-based products: headless, accessible primitives that let the builder own the appearance.",
+      "license": "MIT",
+      "useMode": "install",
+      "via": "search",
+      "lineage": [
+        "Search \"headless ui primitives\" returned unovue/reka-ui",
+        "Read CLAUDE.md at bd582a1"
+      ],
+      "stars": 7011,
+      "pushedAt": "2026-12-15T23:57:42Z",
+      "createdAt": null,
+      "evidence": {
+        "path": "CLAUDE.md",
+        "sha": "bd582a15a1fad67df6ee46204e3a47aa23cfba99",
+        "url": "https://github.com/unovue/reka-ui/blob/bd582a15a1fad67df6ee46204e3a47aa23cfba99/CLAUDE.md#L1-L24",
+        "lineStart": 1,
+        "excerpt": "# reka-ui — agent notes\n\nVue 3 headless component library. pnpm monorepo. Node ≥ 22, pnpm 12.\n\n## Commands (from repo root)\n- Install: `pnpm i`\n- Test (one-shot): `pnpm --filter reka-ui exec vitest run [path]`  (`pnpm test` = watch mode — avoid in automation)\n- Browser tests (real Chromium, `*.browser.test.ts`): `pnpm test:browser` (first run: `pnpm --filter reka-ui exec playwright install chromium`)\n- Coverage: `pnpm --filter reka-ui test:coverage`\n- Type-check: `pnpm --filter reka-ui type-check`\n- Lint: `pnpm lint` (fix: `pnpm lint:fix`)\n- Build: `pnpm --filter reka-ui build` (vue-tsc + tsdown)\n- Published package check (publint, attw, Node load of every `exports` entry, consumer type-check): `pnpm build && pnpm package:check`\n- Regenerate API docs after changing public props/emits/slots: `pnpm docs:gen`"
+      }
+    },
+    {
+      "no": "C-1",
+      "capability": "Design token theming",
+      "repo": "danieldev23/fluent-blue",
+      "owner": "danieldev23",
+      "plain": "A ready-made set of interface components for desktop apps that lets each project plug in its own colours, rounded corners and text sizes, so every product can get a distinct look without rebuilding the interface.",
+      "fit": "strong",
+      "fitReason": "It is a token-driven UI system whose theming API accepts arbitrary colour and radius tokens plus a font scale, which is exactly the kind of deep per-project visual customization the intent asks for.",
+      "license": "MIT",
+      "useMode": "install",
+      "via": "search",
+      "lineage": [
+        "Search \"design tokens theming\" returned danieldev23/fluent-blue",
+        "Read README.md at bf296cb"
+      ],
+      "stars": 101,
+      "pushedAt": "2026-11-04T13:00:45Z",
+      "createdAt": null,
+      "evidence": {
+        "path": "README.md",
+        "sha": "bf296cb2937b2d942cddbc53bacfe9d648e20b0a",
+        "url": "https://github.com/danieldev23/fluent-blue/blob/bf296cb2937b2d942cddbc53bacfe9d648e20b0a/README.md#L229-L252",
+        "lineStart": 229,
+        "excerpt": "from fluent_blue import ThemeManager, configure\n\nThemeManager.set_theme(\"dark\")\nThemeManager.toggle()                                   # light <-> dark\nThemeManager.theme_changed.connect(lambda name: print(\"now\", name))\n\nThemeManager.register_theme(\"ocean\", {\n    \"base\": \"dark\",\n    \"colors\": {\"primary\": \"#0EA5E9\", \"background\": \"#06121C\", \"surface\": \"#0B1A27\", \"text_primary\": \"#E6F4FF\"},\n    \"tokens\": {\"radius\": {\"md\": 8, \"lg\": 12}},\n})\nconfigure(font_scale=1.15, animations=False)            # scalable type, reduced motion\n```\n"
+      }
+    },
+    {
+      "no": "C-2",
+      "capability": "Design token theming",
+      "repo": "nl-design-system/themes",
+      "owner": "nl-design-system",
+      "plain": "A library of pre-made colour and style themes for organisations, produced from shared design tokens — useful as ready themes or as a model for how to turn tokens into themes, but not a customisation toolkit for your own project.",
+      "fit": "partial",
+      "fitReason": "It shows a working token-to-theme build pipeline, but it is a published collection of predefined organisational themes rather than a tool for freely customising any project's tokens.",
+      "license": "EUPL-1.2",
+      "useMode": "study",
+      "via": "search",
+      "lineage": [
+        "Search \"design tokens theming\" returned nl-design-system/themes",
+        "Read packages/basis-design-tokens/style-dictionary.config.mjs at 05c0592"
+      ],
+      "stars": 13,
+      "pushedAt": "2026-12-15T16:54:42Z",
+      "createdAt": null,
+      "evidence": {
+        "path": "packages/basis-design-tokens/style-dictionary.config.mjs",
+        "sha": "05c059269690bee0ed238367e3f786f6db4f4712",
+        "url": "https://github.com/nl-design-system/themes/blob/05c059269690bee0ed238367e3f786f6db4f4712/packages/basis-design-tokens/style-dictionary.config.mjs#L1-L24",
+        "lineStart": 1,
+        "excerpt": "import { register } from '@tokens-studio/sd-transforms';\nimport StyleDictionary from 'style-dictionary';\nimport { typeDtcgDelegate } from 'style-dictionary/utils';\nimport { propertyFormatterHooksConfig } from './src/css-property-formatter.mjs';\n\nconst build = async () => {\n  StyleDictionary.registerPreprocessor({\n    name: 'dtcg-delegate',\n    preprocessor: typeDtcgDelegate,\n  });\n\n  register(StyleDictionary, {\n    excludeParentKeys: true,\n  });"
+      }
+    },
+    {
+      "no": "C-3",
+      "capability": "Design token theming",
+      "repo": "system-ui/theme-specification",
+      "owner": "system-ui",
+      "plain": "This is a shared blueprint for describing a product's colours, spacing and text sizes in one place, so different projects can each define their own look — but it gives you the rules, not the working software.",
+      "fit": "partial",
+      "fitReason": "It directly addresses the concept of design tokens and theme objects, but it is only a written specification with no implementation, so a team would still need to build the actual theming machinery.",
+      "license": null,
+      "useMode": "study",
+      "via": "search",
+      "lineage": [
+        "Search \"design tokens theming\" returned system-ui/theme-specification",
+        "Read README.md at 05fbbc7"
+      ],
+      "stars": 551,
+      "pushedAt": "2024-02-15T03:43:22Z",
+      "createdAt": null,
+      "evidence": {
+        "path": "README.md",
+        "sha": "05fbbc7b6290492d9b6449920c4b05b8fe349e19",
+        "url": "https://github.com/system-ui/theme-specification/blob/05fbbc7b6290492d9b6449920c4b05b8fe349e19/README.md#L1-L24",
+        "lineStart": 1,
+        "excerpt": "\n# System UI Theme Specification\n\nhttps://system-ui.com\n\n> This specification is a work-in-progress. Please see the related [issue][] for more.\n\n[issue]: https://github.com/system-ui/theme-specification/issues/1\n\nThe theme object is intended to be a general purpose format for storing design system style values, scales, and/or design tokens.\nThe object itself is not coupled to any particular library's implementation and can be used\nin places where sharing common style values in multiple parts of a code base is desirable.\n\n## Scale Objects"
+      }
+    },
+    {
+      "no": "D-1",
+      "capability": "Motion and interaction polish",
+      "repo": "ibelick/motion-primitives",
+      "owner": "ibelick",
+      "plain": "This is a set of ready-made animated interface pieces. It would let you add smooth, springy hover effects like a sliding highlight behind tabs without building the animation yourself.",
+      "fit": "strong",
+      "fitReason": "Directly supplies reusable animated UI primitives; the excerpt shows a hover-driven, spring-physics micro-interaction for tabs rather than static styling.",
+      "license": "MIT",
+      "useMode": "install",
+      "via": "search",
+      "lineage": [
+        "Search \"ui motion primitives\" returned ibelick/motion-primitives",
+        "Read app/docs/animated-background/animated-tabs-hover.tsx at 120f64f"
+      ],
+      "stars": 7213,
+      "pushedAt": "2026-09-28T13:32:11Z",
+      "createdAt": null,
+      "evidence": {
+        "path": "app/docs/animated-background/animated-tabs-hover.tsx",
+        "sha": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+        "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-background/animated-tabs-hover.tsx#L1-L24",
+        "lineStart": 1,
+        "excerpt": "import { AnimatedBackground } from '@/components/core/animated-background';\n\nexport function AnimatedTabsHover() {\n  const TABS = ['Home', 'About', 'Services', 'Contact'];\n\n  return (\n    <div className='flex flex-row'>\n      <AnimatedBackground\n        defaultValue={TABS[0]}\n        className='rounded-lg bg-zinc-100 dark:bg-zinc-800'\n        transition={{\n          type: 'spring',\n          bounce: 0.2,\n          duration: 0.3,"
+      }
+    },
+    {
+      "no": "D-2",
+      "capability": "Motion and interaction polish",
+      "repo": "ibelick/animation",
+      "owner": "ibelick",
+      "plain": "This is a collection of copy-and-paste animations for web interfaces. It would let you make elements flip, bounce or swing in as they appear, giving your product a more crafted feel without writing animation code.",
+      "fit": "strong",
+      "fitReason": "Provides a ready-made library of entrance and attention animations that can be dropped into an interface for polish, matching the intent directly.",
+      "license": null,
+      "useMode": "study",
+      "via": "graph",
+      "lineage": [
+        "Search reached ibelick/motion-primitives",
+        "ibelick contributed to ibelick/motion-primitives",
+        "ibelick owns ibelick/animation",
+        "Read components/app/animations.tsx at 6ebf171"
+      ],
+      "stars": 218,
+      "pushedAt": "2023-10-05T18:01:47Z",
+      "createdAt": null,
+      "evidence": {
+        "path": "components/app/animations.tsx",
+        "sha": "6ebf1716b3b9e36ec6052796618e34bc7706cd52",
+        "url": "https://github.com/ibelick/animation/blob/6ebf1716b3b9e36ec6052796618e34bc7706cd52/components/app/animations.tsx#L163-L186",
+        "lineStart": 163,
+        "excerpt": ");\nexport const FlipX = withAnimation(ContainerAnimation, 'animate-flip-x');\nexport const FlipY = withAnimation(ContainerAnimation, 'animate-flip-y');\nexport const FlipInX = withAnimation(ContainerAnimation, 'animate-flip-in-x');\nexport const FlipInY = withAnimation(ContainerAnimation, 'animate-flip-in-y');\nexport const FlipOutX = withAnimation(ContainerAnimation, 'animate-flip-out-x');\nexport const FlipOutY = withAnimation(ContainerAnimation, 'animate-flip-out-y');\nexport const Bounce = withAnimation(ContainerAnimation, 'animate-bounce');\nexport const Swing = withAnimation(ContainerAnimation, 'animate-swing');\nexport const Wobble = withAnimation(ContainerAnimation, 'animate-wobble');\nexport const Pulse = withAnimation(ContainerAnimation, 'animate-pulse');\nexport const Shake = withAnimation(ContainerAnimation, 'animate-shake');\nexport const Tada = withAnimation(ContainerAnimation, 'animate-tada');\nexport const Jump = withAnimation(ContainerAnimation, 'animate-jump');"
+      }
+    },
+    {
+      "no": "D-3",
+      "capability": "Motion and interaction polish",
+      "repo": "Sardar1208/react-native-micro-interactions",
+      "owner": "Sardar1208",
+      "plain": "This is a library of small, subtle animations for mobile apps. It would let you add tactile feedback like a click pulse, a pop-in, a shake or a sliding text reveal with a single choice from a menu of effects.",
+      "fit": "strong",
+      "fitReason": "Explicitly targets subtle micro-interactions with a catalog of ready-made animation presets, which is exactly the intent.",
+      "license": "MIT",
+      "useMode": "adapt",
+      "via": "search",
+      "lineage": [
+        "Search \"micro interaction animations\" returned Sardar1208/react-native-micro-interactions",
+        "Read src/hooks/useAnimation.tsx at d07eb22"
+      ],
+      "stars": 44,
+      "pushedAt": "2025-07-08T13:23:22Z",
+      "createdAt": null,
+      "evidence": {
+        "path": "src/hooks/useAnimation.tsx",
+        "sha": "d07eb22ccd1eee53b96762f35b815e9851336d17",
+        "url": "https://github.com/Sardar1208/react-native-micro-interactions/blob/d07eb22ccd1eee53b96762f35b815e9851336d17/src/hooks/useAnimation.tsx#L1-L24",
+        "lineStart": 1,
+        "excerpt": "import { buzz } from \"../animations/buzz\";\nimport { click } from \"../animations/click\";\nimport { dropIn } from \"../animations/drop_in\";\nimport { popIn } from \"../animations/pop_in\";\nimport { textSlideHorizontal } from \"../animations/text_slide_horizontal\";\nimport { textSlideVertical } from \"../animations/text_slide_vertical\";\nimport { useConfig } from \"../provider/MintProvider\";\nimport type { AnimationOptions, AnimationType, BuzzAnimOptions, ClickAnimOptions, DropInAnimOptions, PopInAnimOptions, TextSlideAnimOptions } from \"../types/animations\";\n\n\nexport const useAnimation = (type: AnimationType, options?: AnimationOptions) => {\n    const mintConfig = useConfig()\n    switch (type) {\n        case 'click':"
+      }
+    },
+    {
+      "no": "D-4",
+      "capability": "Motion and interaction polish",
+      "repo": "ibelick/ui-snippets",
+      "owner": "ibelick",
+      "plain": "This is a set of visual effects for web interfaces, including a card that tilts as the pointer moves over it. For your idea it would show how to add small, satisfying reactions to mouse movement that make screens feel alive.",
+      "fit": "strong",
+      "fitReason": "Demonstrates a crafted, pointer-reactive micro-interaction that makes a static card feel tactile.",
+      "license": null,
+      "useMode": "study",
+      "via": "graph",
+      "lineage": [
+        "Search reached ibelick/motion-primitives",
+        "ibelick contributed to ibelick/motion-primitives",
+        "ibelick owns ibelick/ui-snippets",
+        "Read components/lab/card/CardTilt.tsx at 3c66829"
+      ],
+      "stars": 554,
+      "pushedAt": "2024-07-31T22:18:22Z",
+      "createdAt": null,
+      "evidence": {
+        "path": "components/lab/card/CardTilt.tsx",
+        "sha": "3c668290811702aca80f0b3cdcd843b85095ca91",
+        "url": "https://github.com/ibelick/ui-snippets/blob/3c668290811702aca80f0b3cdcd843b85095ca91/components/lab/card/CardTilt.tsx#L1-L24",
+        "lineStart": 1,
+        "excerpt": "'use client';\nimport { useState, MouseEvent, useCallback } from 'react';\n\nfunction throttle<T extends (...args: any[]) => any>(\n  func: T,\n  delay: number\n): (...args: Parameters<T>) => void {\n  let lastCall = 0;\n  return (...args: Parameters<T>) => {\n    const now = new Date().getTime();\n    if (now - lastCall < delay) {\n      return;\n    }\n    lastCall = now;"
+      }
+    },
+    {
+      "no": "D-5",
+      "capability": "Motion and interaction polish",
+      "repo": "reactjs/react-transition-group",
+      "owner": "reactjs",
+      "plain": "This is a widely used helper for making elements fade or move in and out smoothly when they appear or disappear. For your idea it is plumbing you could build polished reveal animations on top of, not a set of ready-made effects.",
+      "fit": "partial",
+      "fitReason": "It is a general-purpose transition utility for mounting and unmounting elements; it enables polish but leaves the actual micro-interaction design to your own CSS.",
+      "license": null,
+      "useMode": "study",
+      "via": "search",
+      "lineage": [
+        "Search \"react animation components\" returned reactjs/react-transition-group",
+        "Read src/CSSTransition.js at 2989b5b"
+      ],
+      "stars": 10206,
+      "pushedAt": "2026-03-05T03:43:36Z",
+      "createdAt": null,
+      "evidence": {
+        "path": "src/CSSTransition.js",
+        "sha": "2989b5b87b4b4d1001f21c8efa503049ffb4fe8d",
+        "url": "https://github.com/reactjs/react-transition-group/blob/2989b5b87b4b4d1001f21c8efa503049ffb4fe8d/src/CSSTransition.js#L61-L84",
+        "lineStart": 61,
+        "excerpt": " * }\n * .my-node-enter-active {\n *   opacity: 1;\n *   transition: opacity 200ms;\n * }\n * .my-node-exit {\n *   opacity: 1;\n * }\n * .my-node-exit-active {\n *   opacity: 0;\n *   transition: opacity 200ms;\n * }\n * ```\n *"
+      }
+    }
+  ]
+}
