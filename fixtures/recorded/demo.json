@@ -1,0 +1,296 @@
+{
+  "recordedAt": "2026-12-16T00:57:21.393Z",
+  "idea": "A local-first memory layer for coding agents that stores facts in SQLite and lets the agent recall them through an MCP server.",
+  "status": "completed",
+  "requests": 49,
+  "sections": [
+    {
+      "letter": "A",
+      "capability": "Long-term agent memory"
+    },
+    {
+      "letter": "B",
+      "capability": "MCP server"
+    },
+    {
+      "letter": "C",
+      "capability": "Local storage with SQLite"
+    }
+  ],
+  "events": [
+    {
+      "kind": "run_started",
+      "summary": "Started fixture discovery for 3 capabilities"
+    },
+    {
+      "kind": "requirements_set",
+      "summary": "Long-term agent memory · MCP server · Local storage with SQLite"
+    },
+    {
+      "kind": "search",
+      "summary": "Searched \"memory recall\" for Long-term agent memory: 5 repositories"
+    },
+    {
+      "kind": "contributors_read",
+      "summary": "Found 2 public contributors to mudler/LocalRecall"
+    },
+    {
+      "kind": "projects_read",
+      "summary": "Listed 30 public projects owned by mudler"
+    },
+    {
+      "kind": "edge_followed",
+      "summary": "Followed mudler from mudler/LocalRecall to their own projects"
+    },
+    {
+      "kind": "projects_read",
+      "summary": "Listed 9 public projects owned by walcz-de"
+    },
+    {
+      "kind": "edge_followed",
+      "summary": "Followed walcz-de from mudler/LocalRecall to their own projects"
+    },
+    {
+      "kind": "contributors_read",
+      "summary": "Found 1 public contributors to raiyanyahya/recall"
+    },
+    {
+      "kind": "projects_read",
+      "summary": "Listed 30 public projects owned by raiyanyahya"
+    },
+    {
+      "kind": "edge_followed",
+      "summary": "Followed raiyanyahya from raiyanyahya/recall to their own projects"
+    },
+    {
+      "kind": "tree_read",
+      "summary": "Listed 148 files in mudler/LocalRecall at 09926f7"
+    },
+    {
+      "kind": "source_read",
+      "summary": "Inspected rag/memory.go in mudler/LocalRecall"
+    },
+    {
+      "kind": "tree_read",
+      "summary": "Listed 51 files in raiyanyahya/recall at e65cb1e"
+    },
+    {
+      "kind": "source_read",
+      "summary": "Inspected integrations/opencode/recall.ts in raiyanyahya/recall"
+    },
+    {
+      "kind": "tree_read",
+      "summary": "Listed 43 files in raiyanyahya/zapq at d929c25"
+    },
+    {
+      "kind": "search",
+      "summary": "Searched \"mcp server\" for MCP server: 5 repositories"
+    },
+    {
+      "kind": "contributors_read",
+      "summary": "Found 2 public contributors to awslabs/mcp"
+    },
+    {
+      "kind": "projects_read",
+      "summary": "Listed 2 public projects owned by awslabs-mcp"
+    },
+    {
+      "kind": "edge_followed",
+      "summary": "Followed awslabs-mcp from awslabs/mcp to their own projects"
+    },
+    {
+      "kind": "projects_read",
+      "summary": "Listed 30 public projects owned by scottschreckengaust"
+    },
+    {
+      "kind": "edge_followed",
+      "summary": "Followed scottschreckengaust from awslabs/mcp to their own projects"
+    },
+    {
+      "kind": "contributors_read",
+      "summary": "Found 1 public contributors to github/github-mcp-server"
+    },
+    {
+      "kind": "projects_read",
+      "summary": "Listed 30 public projects owned by SamMorrowDrums"
+    },
+    {
+      "kind": "edge_followed",
+      "summary": "Followed SamMorrowDrums from github/github-mcp-server to their own projects"
+    },
+    {
+      "kind": "tree_read",
+      "summary": "Listed 3950 files in awslabs/mcp at db0dfd8"
+    },
+    {
+      "kind": "source_read",
+      "summary": "Inspected src/cloudwatch-applicationsignals-mcp-server/evals/core/eval_mcp_server_wrapper.py in awslabs/mcp"
+    },
+    {
+      "kind": "tree_read",
+      "summary": "Listed 764 files in github/github-mcp-server at c3201da"
+    },
+    {
+      "kind": "source_read",
+      "summary": "Inspected pkg/inventory/server_tool.go in github/github-mcp-server"
+    },
+    {
+      "kind": "tree_read",
+      "summary": "Listed 6 files in awslabs-mcp/awslabs-mcp at a5d69c5"
+    },
+    {
+      "kind": "tree_read",
+      "summary": "Listed 41 files in SamMorrowDrums/mcp-csharp-starter at 3cbbcf6"
+    },
+    {
+      "kind": "source_read",
+      "summary": "Inspected Tools/AllTools.cs in SamMorrowDrums/mcp-csharp-starter"
+    },
+    {
+      "kind": "search",
+      "summary": "Searched \"sqlite storage\" for Local storage with SQLite: 5 repositories"
+    },
+    {
+      "kind": "contributors_read",
+      "summary": "Found 3 public contributors to brody2consult/cordova-sqlite-storage"
+    },
+    {
+      "kind": "projects_read",
+      "summary": "Listed 25 public projects owned by marcucio"
+    },
+    {
+      "kind": "edge_followed",
+      "summary": "Followed marcucio from brody2consult/cordova-sqlite-storage to their own projects"
+    },
+    {
+      "kind": "projects_read",
+      "summary": "Listed 30 public projects owned by davibe"
+    },
+    {
+      "kind": "edge_followed",
+      "summary": "Followed davibe from brody2consult/cordova-sqlite-storage to their own projects"
+    },
+    {
+      "kind": "contributors_read",
+      "summary": "Found 3 public contributors to andpor/react-native-sqlite-storage"
+    },
+    {
+      "kind": "projects_read",
+      "summary": "Listed 10 public projects owned by andpor"
+    },
+    {
+      "kind": "edge_followed",
+      "summary": "Followed andpor from andpor/react-native-sqlite-storage to their own projects"
+    },
+    {
+      "kind": "tree_read",
+      "summary": "Listed 66 files in brody2consult/cordova-sqlite-storage at dfc8496"
+    },
+    {
+      "kind": "source_read",
+      "summary": "Inspected src/browser/SQLiteProxy.js in brody2consult/cordova-sqlite-storage"
+    },
+    {
+      "kind": "tree_read",
+      "summary": "Listed 66 files in andpor/react-native-sqlite-storage at b6aeac4"
+    },
+    {
+      "kind": "source_read",
+      "summary": "Inspected lib/sqlite.core.js in andpor/react-native-sqlite-storage"
+    },
+    {
+      "kind": "tree_read",
+      "summary": "Listed 36 files in marcucio/Cordova-WP-SqlitePlugin at 6b66f1a"
+    },
+    {
+      "kind": "source_read",
+      "summary": "Inspected Cordova-WP-SqlitePlugin/SQLiteAsync.cs in marcucio/Cordova-WP-SqlitePlugin"
+    },
+    {
+      "kind": "tree_read",
+      "summary": "Listed 46 files in andpor/react-native-sqlite-storage-examples at 5e568ef"
+    },
+    {
+      "kind": "source_read",
+      "summary": "Inspected PrepopulatedDatabaseExample/android/app/src/main/java/com/prepopulateddatabaseexample/MainActivity.java in andpor/react-native-sqlite-storage-examples (no supporting match)"
+    },
+    {
+      "kind": "model_stopped",
+      "summary": "Strategy finished discovery"
+    },
+    {
+      "kind": "ranking",
+      "summary": "Ranked 8 verified candidates across 3 capabilities"
+    },
+    {
+      "kind": "run_finished",
+      "summary": "Finished (completed)"
+    }
+  ],
+  "parts": [
+    {
+      "no": "A-1",
+      "repo": "mudler/LocalRecall",
+      "claim": "Defines MemoryWrite in rag/memory.go; the file refers to \"memory\", \"recall\".",
+      "license": "MIT",
+      "use": "install",
+      "via": "search"
+    },
+    {
+      "no": "A-2",
+      "repo": "raiyanyahya/recall",
+      "claim": "integrations/opencode/recall.ts; the file refers to \"recall\".",
+      "license": "MIT",
+      "use": "install",
+      "via": "search"
+    },
+    {
+      "no": "B-1",
+      "repo": "github/github-mcp-server",
+      "claim": "pkg/inventory/server_tool.go; the file refers to \"mcp\", \"server\", \"tool\".",
+      "license": "MIT",
+      "use": "install",
+      "via": "search"
+    },
+    {
+      "no": "B-2",
+      "repo": "SamMorrowDrums/mcp-csharp-starter",
+      "claim": "Tools/AllTools.cs; the file refers to \"mcp\", \"server\", \"tool\".",
+      "license": "MIT",
+      "use": "adapt",
+      "via": "graph"
+    },
+    {
+      "no": "B-3",
+      "repo": "awslabs/mcp",
+      "claim": "Defines run_server in src/cloudwatch-applicationsignals-mcp-server/evals/core/eval_mcp_server_wrapper.py; the file refers to \"mcp\", \"server\".",
+      "license": "Apache-2.0",
+      "use": "adapt",
+      "via": "search"
+    },
+    {
+      "no": "C-1",
+      "repo": "marcucio/Cordova-WP-SqlitePlugin",
+      "claim": "Defines SQLiteAsyncConnection in Cordova-WP-SqlitePlugin/SQLiteAsync.cs; the file refers to \"sqlite\".",
+      "license": null,
+      "use": "study",
+      "via": "graph"
+    },
+    {
+      "no": "C-2",
+      "repo": "brody2consult/cordova-sqlite-storage",
+      "claim": "src/browser/SQLiteProxy.js; the file refers to \"sqlite\".",
+      "license": null,
+      "use": "study",
+      "via": "search"
+    },
+    {
+      "no": "C-3",
+      "repo": "andpor/react-native-sqlite-storage",
+      "claim": "lib/sqlite.core.js; the file refers to \"sqlite\", \"storage\".",
+      "license": "MIT",
+      "use": "adapt",
+      "via": "search"
+    }
+  ]
+}
