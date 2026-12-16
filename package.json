@@ -1,0 +1,42 @@
+{
+  "name": "manth",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Evidence-first software discovery for builders. Discover before you build.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3100",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 3100",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm run test && node scripts/color-audit.mjs",
+    "health": "node --experimental-strip-types scripts/health.ts",
+    "graph:trace": "node --experimental-strip-types scripts/graph-trace.ts",
+    "fixtures:record": "node --env-file-if-exists=.env.local --experimental-strip-types scripts/record-fixtures.ts",
+    "eval": "node --env-file-if-exists=.env.local --experimental-strip-types scripts/eval.ts",
+    "eval:score": "node --experimental-strip-types scripts/eval-score.ts",
+    "demo:build": "node --experimental-strip-types scripts/build-demo.ts",
+    "mcp": "node --experimental-strip-types scripts/mcp.ts",
+    "db:reset": "node scripts/db-reset.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.21.0",
+    "@electric-sql/pglite": "0.6.3",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}
