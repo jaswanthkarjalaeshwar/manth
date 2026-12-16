@@ -1,0 +1,8 @@
+{
+  "recordedAt": "2026-12-16T00:18:24.043Z",
+  "source": "api.github.com, unauthenticated, read-only",
+  "idea": "A local-first memory layer for coding agents that stores facts in SQLite and lets the agent recall them through an MCP server.",
+  "requests": 28,
+  "status": "partial",
+  "error": "GitHub rate limit reached. Results so far are kept; try again after the limit resets."
+}
