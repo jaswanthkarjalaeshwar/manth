@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { Composer } from "./Composer.tsx";
 import { AgentsDialog } from "./EntryStage.tsx";
+import { DemoPicker, SOURCE, type DemoList } from "./DemoPicker.tsx";
 import { HelpButton } from "./Help.tsx";
 import { Magnetic, PressRipple, useInView, useVelocityTilt } from "./motion.tsx";
 
@@ -29,7 +30,7 @@ const k = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}
 
 export type Rising = { repo: string; description: string | null; language: string | null; stars: number; created: string | null; topic: string };
 
-export function Landing({ showcase, usable, semantic, modeLine, recent, rising = [] }: { showcase: Showcase | null; usable: boolean; semantic: boolean; modeLine: string; recent: { id: string; idea: string; status: string; createdAt: string }[]; rising?: Rising[] }) {
+export function Landing({ showcase, usable, semantic, modeLine, recent, rising = [], demo }: { demo?: DemoList; showcase: Showcase | null; usable: boolean; semantic: boolean; modeLine: string; recent: { id: string; idea: string; status: string; createdAt: string }[]; rising?: Rising[] }) {
   const [scrolled, setScrolled] = useState(false);
   const [agents, setAgents] = useState(false);
   useEffect(() => {
@@ -55,7 +56,7 @@ export function Landing({ showcase, usable, semantic, modeLine, recent, rising =
           <a href="#projects">Results</a>
           <a href="#different">Why Manth</a>
           <button type="button" onClick={() => setAgents(true)}>For agents</button>
-          <a href="/ops">Operations</a>
+          {demo ? <a href={SOURCE}>Code</a> : <a href="/ops">Operations</a>}
         </nav>
         <div className="lp-nav-end">
           <HelpButton />
@@ -66,11 +67,11 @@ export function Landing({ showcase, usable, semantic, modeLine, recent, rising =
       <section className="hx" id="start" aria-labelledby="hero-h">
         <div className="hx-copy">
           <h1 id="hero-h" className="hx-title">The open source<br />your idea is<br />made of.</h1>
-          <p className="hx-sub">Describe what you want to build. Manth reads what you mean, searches all of GitHub and what is trending right now, opens the actual code, and tells you in plain words what to reuse and what to build.</p>
+          <p className="hx-sub">{demo ? "You describe an idea. Manth reads what you mean, searches all of GitHub, opens the actual code, and tells you in plain words what to reuse and what to build." : "Describe what you want to build. Manth reads what you mean, searches all of GitHub and what is trending right now, opens the actual code, and tells you in plain words what to reuse and what to build."}</p>
           <p className="hx-facts"><span>All of GitHub</span><span>Trending on Trendshift</span><span>Code read, never run</span></p>
         </div>
         <div className="hx-panel">
-          <Composer usable={usable} semantic={semantic} />
+          {demo ? <DemoPicker demo={demo} /> : <Composer usable={usable} semantic={semantic} />}
           {rising.length > 0 && (
             <div className="hx-rising">
               <div className="hx-rising-head"><span>Rising this week</span><a href="https://trendshift.io" target="_blank" rel="noopener noreferrer">via Trendshift</a></div>
@@ -88,7 +89,7 @@ export function Landing({ showcase, usable, semantic, modeLine, recent, rising =
               </ul>
             </div>
           )}
-          <p className="hx-mode">{modeLine}</p>
+          {!demo && <p className="hx-mode">{modeLine}</p>}
         </div>
         {recent.length > 0 && (
           <div className="hx-recent">
@@ -101,19 +102,19 @@ export function Landing({ showcase, usable, semantic, modeLine, recent, rising =
       </section>
 
       {showcase && <Exploded s={showcase} />}
-      {showcase && <Projects s={showcase} />}
+      {showcase && <Projects s={showcase} recorded={!!demo} />}
       {showcase && <CodeProof s={showcase} />}
       {showcase && <Gems s={showcase} />}
       {showcase && <Decision s={showcase} />}
       <Different />
 
       <section className="lp-final">
-        <h2 className="lp-display-s">What are you building?</h2>
-        <Magnetic><a className="btn-primary-lg press" href="#start" onClick={() => setTimeout(() => document.getElementById("idea")?.focus(), 400)}>Describe your idea</a></Magnetic>
+        <h2 className="lp-display-s">{demo ? "See what it finds." : "What are you building?"}</h2>
+        <Magnetic><a className="btn-primary-lg press" href="#start" onClick={() => setTimeout(() => document.getElementById("idea")?.focus(), 400)}>{demo ? "Pick a search" : "Describe your idea"}</a></Magnetic>
       </section>
       <footer className="lp-foot">
-        <span>manth · runs on your machine · reads public GitHub only · never runs code it finds</span>
-        <span><a href="/ops">Operations</a> · <button type="button" onClick={() => window.dispatchEvent(new Event("manth:help"))}>Help</button></span>
+        <span>manth · {demo ? "recorded searches" : "runs on your machine"} · reads public GitHub only · never runs code it finds</span>
+        <span>{demo ? <a href={SOURCE}>Code</a> : <a href="/ops">Operations</a>} · <button type="button" onClick={() => window.dispatchEvent(new Event("manth:help"))}>Help</button></span>
       </footer>
       {agents && <AgentsDialog onClose={() => setAgents(false)} />}
     </div>
@@ -166,13 +167,13 @@ function ProjectCard({ p, i }: { p: Showcase["parts"][number]; i: number }) {
   );
 }
 
-function Projects({ s }: { s: Showcase }) {
+function Projects({ s, recorded }: { s: Showcase; recorded: boolean }) {
   const pick = [...s.parts.filter((p) => p.via === "graph"), ...s.parts.filter((p) => p.fit === "strong" && p.via !== "graph")].slice(0, 6);
   const [ref, inView] = useInView<HTMLDivElement>(0.15);
   return (
     <section className="lp-night" id="projects" aria-labelledby="proj-h">
-      <h2 id="proj-h" className="lp-display-s">Real projects. Checked today.</h2>
-      <p className="lp-sub">Every project was fetched from GitHub during the search. Nothing is listed that was not found. Popularity, license and last update are read live and said in plain words.</p>
+      <h2 id="proj-h" className="lp-display-s">{recorded ? "Real projects. Really checked." : "Real projects. Checked today."}</h2>
+      <p className="lp-sub">Every project was fetched from GitHub during the search. Nothing is listed that was not found. {recorded ? "Popularity, license and last update are from 16 December 2026, the day this search ran." : "Popularity, license and last update are read live and said in plain words."}</p>
       <div ref={ref} className={`pc-grid${inView ? " in" : ""}`}>
         {pick.map((p, i) => <ProjectCard key={p.repo} p={p} i={i} />)}
       </div>

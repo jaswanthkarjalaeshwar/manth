@@ -1,6 +1,8 @@
 import { existsSync, readFileSync } from "node:fs";
 import { describeConfig } from "../core/config.ts";
 import { getDb } from "../core/db.ts";
+import { publicDemo } from "../demo/mode.ts";
+import { fullSearches, listed, showcase as recordedShowcase } from "../demo/recorded.ts";
 import { ensureWorker, listRuns } from "../discovery/runner.ts";
 import { Landing, type Showcase } from "./ui/Landing.tsx";
 import { fetchTopic, type TrendRepo } from "../discovery/trendshift.ts";
@@ -8,6 +10,10 @@ import { fetchTopic, type TrendRepo } from "../discovery/trendshift.ts";
 export const dynamic = "force-dynamic";
 
 export default async function Home() {
+  if (publicDemo()) {
+    const demo = { full: fullSearches, listed: listed.map((l) => ({ id: l.id, idea: l.idea, found: l.found.length })) };
+    return <Landing showcase={recordedShowcase as unknown as Showcase} usable={false} semantic={false} modeLine="" recent={[]} demo={demo} />;
+  }
   const config = describeConfig();
   ensureWorker(getDb);
   const db = await getDb();

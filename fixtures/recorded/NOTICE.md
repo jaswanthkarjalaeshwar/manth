@@ -16,4 +16,6 @@ These answers contain single files from the projects below. The files belong to 
 | [`marcucio/Cordova-WP-SqlitePlugin`](https://github.com/marcucio/Cordova-WP-SqlitePlugin) | [`SQLiteAsync.cs`](https://github.com/marcucio/Cordova-WP-SqlitePlugin/blob/6b66f1ae113860b9b6219c261220927061d92dde/Cordova-WP-SqlitePlugin/SQLiteAsync.cs) | MIT notice at the top of the file. The project itself names none |
 | [`andpor/react-native-sqlite-storage-examples`](https://github.com/andpor/react-native-sqlite-storage-examples) | [`MainActivity.java`](https://github.com/andpor/react-native-sqlite-storage-examples/blob/5e568ef3e3b211cb79aa5e20bb8165e8b5167401/PrepopulatedDatabaseExample/android/app/src/main/java/com/prepopulateddatabaseexample/MainActivity.java) | MIT License |
 
+`searches.json` holds two finished searches. It names every project and links to the exact lines. Short code samples are only kept for projects that name a license.
+
 If you own one of these files and want it removed then please open an issue.

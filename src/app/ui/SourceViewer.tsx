@@ -54,6 +54,18 @@ export function SourceViewer({ ev, keywords }: { ev: Evidence; keywords: string[
   const hitCount = hits.filter(Boolean).length;
   const segs = ev.path.split("/");
 
+  /* The public demo leaves out code from projects that name no license. */
+  if (!ev.excerpt)
+    return (
+      <section className="src" aria-labelledby="src-h">
+        <div className="src-head"><h3 id="src-h">Source</h3></div>
+        <p className="small">This project names no license, so its code is not shown here. Manth read <span className="mono">{ev.path}</span>.</p>
+        <a className="src-link small" href={/^https:\/\/github\.com\//.test(ev.url) ? ev.url : undefined} target="_blank" rel="noopener noreferrer">
+          Open these exact lines on GitHub <IconExternal size={13} />
+        </a>
+      </section>
+    );
+
   return (
     <section className="src" aria-labelledby="src-h">
       <div className="src-head">

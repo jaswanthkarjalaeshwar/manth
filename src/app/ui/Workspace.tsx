@@ -50,7 +50,7 @@ export type Part = {
 
 type SortKey = "rank" | "pushed" | "stars" | "license";
 
-export function Workspace({ initial }: { initial: RunView }) {
+export function Workspace({ initial, demo = false }: { initial: RunView; demo?: boolean }) {
   const router = useRouter();
   const [view, setView] = useState(initial);
   const [section, setSection] = useState<string | "all">("all");
@@ -215,6 +215,8 @@ export function Workspace({ initial }: { initial: RunView }) {
   async function decide(rec: Recommendation, decision: Recommendation["decision"]) {
     const next = rec.decision === decision ? "none" : decision;
     setView((v) => ({ ...v, recommendations: v.recommendations.map((r) => (r.id === rec.id ? { ...r, decision: next } : r)) }));
+    /* The public demo keeps nothing. */
+    if (demo) return say(next === "none" ? "Decision cleared" : `${next === "saved" ? "Saved" : "Rejected"} until you leave this page`);
     const res = await fetch(`/api/runs/${run.id}/decision`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -304,8 +306,8 @@ export function Workspace({ initial }: { initial: RunView }) {
       { id: "md", group: "Actions", label: "Export Markdown", run: () => (window.location.href = `/api/runs/${run.id}/export?format=md`) },
       { id: "json", group: "Actions", label: "Export JSON", run: () => (window.location.href = `/api/runs/${run.id}/export?format=json`) },
       { id: "copy", group: "Actions", label: "Copy JSON for an agent", run: copyJson },
-      { id: "edit", group: "Actions", label: "Edit capabilities and run again", run: () => { setDraft(view.requirements); setEditing(true); } },
-      { id: "new", group: "Actions", label: "New search", run: () => router.push("/") },
+      ...(demo ? [] : [{ id: "edit", group: "Actions" as const, label: "Edit capabilities and run again", run: () => { setDraft(view.requirements); setEditing(true); } }]),
+      { id: "new", group: "Actions", label: demo ? "Other searches" : "New search", run: () => router.push("/") },
     );
     if (live) list.push({ id: "cancel", group: "Actions", label: "Cancel discovery", run: cancel });
     for (const r of active) list.push({ id: `sec-${r.id}`, group: "Sections", label: r.capability, run: () => setSection(r.id) });
@@ -367,9 +369,9 @@ export function Workspace({ initial }: { initial: RunView }) {
             <button aria-pressed={level === "technical"} onClick={() => chooseLevel("technical")}>Technical</button>
           </div>
           {live && <button className="btn" onClick={cancel}>Cancel</button>}
-          <button className="btn hide-sm" aria-expanded={editing} aria-controls="cap-edit" onClick={() => { setDraft(view.requirements); setEditing((x) => !x); }}>
+          {!demo && <button className="btn hide-sm" aria-expanded={editing} aria-controls="cap-edit" onClick={() => { setDraft(view.requirements); setEditing((x) => !x); }}>
             Edit capabilities
-          </button>
+          </button>}
           <HelpButton />
           <details className="menu">
             <summary className="btn">Export <IconChevronDown size={14} /></summary>
@@ -386,7 +388,7 @@ export function Workspace({ initial }: { initial: RunView }) {
         <span style={{ width: `${live ? Math.min(96, 8 + (Math.max(run.usage.githubRequests, view.events.at(-1)?.usage?.githubRequests ?? 0) / 80) * 88) : 100}%` }} />
       </div>
       <p className="modeline">
-        {run.mode === "fixture" ? <><strong>Fixture.</strong> Replaying a recorded public GitHub investigation, not a live search.</> : <><strong>Live.</strong> Public GitHub, read-only. Strategy {run.strategy}.</>}
+        {demo ? <><strong>Recorded.</strong> A real search of public GitHub from 16 December 2026.</> : run.mode === "fixture" ? <><strong>Fixture.</strong> Replaying a recorded public GitHub investigation, not a live search.</> : <><strong>Live.</strong> Public GitHub, read-only. Strategy {run.strategy}.</>}
         <span className="hide-sm"> {constraintText}.</span>
       </p>
 

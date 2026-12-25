@@ -4,11 +4,14 @@ import { NextResponse } from "next/server";
 import { ZodError } from "zod";
 import { ConfigError } from "../core/config.ts";
 import { getDb } from "../core/db.ts";
+import { publicDemo } from "../demo/mode.ts";
 import { ensureWorker } from "../discovery/runner.ts";
 
 const LOOPBACK = /^(127\.0\.0\.1|localhost|\[::1\])(:\d{1,5})?$/i;
 
 export function guard(req: Request, write = false): NextResponse | null {
+  /* The public demo has no private routes at all. */
+  if (publicDemo()) return NextResponse.json({ error: "Not found" }, { status: 404 });
   const host = req.headers.get("host") ?? "";
   if (!LOOPBACK.test(host)) return NextResponse.json({ error: "Manth's local MVP only serves loopback." }, { status: 403 });
   if (write) {

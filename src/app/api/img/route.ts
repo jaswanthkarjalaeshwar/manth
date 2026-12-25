@@ -7,6 +7,8 @@ import { join, resolve } from "node:path";
 import { NextResponse } from "next/server";
 import { assertFullName, assertLogin } from "../../../core/safety.ts";
 import { guard } from "../../../server/api.ts";
+import { publicDemo } from "../../../demo/mode.ts";
+import { demoPicture } from "../../../demo/recorded.ts";
 
 const CACHE = resolve(process.cwd(), ".data/img");
 const MAX = 1_500_000;
@@ -28,9 +30,11 @@ async function fetchImage(url: string, hops = 2): Promise<{ type: string; body: 
 }
 
 export async function GET(req: Request) {
-  const g = guard(req);
-  if (g) return g;
+  const demo = publicDemo();
   const q = new URL(req.url).searchParams;
+  if (demo && !demoPicture(q)) return new NextResponse(null, { status: 404 });
+  const g = demo ? null : guard(req);
+  if (g) return g;
   let url: string;
   try {
     if (q.get("avatar")) url = `https://github.com/${assertLogin(q.get("avatar"))}.png?size=96`;
@@ -38,6 +42,12 @@ export async function GET(req: Request) {
     else return new NextResponse(null, { status: 400 });
   } catch {
     return new NextResponse(null, { status: 400 });
+  }
+  if (demo) {
+    /* Nothing is written on the public server. The network in front of it keeps the picture. */
+    const img = await fetchImage(url).catch(() => null);
+    if (!img) return new NextResponse(null, { status: 404 });
+    return new NextResponse(new Uint8Array(img.body), { headers: { "Content-Type": img.type, "Cache-Control": "public, max-age=86400, s-maxage=2592000", "X-Content-Type-Options": "nosniff" } });
   }
   const key = createHash("sha256").update(url).digest("hex").slice(0, 32);
   mkdirSync(CACHE, { recursive: true });

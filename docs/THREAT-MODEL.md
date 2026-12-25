@@ -33,8 +33,18 @@ GitHub token (fine-grained, public read-only), model API key, the builder's priv
 ## Not run, with reason
 
 - Gitleaks and OSV-Scanner: not installed; they are separate downloads. `scripts/secret-scan.mjs` and `npm audit` are the local floor.
-- Authentication, authorization and tenant isolation tests: no accounts exist in the local MVP. Public deployment is blocked until they do.
+- Authentication, authorization and tenant isolation tests: no accounts exist in the local MVP. Public deployment of the searching app is blocked until they do. The recorded demo below is the exception.
 - A third-party model provider receives repository excerpts and the idea text. That is disclosed in the README; use a local model if ideas are confidential.
+
+## The public demo
+
+The website is not the searching app. It shows recorded searches from 16 December 2026 and holds no keys, no database and no visitor data.
+
+| Risk | Control (file) | Test |
+|---|---|---|
+| Someone starts a search or reads private routes | Only listed pages exist, everything else answers 404 (`src/proxy.ts`, `src/demo/mode.ts`); `guard()` refuses every request in demo mode as a second lock | demo.test.ts "only knows its own pages", "closes every private route" |
+| A live version goes online by mistake | Any deployment on Vercel is the demo, whatever `MANTH_MODE` says | demo.test.ts "is always on when Vercel serves it" |
+| The picture route is used as an open proxy | Only projects and people from the recorded searches | demo.test.ts "serves the recorded searches and nothing else" |
 
 ## Residual risks
 

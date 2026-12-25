@@ -27,4 +27,4 @@ Deleting a run (`/ops`, or `DELETE /api/runs/{id}`) removes its idea, requiremen
 
 ## Accounts and tenant isolation: not built
 
-The product runs for one person on loopback. Multi-user beta needs a decision on identity (provider, hosting) before any code: then every project, run, evidence and export query gets an owner check, the API and MCP need scoped tokens, and cross-tenant negative tests become release gates. Until then public deployment is blocked.
+The product runs for one person on loopback. Multi-user beta needs a decision on identity (provider, hosting) before any code: then every project, run, evidence and export query gets an owner check, the API and MCP need scoped tokens, and cross-tenant negative tests become release gates. Until then public deployment is blocked. The recorded demo is the one exception, see THREAT-MODEL.md.

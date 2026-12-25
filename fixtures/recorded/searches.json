@@ -1,0 +1,4862 @@
+{
+ "run_610a85705f104702": {
+  "run": {
+   "id": "run_610a85705f104702",
+   "idea": "a ui repository to make non AI slop",
+   "constraints": {
+    "license": "any",
+    "excludeArchived": true
+   },
+   "mode": "live",
+   "status": "completed",
+   "createdAt": "2026-12-16T03:47:29.332Z",
+   "updatedAt": "2026-12-16T03:49:36.035Z",
+   "error": null,
+   "usage": {
+    "githubRequests": 74,
+    "modelCalls": 17,
+    "estimatedModelTokens": 32986,
+    "reportedModelTokens": 54661
+   },
+   "strategy": "semantic:deepseek-flash"
+  },
+  "requirements": [
+   {
+    "id": "req_mxplaolzs0",
+    "capability": "Distinctive UI component library",
+    "keywords": [
+     "components",
+     "design system",
+     "theming",
+     "variants",
+     "ui kit",
+     "styled"
+    ],
+    "constraints": [],
+    "priority": "must",
+    "origin": "inferred",
+    "status": "active",
+    "intent": "Provide ready-made interface components with an opinionated, non-generic visual character so an app does not look like default AI-generated shadcn/Tailwind output.",
+    "queries": [
+     "distinctive ui components",
+     "unique design system",
+     "creative react components",
+     "custom ui kit"
+    ]
+   },
+   {
+    "id": "req_mxplaolzs1",
+    "capability": "Headless accessible primitives",
+    "keywords": [
+     "headless",
+     "accessible",
+     "primitives",
+     "unstyled",
+     "aria",
+     "composition"
+    ],
+    "constraints": [],
+    "priority": "should",
+    "origin": "inferred",
+    "status": "active",
+    "intent": "Supply unstyled, accessible primitive components so the builder can apply their own look without fighting a default theme.",
+    "queries": [
+     "headless ui primitives",
+     "unstyled accessible components",
+     "react aria primitives",
+     "primitive ui library"
+    ]
+   },
+   {
+    "id": "req_mxplaolzs2",
+    "capability": "Design token theming",
+    "keywords": [
+     "tokens",
+     "css variables",
+     "theme",
+     "palette",
+     "typography",
+     "spacing"
+    ],
+    "constraints": [],
+    "priority": "should",
+    "origin": "inferred",
+    "status": "active",
+    "intent": "Allow deep customization of colors, spacing, radius and type scales via design tokens so each project gets a unique visual identity.",
+    "queries": [
+     "design tokens theming",
+     "css variables theme",
+     "theme generator ui",
+     "customizable theme tokens"
+    ]
+   },
+   {
+    "id": "req_mxplaolzs3",
+    "capability": "Motion and interaction polish",
+    "keywords": [
+     "motion",
+     "transitions",
+     "animation",
+     "micro-interactions",
+     "easing",
+     "spring"
+    ],
+    "constraints": [],
+    "priority": "could",
+    "origin": "inferred",
+    "status": "active",
+    "intent": "Add tasteful micro-interactions, transitions and animation utilities that make interfaces feel crafted rather than static and templated.",
+    "queries": [
+     "ui motion primitives",
+     "micro interaction animations",
+     "react animation components",
+     "interface transition library"
+    ]
+   }
+  ],
+  "events": [
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 0,
+    "at": "2026-12-16T03:47:29.385Z",
+    "kind": "run_started",
+    "summary": "Started live discovery for 1 capabilities",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 0,
+     "modelCalls": 0
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 1,
+    "at": "2026-12-16T03:47:29.391Z",
+    "kind": "requirements_set",
+    "summary": "Repository non slop",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 0,
+     "modelCalls": 0
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 2,
+    "at": "2026-12-16T03:47:32.009Z",
+    "kind": "interpreted",
+    "summary": "Interpreted the idea as Distinctive UI component library · Headless accessible primitives · Design token theming · Motion and interaction polish",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 0,
+     "modelCalls": 1
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 3,
+    "at": "2026-12-16T03:47:32.748Z",
+    "kind": "search",
+    "summary": "Searched \"distinctive ui components\" for Distinctive UI component library: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 1,
+     "modelCalls": 1
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 4,
+    "at": "2026-12-16T03:47:33.386Z",
+    "kind": "search",
+    "summary": "Searched \"unique design system\" for Distinctive UI component library: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 2,
+     "modelCalls": 1
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 5,
+    "at": "2026-12-16T03:47:34.113Z",
+    "kind": "search",
+    "summary": "Searched \"creative react components\" for Distinctive UI component library: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 3,
+     "modelCalls": 1
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 6,
+    "at": "2026-12-16T03:47:37.082Z",
+    "kind": "shortlisted",
+    "summary": "Shortlisted 4 of 22 for Distinctive UI component library by intent",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 3,
+     "modelCalls": 2
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 7,
+    "at": "2026-12-16T03:47:37.441Z",
+    "kind": "contributors_read",
+    "summary": "Found 1 public contributors to MrRyzen/villain-ui",
+    "edgeIds": [
+     "edge_a4d2cb81947e4326"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 4,
+     "modelCalls": 2
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 8,
+    "at": "2026-12-16T03:47:37.805Z",
+    "kind": "projects_read",
+    "summary": "Listed 5 public projects owned by MrRyzen",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 5,
+     "modelCalls": 2
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 9,
+    "at": "2026-12-16T03:47:37.836Z",
+    "kind": "edge_followed",
+    "summary": "Followed MrRyzen from MrRyzen/villain-ui to their own projects",
+    "edgeIds": [
+     "edge_a4d2cb81947e4326",
+     "edge_53dfc5a83bf9112c",
+     "edge_78c5626b084ebf38",
+     "edge_ccf2c6aa5c38f5a5",
+     "edge_36eb575912c4b03e",
+     "edge_c88b20b34f8314b3"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 5,
+     "modelCalls": 2
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 10,
+    "at": "2026-12-16T03:47:38.649Z",
+    "kind": "shortlisted",
+    "summary": "Contributors' projects added 0 candidates for Distinctive UI component library",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 5,
+     "modelCalls": 3
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 11,
+    "at": "2026-12-16T03:47:39.287Z",
+    "kind": "tree_read",
+    "summary": "Listed 136 files in MrRyzen/villain-ui at 5804528",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 7,
+     "modelCalls": 3
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 12,
+    "at": "2026-12-16T03:47:39.941Z",
+    "kind": "tree_read",
+    "summary": "Listed 680 files in DavidHDev/canvas-ui at 004b833",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 9,
+     "modelCalls": 3
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 13,
+    "at": "2026-12-16T03:47:40.719Z",
+    "kind": "tree_read",
+    "summary": "Listed 339 files in krutikkkkkkkkk/creative-ui at 40605f9",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 11,
+     "modelCalls": 3
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 14,
+    "at": "2026-12-16T03:47:42.145Z",
+    "kind": "tree_read",
+    "summary": "Listed 31 files in lumm-c/pixie-ui at b61d713",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 13,
+     "modelCalls": 3
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 15,
+    "at": "2026-12-16T03:47:44.743Z",
+    "kind": "source_read",
+    "summary": "Inspected src/components/buttons/Button.svelte in MrRyzen/villain-ui",
+    "edgeIds": [
+     "edge_4f6683101e64de91"
+    ],
+    "evidenceIds": [
+     "ev_149a85d8bd3c466c"
+    ],
+    "usage": {
+     "githubRequests": 14,
+     "modelCalls": 4
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 16,
+    "at": "2026-12-16T03:47:44.901Z",
+    "kind": "source_read",
+    "summary": "Inspected src/components/docs/live-renderer.ts in DavidHDev/canvas-ui",
+    "edgeIds": [
+     "edge_bd71a6a5458a267c"
+    ],
+    "evidenceIds": [
+     "ev_5d14392858674cbc"
+    ],
+    "usage": {
+     "githubRequests": 15,
+     "modelCalls": 4
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 17,
+    "at": "2026-12-16T03:47:45.146Z",
+    "kind": "source_read",
+    "summary": "Inspected cards/direction-card/main.ts in krutikkkkkkkkk/creative-ui",
+    "edgeIds": [
+     "edge_2e8ba1ad656c3682"
+    ],
+    "evidenceIds": [
+     "ev_f89b56d1775d4358"
+    ],
+    "usage": {
+     "githubRequests": 16,
+     "modelCalls": 4
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 18,
+    "at": "2026-12-16T03:47:45.341Z",
+    "kind": "source_read",
+    "summary": "Inspected src/components/buttons/PuffButton.jsx in lumm-c/pixie-ui",
+    "edgeIds": [
+     "edge_5d69e8c556c3138f"
+    ],
+    "evidenceIds": [
+     "ev_487838f445774241"
+    ],
+    "usage": {
+     "githubRequests": 17,
+     "modelCalls": 4
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 19,
+    "at": "2026-12-16T03:47:50.419Z",
+    "kind": "judged",
+    "summary": "Judged 4 inspected candidates for Distinctive UI component library: 4 fit the intent",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 17,
+     "modelCalls": 5
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 20,
+    "at": "2026-12-16T03:47:51.282Z",
+    "kind": "search",
+    "summary": "Searched \"headless ui primitives\" for Headless accessible primitives: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 18,
+     "modelCalls": 5
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 21,
+    "at": "2026-12-16T03:47:52.224Z",
+    "kind": "search",
+    "summary": "Searched \"unstyled accessible components\" for Headless accessible primitives: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 19,
+     "modelCalls": 5
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 22,
+    "at": "2026-12-16T03:47:52.832Z",
+    "kind": "search",
+    "summary": "Searched \"react aria primitives\" for Headless accessible primitives: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 20,
+     "modelCalls": 5
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 23,
+    "at": "2026-12-16T03:47:57.556Z",
+    "kind": "shortlisted",
+    "summary": "Shortlisted 4 of 20 for Headless accessible primitives by intent",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 20,
+     "modelCalls": 6
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 24,
+    "at": "2026-12-16T03:47:58.102Z",
+    "kind": "contributors_read",
+    "summary": "Found 2 public contributors to mui/base-ui",
+    "edgeIds": [
+     "edge_c2766f1116243919",
+     "edge_3e4171cd82d54ac3"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 21,
+     "modelCalls": 6
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 25,
+    "at": "2026-12-16T03:47:58.576Z",
+    "kind": "projects_read",
+    "summary": "Listed 29 public projects owned by atomiks",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 22,
+     "modelCalls": 6
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 26,
+    "at": "2026-12-16T03:47:58.819Z",
+    "kind": "edge_followed",
+    "summary": "Followed atomiks from mui/base-ui to their own projects",
+    "edgeIds": [
+     "edge_c2766f1116243919",
+     "edge_52b5a385ade9cf60",
+     "edge_09b135e591079052",
+     "edge_02e873d469dfb941",
+     "edge_9be5660adf7fead7",
+     "edge_3272c1247112baf4",
+     "edge_a6dde2f1eecd19c7",
+     "edge_bafc6f92cb5dd38d",
+     "edge_c0667cb293fe406a",
+     "edge_1d19a086b1616a12",
+     "edge_51f284b218a21f71",
+     "edge_d304eaacc82692f7",
+     "edge_14f2e5452447e660",
+     "edge_ad7cb4d355548cf4",
+     "edge_77a8ac9827447048",
+     "edge_669cc188e392e518",
+     "edge_ff9ebc2fd172e4de",
+     "edge_6b700d6aefc37f5b",
+     "edge_85504ff282df7fce",
+     "edge_f422e3bc8f7ca01b"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 22,
+     "modelCalls": 6
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 27,
+    "at": "2026-12-16T03:47:59.289Z",
+    "kind": "projects_read",
+    "summary": "Listed 30 public projects owned by michaldudak",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 23,
+     "modelCalls": 6
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 28,
+    "at": "2026-12-16T03:47:59.493Z",
+    "kind": "edge_followed",
+    "summary": "Followed michaldudak from mui/base-ui to their own projects",
+    "edgeIds": [
+     "edge_3e4171cd82d54ac3",
+     "edge_0c980807a15301d8",
+     "edge_bb340b0c816ed1e7",
+     "edge_bb0a3cfac658442f",
+     "edge_98cb825177b4d902",
+     "edge_641c9752a3783de8",
+     "edge_4a0397a2aefcfee2",
+     "edge_cd09688d4d58ac38",
+     "edge_d6fff7734ea0e054",
+     "edge_2d0c56c16fa25585",
+     "edge_acd6e0cdf874177b",
+     "edge_4984e5814ad130fc",
+     "edge_a1dde429ccb2c5f5",
+     "edge_e0f5df71f94c4baa",
+     "edge_9f22e10a9dbb85d7",
+     "edge_815ef1d980dfd741",
+     "edge_f3994d03eeecb54a",
+     "edge_16990e79189fec9e",
+     "edge_a203051798f7a42e",
+     "edge_ff3ae59ec245f055"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 23,
+     "modelCalls": 6
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 29,
+    "at": "2026-12-16T03:48:01.305Z",
+    "kind": "shortlisted",
+    "summary": "Contributors' projects added 0 candidates for Headless accessible primitives",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 23,
+     "modelCalls": 7
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 30,
+    "at": "2026-12-16T03:48:02.171Z",
+    "kind": "tree_read",
+    "summary": "Listed 2933 files in mui/base-ui at f4b2a21",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 25,
+     "modelCalls": 7
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 31,
+    "at": "2026-12-16T03:48:03.480Z",
+    "kind": "tree_read",
+    "summary": "Listed 4000 files in chakra-ui/ark at 987062b",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 27,
+     "modelCalls": 7
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 32,
+    "at": "2026-12-16T03:48:04.245Z",
+    "kind": "tree_read",
+    "summary": "Listed 2501 files in unovue/reka-ui at bd582a1",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 29,
+     "modelCalls": 7
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 33,
+    "at": "2026-12-16T03:48:04.936Z",
+    "kind": "tree_read",
+    "summary": "Listed 477 files in tailwindlabs/headlessui at eea57cf",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 31,
+     "modelCalls": 7
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 34,
+    "at": "2026-12-16T03:48:11.947Z",
+    "kind": "source_read",
+    "summary": "Inspected README.md in mui/base-ui",
+    "edgeIds": [
+     "edge_9eb368966c8212e3"
+    ],
+    "evidenceIds": [
+     "ev_5bd03e7ac26d4b17"
+    ],
+    "usage": {
+     "githubRequests": 32,
+     "modelCalls": 8
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 35,
+    "at": "2026-12-16T03:48:12.118Z",
+    "kind": "source_read",
+    "summary": "Inspected packages/react/src/components/accordion/accordion-root.tsx in chakra-ui/ark",
+    "edgeIds": [
+     "edge_a3c6d07942d2b075"
+    ],
+    "evidenceIds": [
+     "ev_1baac7db492f4717"
+    ],
+    "usage": {
+     "githubRequests": 33,
+     "modelCalls": 8
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 36,
+    "at": "2026-12-16T03:48:12.333Z",
+    "kind": "source_read",
+    "summary": "Inspected CLAUDE.md in unovue/reka-ui",
+    "edgeIds": [
+     "edge_7b35f0631b3098f2"
+    ],
+    "evidenceIds": [
+     "ev_98041e5cca964750"
+    ],
+    "usage": {
+     "githubRequests": 34,
+     "modelCalls": 8
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 37,
+    "at": "2026-12-16T03:48:12.513Z",
+    "kind": "source_read",
+    "summary": "Inspected packages/@headlessui-react/src/components/button/button.tsx in tailwindlabs/headlessui",
+    "edgeIds": [
+     "edge_ae19e5436453650a"
+    ],
+    "evidenceIds": [
+     "ev_47fd79bc9c6d4e3f"
+    ],
+    "usage": {
+     "githubRequests": 35,
+     "modelCalls": 8
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 38,
+    "at": "2026-12-16T03:48:15.542Z",
+    "kind": "judged",
+    "summary": "Judged 4 inspected candidates for Headless accessible primitives: 4 fit the intent",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 35,
+     "modelCalls": 9
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 39,
+    "at": "2026-12-16T03:48:16.139Z",
+    "kind": "search",
+    "summary": "Searched \"design tokens theming\" for Design token theming: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 36,
+     "modelCalls": 9
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 40,
+    "at": "2026-12-16T03:48:16.762Z",
+    "kind": "search",
+    "summary": "Searched \"css variables theme\" for Design token theming: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 37,
+     "modelCalls": 9
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 41,
+    "at": "2026-12-16T03:48:17.334Z",
+    "kind": "search",
+    "summary": "Searched \"theme generator ui\" for Design token theming: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 38,
+     "modelCalls": 9
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 42,
+    "at": "2026-12-16T03:48:37.922Z",
+    "kind": "shortlisted",
+    "summary": "Shortlisted 3 of 19 for Design token theming by intent",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 38,
+     "modelCalls": 10
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 43,
+    "at": "2026-12-16T03:48:38.332Z",
+    "kind": "contributors_read",
+    "summary": "Found 2 public contributors to system-ui/theme-specification",
+    "edgeIds": [
+     "edge_649470fa5d84eafc",
+     "edge_b7dd743462f94a19"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 39,
+     "modelCalls": 10
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 44,
+    "at": "2026-12-16T03:48:38.760Z",
+    "kind": "projects_read",
+    "summary": "Listed 30 public projects owned by jxnblk",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 40,
+     "modelCalls": 10
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 45,
+    "at": "2026-12-16T03:48:38.953Z",
+    "kind": "edge_followed",
+    "summary": "Followed jxnblk from system-ui/theme-specification to their own projects",
+    "edgeIds": [
+     "edge_649470fa5d84eafc",
+     "edge_127bdc6b62390ecc",
+     "edge_c9a3e7428a8f862b",
+     "edge_142fc08de0132669",
+     "edge_5ac3cfec5cd85422",
+     "edge_3f64bd7560f02dc3",
+     "edge_e056cfa8b5554593",
+     "edge_9061ffb437b2cad0",
+     "edge_687f0ae29d38c344",
+     "edge_7ab614cab4225409",
+     "edge_c88ad718cd3ed6b3",
+     "edge_49e6f770b14e3ff0",
+     "edge_698c71da4f272372",
+     "edge_1df6f4e80cc02e9d",
+     "edge_5c74498a8f695ef7",
+     "edge_dc388f26be9804a1",
+     "edge_3d922885274e9b2e",
+     "edge_8d1cfaa19f8d3f27",
+     "edge_a0a79b7455b6b741",
+     "edge_6b627d1da14c4862"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 40,
+     "modelCalls": 10
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 46,
+    "at": "2026-12-16T03:48:39.378Z",
+    "kind": "projects_read",
+    "summary": "Listed 30 public projects owned by gregberge",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 41,
+     "modelCalls": 10
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 47,
+    "at": "2026-12-16T03:48:39.578Z",
+    "kind": "edge_followed",
+    "summary": "Followed gregberge from system-ui/theme-specification to their own projects",
+    "edgeIds": [
+     "edge_b7dd743462f94a19",
+     "edge_8563fbbb6b4daba3",
+     "edge_ae0880112e2e342b",
+     "edge_27fdcaf456434d20",
+     "edge_ae2e4164c16dafef",
+     "edge_0e0b84e0c3f09855",
+     "edge_a6e3946d4f48289e",
+     "edge_610331b223ca70ee",
+     "edge_18c77e392ddba346",
+     "edge_8f9e173db6455973",
+     "edge_607580521256d64b",
+     "edge_bdf9590f94309a82",
+     "edge_d24808d0385e8ac2",
+     "edge_7a689a3e56130e70",
+     "edge_39624f68213f56cf",
+     "edge_a4905c3fb250e5f9",
+     "edge_736329b2b6876a94",
+     "edge_9f52b986360a216b",
+     "edge_bee6d4ef353f4e0e",
+     "edge_db7cd1824119fd7b"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 41,
+     "modelCalls": 10
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 48,
+    "at": "2026-12-16T03:48:41.960Z",
+    "kind": "shortlisted",
+    "summary": "Contributors' projects added 0 candidates for Design token theming",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 41,
+     "modelCalls": 11
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 49,
+    "at": "2026-12-16T03:48:42.786Z",
+    "kind": "tree_read",
+    "summary": "Listed 2 files in system-ui/theme-specification at 05fbbc7",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 43,
+     "modelCalls": 11
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 50,
+    "at": "2026-12-16T03:48:43.432Z",
+    "kind": "tree_read",
+    "summary": "Listed 408 files in danieldev23/fluent-blue at bf296cb",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 45,
+     "modelCalls": 11
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 51,
+    "at": "2026-12-16T03:48:44.338Z",
+    "kind": "tree_read",
+    "summary": "Listed 1735 files in nl-design-system/themes at 05c0592",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 47,
+     "modelCalls": 11
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 52,
+    "at": "2026-12-16T03:48:58.334Z",
+    "kind": "source_read",
+    "summary": "Inspected README.md in system-ui/theme-specification",
+    "edgeIds": [
+     "edge_129a6e79078cb1a6"
+    ],
+    "evidenceIds": [
+     "ev_f33331b6295c49a1"
+    ],
+    "usage": {
+     "githubRequests": 48,
+     "modelCalls": 12
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 53,
+    "at": "2026-12-16T03:48:58.519Z",
+    "kind": "source_read",
+    "summary": "Inspected README.md in danieldev23/fluent-blue",
+    "edgeIds": [
+     "edge_43d53a22f6e4e1ae"
+    ],
+    "evidenceIds": [
+     "ev_0cd91217e7e24268"
+    ],
+    "usage": {
+     "githubRequests": 49,
+     "modelCalls": 12
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 54,
+    "at": "2026-12-16T03:48:58.737Z",
+    "kind": "source_read",
+    "summary": "Inspected packages/basis-design-tokens/style-dictionary.config.mjs in nl-design-system/themes",
+    "edgeIds": [
+     "edge_089b1662132ac688"
+    ],
+    "evidenceIds": [
+     "ev_78378841f4a04253"
+    ],
+    "usage": {
+     "githubRequests": 50,
+     "modelCalls": 12
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 55,
+    "at": "2026-12-16T03:49:02.858Z",
+    "kind": "judged",
+    "summary": "Judged 3 inspected candidates for Design token theming: 3 fit the intent",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 50,
+     "modelCalls": 13
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 56,
+    "at": "2026-12-16T03:49:03.607Z",
+    "kind": "search",
+    "summary": "Searched \"ui motion primitives\" for Motion and interaction polish: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 51,
+     "modelCalls": 13
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 57,
+    "at": "2026-12-16T03:49:04.095Z",
+    "kind": "search",
+    "summary": "Searched \"micro interaction animations\" for Motion and interaction polish: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 52,
+     "modelCalls": 13
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 58,
+    "at": "2026-12-16T03:49:04.663Z",
+    "kind": "search",
+    "summary": "Searched \"react animation components\" for Motion and interaction polish: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 53,
+     "modelCalls": 13
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 59,
+    "at": "2026-12-16T03:49:16.956Z",
+    "kind": "shortlisted",
+    "summary": "Shortlisted 4 of 24 for Motion and interaction polish by intent",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 53,
+     "modelCalls": 14
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 60,
+    "at": "2026-12-16T03:49:17.288Z",
+    "kind": "contributors_read",
+    "summary": "Found 3 public contributors to ibelick/motion-primitives",
+    "edgeIds": [
+     "edge_fe5d984b2e76b8a4",
+     "edge_c395d01bc84b4e05",
+     "edge_3b0b6a47c8317e75"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 54,
+     "modelCalls": 14
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 61,
+    "at": "2026-12-16T03:49:17.762Z",
+    "kind": "projects_read",
+    "summary": "Listed 23 public projects owned by ibelick",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 55,
+     "modelCalls": 14
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 62,
+    "at": "2026-12-16T03:49:17.909Z",
+    "kind": "edge_followed",
+    "summary": "Followed ibelick from ibelick/motion-primitives to their own projects",
+    "edgeIds": [
+     "edge_fe5d984b2e76b8a4",
+     "edge_58c1142eadd56647",
+     "edge_82f3fc9974fc9632",
+     "edge_2e17b3eaac72e650",
+     "edge_ab2adad736d7102e",
+     "edge_ef54db4f911866f6",
+     "edge_7a4e1f404a4f8cce",
+     "edge_1d861f45cbc536ae",
+     "edge_084be6590158a715",
+     "edge_16b0da9bb116aff7",
+     "edge_b26e2ce6d949208d",
+     "edge_5a72777e9c33fa56",
+     "edge_864904749d3cf295",
+     "edge_a9ccc10056af27e8",
+     "edge_1ab6980d9eea7f08",
+     "edge_8b7028931f97f017",
+     "edge_5d0beb142e66159b",
+     "edge_93a95f5cceecc777",
+     "edge_e3d6f358b13ff6e5",
+     "edge_d73deb9a7f102557"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 55,
+     "modelCalls": 14
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 63,
+    "at": "2026-12-16T03:49:18.137Z",
+    "kind": "projects_read",
+    "summary": "Listed 1 public projects owned by aniketx20",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 56,
+     "modelCalls": 14
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 64,
+    "at": "2026-12-16T03:49:18.147Z",
+    "kind": "edge_followed",
+    "summary": "Followed aniketx20 from ibelick/motion-primitives to their own projects",
+    "edgeIds": [
+     "edge_c395d01bc84b4e05",
+     "edge_d9f26e38a3009f68"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 56,
+     "modelCalls": 14
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 65,
+    "at": "2026-12-16T03:49:20.647Z",
+    "kind": "shortlisted",
+    "summary": "Contributors' projects added 2 candidates for Motion and interaction polish",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 56,
+     "modelCalls": 15
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 66,
+    "at": "2026-12-16T03:49:21.164Z",
+    "kind": "tree_read",
+    "summary": "Listed 371 files in ibelick/motion-primitives at 120f64f",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 58,
+     "modelCalls": 15
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 67,
+    "at": "2026-12-16T03:49:21.992Z",
+    "kind": "tree_read",
+    "summary": "Listed 1723 files in SoraLabsOSS/ui at e713426",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 60,
+     "modelCalls": 15
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 68,
+    "at": "2026-12-16T03:49:22.706Z",
+    "kind": "tree_read",
+    "summary": "Listed 71 files in reactjs/react-transition-group at 2989b5b",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 62,
+     "modelCalls": 15
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 69,
+    "at": "2026-12-16T03:49:23.422Z",
+    "kind": "tree_read",
+    "summary": "Listed 124 files in Sardar1208/react-native-micro-interactions at d07eb22",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 64,
+     "modelCalls": 15
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 70,
+    "at": "2026-12-16T03:49:23.960Z",
+    "kind": "tree_read",
+    "summary": "Listed 25 files in ibelick/animation at 6ebf171",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 66,
+     "modelCalls": 15
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 71,
+    "at": "2026-12-16T03:49:24.537Z",
+    "kind": "tree_read",
+    "summary": "Listed 47 files in ibelick/ui-snippets at 3c66829",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 68,
+     "modelCalls": 15
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 72,
+    "at": "2026-12-16T03:49:29.135Z",
+    "kind": "source_read",
+    "summary": "Inspected app/docs/animated-background/animated-tabs-hover.tsx in ibelick/motion-primitives",
+    "edgeIds": [
+     "edge_b4ce570174d9350d"
+    ],
+    "evidenceIds": [
+     "ev_4acd4ca386fe416f"
+    ],
+    "usage": {
+     "githubRequests": 69,
+     "modelCalls": 16
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 73,
+    "at": "2026-12-16T03:49:29.380Z",
+    "kind": "source_read",
+    "summary": "Inspected .agents/skills/animate/SKILL.md in SoraLabsOSS/ui",
+    "edgeIds": [
+     "edge_e085541c554b9c94"
+    ],
+    "evidenceIds": [
+     "ev_4626f17d20204fe2"
+    ],
+    "usage": {
+     "githubRequests": 70,
+     "modelCalls": 16
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 74,
+    "at": "2026-12-16T03:49:29.557Z",
+    "kind": "source_read",
+    "summary": "Inspected src/CSSTransition.js in reactjs/react-transition-group",
+    "edgeIds": [
+     "edge_d74902cfd928d514"
+    ],
+    "evidenceIds": [
+     "ev_29c3f665786d422c"
+    ],
+    "usage": {
+     "githubRequests": 71,
+     "modelCalls": 16
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 75,
+    "at": "2026-12-16T03:49:29.753Z",
+    "kind": "source_read",
+    "summary": "Inspected src/hooks/useAnimation.tsx in Sardar1208/react-native-micro-interactions",
+    "edgeIds": [
+     "edge_f3fbcef384eb1055"
+    ],
+    "evidenceIds": [
+     "ev_e144c7edd3fc446c"
+    ],
+    "usage": {
+     "githubRequests": 72,
+     "modelCalls": 16
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 76,
+    "at": "2026-12-16T03:49:29.951Z",
+    "kind": "source_read",
+    "summary": "Inspected components/app/animations.tsx in ibelick/animation",
+    "edgeIds": [
+     "edge_59303153fd804007"
+    ],
+    "evidenceIds": [
+     "ev_4a411b199f4f4e58"
+    ],
+    "usage": {
+     "githubRequests": 73,
+     "modelCalls": 16
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 77,
+    "at": "2026-12-16T03:49:30.153Z",
+    "kind": "source_read",
+    "summary": "Inspected components/lab/card/CardTilt.tsx in ibelick/ui-snippets",
+    "edgeIds": [
+     "edge_59b0788532f1a89e"
+    ],
+    "evidenceIds": [
+     "ev_b8dba086bb0e46e0"
+    ],
+    "usage": {
+     "githubRequests": 74,
+     "modelCalls": 16
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 78,
+    "at": "2026-12-16T03:49:36.022Z",
+    "kind": "judged",
+    "summary": "Judged 6 inspected candidates for Motion and interaction polish: 6 fit the intent",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 74,
+     "modelCalls": 17
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 79,
+    "at": "2026-12-16T03:49:36.028Z",
+    "kind": "model_stopped",
+    "summary": "Strategy finished discovery",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 74,
+     "modelCalls": 17
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 80,
+    "at": "2026-12-16T03:49:36.081Z",
+    "kind": "ranking",
+    "summary": "Ranked 16 verified candidates across 4 capabilities",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 74,
+     "modelCalls": 17
+    }
+   },
+   {
+    "runId": "run_610a85705f104702",
+    "seq": 81,
+    "at": "2026-12-16T03:49:36.083Z",
+    "kind": "run_finished",
+    "summary": "Finished (completed)",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 74,
+     "modelCalls": 17
+    }
+   }
+  ],
+  "recommendations": [
+   {
+    "id": "rec_7c69f7e62faf4f6c",
+    "requirementId": "req_mxplaolzs0",
+    "repoId": 1107589912,
+    "repoFullName": "MrRyzen/villain-ui",
+    "claim": "Provides a Svelte 5 button component with primary, secondary, ghost and danger variants whose styling is delegated to a shared class module, as part of a deliberately dark 'villain' themed component library.",
+    "evidenceIds": [
+     "ev_149a85d8bd3c466c"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"distinctive ui components\" returned MrRyzen/villain-ui",
+      "locator": "https://github.com/MrRyzen/villain-ui"
+     },
+     {
+      "edgeId": null,
+      "label": "Read src/components/buttons/Button.svelte at 5804528",
+      "locator": "https://github.com/MrRyzen/villain-ui/blob/58045283161955357daa7559c2bdca0b17fc34a7/src/components/buttons/Button.svelte#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "MIT",
+    "useMode": "adapt",
+    "caveats": [],
+    "verification": "source-verified",
+    "rationale": "It is an opinionated component library with a stated non-generic aesthetic (luxury dark theme) and real reusable components, which is exactly what the intent asks for. Found through search for \"distinctive ui components\".",
+    "rank": 1,
+    "fit": "strong",
+    "fitReason": "It is an opinionated component library with a stated non-generic aesthetic (luxury dark theme) and real reusable components, which is exactly what the intent asks for.",
+    "plain": "A ready-made set of website building blocks such as buttons and menus, all styled to look dark, glossy and villain-like. Using it would give your app a striking, consistent look instead of the usual plain template appearance.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_0b1145a394544437",
+    "requirementId": "req_mxplaolzs1",
+    "repoId": 295992065,
+    "repoFullName": "tailwindlabs/headlessui",
+    "claim": "Headless UI is described as completely unstyled, fully accessible UI components, with source code showing a button primitive that wires up focus, hover, and disabled behavior without imposing visual styles.",
+    "evidenceIds": [
+     "ev_47fd79bc9c6d4e3f"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"unstyled accessible components\" returned tailwindlabs/headlessui",
+      "locator": "https://github.com/tailwindlabs/headlessui"
+     },
+     {
+      "edgeId": null,
+      "label": "Read packages/@headlessui-react/src/components/button/button.tsx at eea57cf",
+      "locator": "https://github.com/tailwindlabs/headlessui/blob/eea57cf46fd6767ed1059012f7073b88eb159fba/packages/%40headlessui-react/src/components/button/button.tsx#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "MIT",
+    "useMode": "install",
+    "caveats": [
+     "Has test files; they were not run."
+    ],
+    "verification": "source-verified",
+    "rationale": "Directly serves the intent and is a well-known reference implementation; the excerpt confirms primitives that handle interaction and accessibility while remaining unstyled. Found through search for \"unstyled accessible components\".",
+    "rank": 1,
+    "fit": "strong",
+    "fitReason": "Directly serves the intent and is a well-known reference implementation; the excerpt confirms primitives that handle interaction and accessibility while remaining unstyled.",
+    "plain": "This is a well-known collection of interface pieces that come with no visual styling, just the accessibility and interaction logic, so you can apply your own design without fighting built-in looks.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_4b8d2aeaa75a4fb1",
+    "requirementId": "req_mxplaolzs2",
+    "repoId": 1444794403,
+    "repoFullName": "danieldev23/fluent-blue",
+    "claim": "Lets a developer register a custom named theme with its own colours and radius tokens via ThemeManager.register_theme and scale type with configure(font_scale=...).",
+    "evidenceIds": [
+     "ev_0cd91217e7e24268"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"design tokens theming\" returned danieldev23/fluent-blue",
+      "locator": "https://github.com/danieldev23/fluent-blue"
+     },
+     {
+      "edgeId": null,
+      "label": "Read README.md at bf296cb",
+      "locator": "https://github.com/danieldev23/fluent-blue/blob/bf296cb2937b2d942cddbc53bacfe9d648e20b0a/README.md#L229-L252"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "MIT",
+    "useMode": "install",
+    "caveats": [
+     "Has test files; they were not run."
+    ],
+    "verification": "docs-only",
+    "rationale": "It is a token-driven UI system whose theming API accepts arbitrary colour and radius tokens plus a font scale, which is exactly the kind of deep per-project visual customization the intent asks for. Found through search for \"design tokens theming\".",
+    "rank": 1,
+    "fit": "strong",
+    "fitReason": "It is a token-driven UI system whose theming API accepts arbitrary colour and radius tokens plus a font scale, which is exactly the kind of deep per-project visual customization the intent asks for.",
+    "plain": "A ready-made set of interface components for desktop apps that lets each project plug in its own colours, rounded corners and text sizes, so every product can get a distinct look without rebuilding the interface.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_62a6fc4744b04220",
+    "requirementId": "req_mxplaolzs3",
+    "repoId": 823738767,
+    "repoFullName": "ibelick/motion-primitives",
+    "claim": "Provides an AnimatedBackground component that animates a highlight between tabs using a spring transition and responds to hover, giving tabs a polished sliding indicator.",
+    "evidenceIds": [
+     "ev_4acd4ca386fe416f"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"ui motion primitives\" returned ibelick/motion-primitives",
+      "locator": "https://github.com/ibelick/motion-primitives"
+     },
+     {
+      "edgeId": null,
+      "label": "Read app/docs/animated-background/animated-tabs-hover.tsx at 120f64f",
+      "locator": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-background/animated-tabs-hover.tsx#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "MIT",
+    "useMode": "install",
+    "caveats": [],
+    "verification": "source-verified",
+    "rationale": "Directly supplies reusable animated UI primitives; the excerpt shows a hover-driven, spring-physics micro-interaction for tabs rather than static styling. Found through search for \"ui motion primitives\".",
+    "rank": 1,
+    "fit": "strong",
+    "fitReason": "Directly supplies reusable animated UI primitives; the excerpt shows a hover-driven, spring-physics micro-interaction for tabs rather than static styling.",
+    "plain": "This is a set of ready-made animated interface pieces. It would let you add smooth, springy hover effects like a sliding highlight behind tabs without building the animation yourself.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_19191ec282fd417b",
+    "requirementId": "req_mxplaolzs1",
+    "repoId": 557759254,
+    "repoFullName": "chakra-ui/ark",
+    "claim": "Ark provides unstyled, accessible UI components that work across React, Vue, Solid, and Svelte, with a source file showing an accordion component built on a headless state library.",
+    "evidenceIds": [
+     "ev_1baac7db492f4717"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"headless ui primitives\" returned chakra-ui/ark",
+      "locator": "https://github.com/chakra-ui/ark"
+     },
+     {
+      "edgeId": null,
+      "label": "Read packages/react/src/components/accordion/accordion-root.tsx at 987062b",
+      "locator": "https://github.com/chakra-ui/ark/blob/987062be4dd26217071c7e070f7ac66435a44a2e/packages/react/src/components/accordion/accordion-root.tsx#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "MIT",
+    "useMode": "install",
+    "caveats": [
+     "Has test files; they were not run."
+    ],
+    "verification": "source-verified",
+    "rationale": "Directly serves the intent and adds framework flexibility; the excerpt shows actual headless primitives wrapping behavior and accessibility logic without styling. Found through search for \"headless ui primitives\".",
+    "rank": 2,
+    "fit": "strong",
+    "fitReason": "Directly serves the intent and adds framework flexibility; the excerpt shows actual headless primitives wrapping behavior and accessibility logic without styling.",
+    "plain": "This project gives you the working parts of common interface widgets, like expandable sections, with all the accessibility built in but no visual design, so your team can style them however you like and reuse them across different web frameworks.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_61bf506f8cc04eb2",
+    "requirementId": "req_mxplaolzs2",
+    "repoId": 399459092,
+    "repoFullName": "nl-design-system/themes",
+    "claim": "Uses Style Dictionary with token-transformer integration to build design-token packages into generated CSS property files that form organisation themes.",
+    "evidenceIds": [
+     "ev_78378841f4a04253"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"design tokens theming\" returned nl-design-system/themes",
+      "locator": "https://github.com/nl-design-system/themes"
+     },
+     {
+      "edgeId": null,
+      "label": "Read packages/basis-design-tokens/style-dictionary.config.mjs at 05c0592",
+      "locator": "https://github.com/nl-design-system/themes/blob/05c059269690bee0ed238367e3f786f6db4f4712/packages/basis-design-tokens/style-dictionary.config.mjs#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "EUPL-1.2",
+    "useMode": "study",
+    "caveats": [
+     "EUPL-1.2 is copyleft; reuse carries obligations.",
+     "Has test files; they were not run."
+    ],
+    "verification": "source-verified",
+    "rationale": "It shows a working token-to-theme build pipeline, but it is a published collection of predefined organisational themes rather than a tool for freely customising any project's tokens. Found through search for \"design tokens theming\".",
+    "rank": 2,
+    "fit": "partial",
+    "fitReason": "It shows a working token-to-theme build pipeline, but it is a published collection of predefined organisational themes rather than a tool for freely customising any project's tokens.",
+    "plain": "A library of pre-made colour and style themes for organisations, produced from shared design tokens — useful as ready themes or as a model for how to turn tokens into themes, but not a customisation toolkit for your own project.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_14305b397d35498a",
+    "requirementId": "req_mxplaolzs3",
+    "repoId": 695215907,
+    "repoFullName": "ibelick/animation",
+    "claim": "Ships prebuilt animation components such as FlipX, FlipInX, Bounce and Swing that wrap content and apply named animation classes.",
+    "evidenceIds": [
+     "ev_4a411b199f4f4e58"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search reached ibelick/motion-primitives",
+      "locator": "https://github.com/ibelick/motion-primitives"
+     },
+     {
+      "edgeId": "edge_fe5d984b2e76b8a4",
+      "label": "ibelick contributed to ibelick/motion-primitives",
+      "locator": "https://github.com/ibelick/motion-primitives/graphs/contributors"
+     },
+     {
+      "edgeId": "edge_8b7028931f97f017",
+      "label": "ibelick owns ibelick/animation",
+      "locator": "https://github.com/ibelick"
+     },
+     {
+      "edgeId": null,
+      "label": "Read components/app/animations.tsx at 6ebf171",
+      "locator": "https://github.com/ibelick/animation/blob/6ebf1716b3b9e36ec6052796618e34bc7706cd52/components/app/animations.tsx#L163-L186"
+     }
+    ],
+    "discoveredVia": "graph",
+    "license": null,
+    "useMode": "study",
+    "caveats": [
+     "No license detected. Treat as all rights reserved: study only.",
+     "No pushes since 2023-10-05."
+    ],
+    "verification": "source-verified",
+    "rationale": "Provides a ready-made library of entrance and attention animations that can be dropped into an interface for polish, matching the intent directly. Found through ibelick, a contributor to ibelick/motion-primitives.",
+    "rank": 2,
+    "fit": "strong",
+    "fitReason": "Provides a ready-made library of entrance and attention animations that can be dropped into an interface for polish, matching the intent directly.",
+    "plain": "This is a collection of copy-and-paste animations for web interfaces. It would let you make elements flip, bounce or swing in as they appear, giving your product a more crafted feel without writing animation code.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_9729167cc3224b98",
+    "requirementId": "req_mxplaolzs0",
+    "repoId": 846123842,
+    "repoFullName": "lumm-c/pixie-ui",
+    "claim": "Ships a PuffButton React component that pulls font family, font weight and brand colors from a shared theme provider, alongside a graphic asset, to produce a playful cartoon-style button.",
+    "evidenceIds": [
+     "ev_487838f445774241"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"distinctive ui components\" returned lumm-c/pixie-ui",
+      "locator": "https://github.com/lumm-c/pixie-ui"
+     },
+     {
+      "edgeId": null,
+      "label": "Read src/components/buttons/PuffButton.jsx at b61d713",
+      "locator": "https://github.com/lumm-c/pixie-ui/blob/b61d7132329373b2778b2a210d658f698102b80c/src/components/buttons/PuffButton.jsx#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": null,
+    "useMode": "study",
+    "caveats": [
+     "No license detected. Treat as all rights reserved: study only.",
+     "No pushes since 2024-09-01."
+    ],
+    "verification": "source-verified",
+    "rationale": "It is a themed React component library explicitly aimed at a cute, distinctive look, so it directly serves the goal of avoiding generic default styling. Found through search for \"distinctive ui components\".",
+    "rank": 2,
+    "fit": "strong",
+    "fitReason": "It is a themed React component library explicitly aimed at a cute, distinctive look, so it directly serves the goal of avoiding generic default styling.",
+    "plain": "A collection of cheerful, rounded, cartoon-like pieces for building apps, such as puffy buttons, all controlled from one shared style setting. Using it would make your product feel playful and hand-crafted rather than like a standard off-the-shelf template.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_e7bfd28bbfd44acb",
+    "requirementId": "req_mxplaolzs0",
+    "repoId": 1302826522,
+    "repoFullName": "DavidHDev/canvas-ui",
+    "claim": "Detects whether the user's browser supports WebGPU and falls back to WebGL for its canvas effects renderer.",
+    "evidenceIds": [
+     "ev_5d14392858674cbc"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"creative react components\" returned DavidHDev/canvas-ui",
+      "locator": "https://github.com/DavidHDev/canvas-ui"
+     },
+     {
+      "edgeId": null,
+      "label": "Read src/components/docs/live-renderer.ts at 004b833",
+      "locator": "https://github.com/DavidHDev/canvas-ui/blob/004b8332a4cc63b49a0d56c62a5f34e1245c75ee/src/components/docs/live-renderer.ts#L1-L16"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": null,
+    "useMode": "study",
+    "caveats": [
+     "No license detected. Treat as all rights reserved: study only."
+    ],
+    "verification": "source-verified",
+    "rationale": "It offers distinctive visual effects (WebGL/WebGPU layered over real HTML) rather than a general set of themed UI controls, and the excerpt shows only renderer feature detection, so it is a useful ingredient for visual distinctiveness but not a full component library. Found through search for \"creative react components\".",
+    "rank": 3,
+    "fit": "partial",
+    "fitReason": "It offers distinctive visual effects (WebGL/WebGPU layered over real HTML) rather than a general set of themed UI controls, and the excerpt shows only renderer feature detection, so it is a useful ingredient for visual distinctiveness but not a full component library.",
+    "plain": "This project gives you eye-catching animated visual effects that can sit behind or on top of normal web content. It would make parts of your app look memorable, but it doesn't supply a full set of everyday controls like buttons and forms.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_4290ac3a15574a66",
+    "requirementId": "req_mxplaolzs1",
+    "repoId": 762289766,
+    "repoFullName": "mui/base-ui",
+    "claim": "Base UI is described in its README as an unstyled UI component library for building accessible user interfaces, giving builders primitives with no default theme to override.",
+    "evidenceIds": [
+     "ev_5bd03e7ac26d4b17"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"unstyled accessible components\" returned mui/base-ui",
+      "locator": "https://github.com/mui/base-ui"
+     },
+     {
+      "edgeId": null,
+      "label": "Read README.md at f4b2a21",
+      "locator": "https://github.com/mui/base-ui/blob/f4b2a21c6fd872ac9577b124934d8bd27ea7894c/README.md#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "MIT",
+    "useMode": "install",
+    "caveats": [
+     "Has test files; they were not run."
+    ],
+    "verification": "docs-only",
+    "rationale": "Directly matches the intent: unstyled, accessible components from an established team, positioned explicitly as a no-theme foundation for custom design systems. Found through search for \"unstyled accessible components\".",
+    "rank": 3,
+    "fit": "strong",
+    "fitReason": "Directly matches the intent: unstyled, accessible components from an established team, positioned explicitly as a no-theme foundation for custom design systems.",
+    "plain": "This is a set of ready-made interface building blocks that handle accessibility and behavior but come with no visual styling at all, so you can make them look exactly how you want for your product.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_5c7153a39d6447a0",
+    "requirementId": "req_mxplaolzs2",
+    "repoId": 177318957,
+    "repoFullName": "system-ui/theme-specification",
+    "claim": "Defines a general-purpose theme object format for storing design system style values, scales, and design tokens, decoupled from any library implementation.",
+    "evidenceIds": [
+     "ev_f33331b6295c49a1"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"design tokens theming\" returned system-ui/theme-specification",
+      "locator": "https://github.com/system-ui/theme-specification"
+     },
+     {
+      "edgeId": null,
+      "label": "Read README.md at 05fbbc7",
+      "locator": "https://github.com/system-ui/theme-specification/blob/05fbbc7b6290492d9b6449920c4b05b8fe349e19/README.md#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": null,
+    "useMode": "study",
+    "caveats": [
+     "No license detected. Treat as all rights reserved: study only.",
+     "No pushes since 2024-02-15."
+    ],
+    "verification": "docs-only",
+    "rationale": "It directly addresses the concept of design tokens and theme objects, but it is only a written specification with no implementation, so a team would still need to build the actual theming machinery. Found through search for \"design tokens theming\".",
+    "rank": 3,
+    "fit": "partial",
+    "fitReason": "It directly addresses the concept of design tokens and theme objects, but it is only a written specification with no implementation, so a team would still need to build the actual theming machinery.",
+    "plain": "This is a shared blueprint for describing a product's colours, spacing and text sizes in one place, so different projects can each define their own look — but it gives you the rules, not the working software.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_5ce53e8026e94a2f",
+    "requirementId": "req_mxplaolzs3",
+    "repoId": 904091501,
+    "repoFullName": "Sardar1208/react-native-micro-interactions",
+    "claim": "Exports a useAnimation hook that runs named micro-interaction presets including buzz, click, popIn, dropIn and horizontal or vertical text slides.",
+    "evidenceIds": [
+     "ev_e144c7edd3fc446c"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"micro interaction animations\" returned Sardar1208/react-native-micro-interactions",
+      "locator": "https://github.com/Sardar1208/react-native-micro-interactions"
+     },
+     {
+      "edgeId": null,
+      "label": "Read src/hooks/useAnimation.tsx at d07eb22",
+      "locator": "https://github.com/Sardar1208/react-native-micro-interactions/blob/d07eb22ccd1eee53b96762f35b815e9851336d17/src/hooks/useAnimation.tsx#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "MIT",
+    "useMode": "adapt",
+    "caveats": [
+     "Has test files; they were not run."
+    ],
+    "verification": "source-verified",
+    "rationale": "Explicitly targets subtle micro-interactions with a catalog of ready-made animation presets, which is exactly the intent. Found through search for \"micro interaction animations\".",
+    "rank": 3,
+    "fit": "strong",
+    "fitReason": "Explicitly targets subtle micro-interactions with a catalog of ready-made animation presets, which is exactly the intent.",
+    "plain": "This is a library of small, subtle animations for mobile apps. It would let you add tactile feedback like a click pulse, a pop-in, a shake or a sliding text reveal with a single choice from a menu of effects.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_3dbc61d702984832",
+    "requirementId": "req_mxplaolzs0",
+    "repoId": 1053243730,
+    "repoFullName": "krutikkkkkkkkk/creative-ui",
+    "claim": "Generates a structured 'direction card' that lays out do's, don'ts and which components fit a given design direction as plain HTML sections.",
+    "evidenceIds": [
+     "ev_f89b56d1775d4358"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"creative react components\" returned krutikkkkkkkkk/creative-ui",
+      "locator": "https://github.com/krutikkkkkkkkk/creative-ui"
+     },
+     {
+      "edgeId": null,
+      "label": "Read cards/direction-card/main.ts at 40605f9",
+      "locator": "https://github.com/krutikkkkkkkkk/creative-ui/blob/40605f97220d5d506c79245f17b62386bfb95da5/cards/direction-card/main.ts#L151-L174"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "MIT",
+    "useMode": "adapt",
+    "caveats": [
+     "Has test files; they were not run."
+    ],
+    "verification": "source-verified",
+    "rationale": "The visible code produces design-guidance documents rather than styled interface components, so it helps steer toward a distinctive look but does not itself ship the themed components the intent is about. Found through search for \"creative react components\".",
+    "rank": 4,
+    "fit": "partial",
+    "fitReason": "The visible code produces design-guidance documents rather than styled interface components, so it helps steer toward a distinctive look but does not itself ship the themed components the intent is about.",
+    "plain": "This is a bundle of design recipes and a few components that you add to an existing website project; the part shown generates written design guidance about what to do and avoid. It could help your team choose a bolder visual direction, though the actual good-looking controls are only part of what it offers.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_d88421bb1da94b08",
+    "requirementId": "req_mxplaolzs1",
+    "repoId": 657119460,
+    "repoFullName": "unovue/reka-ui",
+    "claim": "Reka UI is a Vue 3 headless component library, described in its own notes as a headless component library, meaning it ships accessible component behavior without styling.",
+    "evidenceIds": [
+     "ev_98041e5cca964750"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"headless ui primitives\" returned unovue/reka-ui",
+      "locator": "https://github.com/unovue/reka-ui"
+     },
+     {
+      "edgeId": null,
+      "label": "Read CLAUDE.md at bd582a1",
+      "locator": "https://github.com/unovue/reka-ui/blob/bd582a15a1fad67df6ee46204e3a47aa23cfba99/CLAUDE.md#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "MIT",
+    "useMode": "install",
+    "caveats": [
+     "Has test files; they were not run."
+    ],
+    "verification": "docs-only",
+    "rationale": "Matches the intent squarely for Vue-based products: headless, accessible primitives that let the builder own the appearance. Found through search for \"headless ui primitives\".",
+    "rank": 4,
+    "fit": "strong",
+    "fitReason": "Matches the intent squarely for Vue-based products: headless, accessible primitives that let the builder own the appearance.",
+    "plain": "This is a toolkit of ready-made interface components for websites built with a popular framework, where all the behavior and accessibility are handled but the look is left entirely to you.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_1a54d65500f84c42",
+    "requirementId": "req_mxplaolzs3",
+    "repoId": 638547900,
+    "repoFullName": "ibelick/ui-snippets",
+    "claim": "The CardTilt component throttles pointer movement and uses the cursor position to rotate a card, creating a responsive tilt effect on hover.",
+    "evidenceIds": [
+     "ev_b8dba086bb0e46e0"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search reached ibelick/motion-primitives",
+      "locator": "https://github.com/ibelick/motion-primitives"
+     },
+     {
+      "edgeId": "edge_fe5d984b2e76b8a4",
+      "label": "ibelick contributed to ibelick/motion-primitives",
+      "locator": "https://github.com/ibelick/motion-primitives/graphs/contributors"
+     },
+     {
+      "edgeId": "edge_864904749d3cf295",
+      "label": "ibelick owns ibelick/ui-snippets",
+      "locator": "https://github.com/ibelick"
+     },
+     {
+      "edgeId": null,
+      "label": "Read components/lab/card/CardTilt.tsx at 3c66829",
+      "locator": "https://github.com/ibelick/ui-snippets/blob/3c668290811702aca80f0b3cdcd843b85095ca91/components/lab/card/CardTilt.tsx#L1-L24"
+     }
+    ],
+    "discoveredVia": "graph",
+    "license": null,
+    "useMode": "study",
+    "caveats": [
+     "No license detected. Treat as all rights reserved: study only.",
+     "No pushes since 2024-07-31."
+    ],
+    "verification": "source-verified",
+    "rationale": "Demonstrates a crafted, pointer-reactive micro-interaction that makes a static card feel tactile. Found through ibelick, a contributor to ibelick/motion-primitives.",
+    "rank": 4,
+    "fit": "strong",
+    "fitReason": "Demonstrates a crafted, pointer-reactive micro-interaction that makes a static card feel tactile.",
+    "plain": "This is a set of visual effects for web interfaces, including a card that tilts as the pointer moves over it. For your idea it would show how to add small, satisfying reactions to mouse movement that make screens feel alive.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_cc11cb96f5d541c7",
+    "requirementId": "req_mxplaolzs3",
+    "repoId": 74297382,
+    "repoFullName": "reactjs/react-transition-group",
+    "claim": "Its CSSTransition component applies sequenced enter and exit CSS classes so opacity and other properties animate when an element enters or leaves the DOM.",
+    "evidenceIds": [
+     "ev_29c3f665786d422c"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"react animation components\" returned reactjs/react-transition-group",
+      "locator": "https://github.com/reactjs/react-transition-group"
+     },
+     {
+      "edgeId": null,
+      "label": "Read src/CSSTransition.js at 2989b5b",
+      "locator": "https://github.com/reactjs/react-transition-group/blob/2989b5b87b4b4d1001f21c8efa503049ffb4fe8d/src/CSSTransition.js#L61-L84"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": null,
+    "useMode": "study",
+    "caveats": [
+     "No license detected. Treat as all rights reserved: study only.",
+     "Has test files; they were not run."
+    ],
+    "verification": "source-verified",
+    "rationale": "It is a general-purpose transition utility for mounting and unmounting elements; it enables polish but leaves the actual micro-interaction design to your own CSS. Found through search for \"react animation components\".",
+    "rank": 5,
+    "fit": "partial",
+    "fitReason": "It is a general-purpose transition utility for mounting and unmounting elements; it enables polish but leaves the actual micro-interaction design to your own CSS.",
+    "plain": "This is a widely used helper for making elements fade or move in and out smoothly when they appear or disappear. For your idea it is plumbing you could build polished reveal animations on top of, not a set of ready-made effects.",
+    "decision": "none"
+   }
+  ],
+  "evidence": [
+   {
+    "id": "ev_149a85d8bd3c466c",
+    "repoId": 1107589912,
+    "repoFullName": "MrRyzen/villain-ui",
+    "sha": "58045283161955357daa7559c2bdca0b17fc34a7",
+    "path": "src/components/buttons/Button.svelte",
+    "symbol": "Props",
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "code",
+    "url": "https://github.com/MrRyzen/villain-ui/blob/58045283161955357daa7559c2bdca0b17fc34a7/src/components/buttons/Button.svelte#L1-L24",
+    "observedAt": "2026-12-16T03:47:44.722Z",
+    "excerpt": "<script lang=\"ts\">\n  import { variantClasses, sizeClasses, disabledClasses } from './buttonClasses';\n\n  export interface Props {\n    variant?: 'primary' | 'secondary' | 'ghost' | 'danger';\n    size?: 'sm' | 'md' | 'lg';\n    disabled?: boolean;\n    type?: 'button' | 'submit' | 'reset';\n    onclick?: (event: MouseEvent) => void;\n    iconBefore?: import('svelte').Snippet;\n    iconAfter?: import('svelte').Snippet;\n    children?: import('svelte').Snippet;\n    class?: string;\n  }\n\n  let {\n    variant = 'primary',\n    size = 'md',\n    disabled = false,\n    type = 'button',\n    onclick,\n    iconBefore,\n    iconAfter,\n    class: className = '',",
+    "contentHash": "dfaf7effff79ceb1aa57725d46bb917ca09d7e17ca22a3af3b6cac442d2880ef",
+    "claim": "Provides a Svelte 5 button component with primary, secondary, ghost and danger variants whose styling is delegated to a shared class module, as part of a deliberately dark 'villain' themed component library.",
+    "limitations": [
+     "Read statically; not executed.",
+     "Requirement keywords do not appear in this file; fit was judged by the model."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_5d14392858674cbc",
+    "repoId": 1302826522,
+    "repoFullName": "DavidHDev/canvas-ui",
+    "sha": "004b8332a4cc63b49a0d56c62a5f34e1245c75ee",
+    "path": "src/components/docs/live-renderer.ts",
+    "symbol": "RendererId",
+    "lineStart": 1,
+    "lineEnd": 16,
+    "sourceKind": "code",
+    "url": "https://github.com/DavidHDev/canvas-ui/blob/004b8332a4cc63b49a0d56c62a5f34e1245c75ee/src/components/docs/live-renderer.ts#L1-L16",
+    "observedAt": "2026-12-16T03:47:44.895Z",
+    "excerpt": "",
+    "contentHash": "0e6cab5bb8bcc1df10639423605f8be5dd3f803f194e5803bca69e0737b7a6c8",
+    "claim": "Detects whether the user's browser supports WebGPU and falls back to WebGL for its canvas effects renderer.",
+    "limitations": [
+     "Read statically; not executed."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_f89b56d1775d4358",
+    "repoId": 1053243730,
+    "repoFullName": "krutikkkkkkkkk/creative-ui",
+    "sha": "40605f97220d5d506c79245f17b62386bfb95da5",
+    "path": "cards/direction-card/main.ts",
+    "symbol": null,
+    "lineStart": 151,
+    "lineEnd": 174,
+    "sourceKind": "code",
+    "url": "https://github.com/krutikkkkkkkkk/creative-ui/blob/40605f97220d5d506c79245f17b62386bfb95da5/cards/direction-card/main.ts#L151-L174",
+    "observedAt": "2026-12-16T03:47:45.139Z",
+    "excerpt": "          \"section\",\n          {},\n          h(\n            \"div\",\n            { class: \"columns\" },\n            d.do.length ? h(\"div\", { class: \"do\" }, sectionHead(\"Do\"), bullets(d.do)) : null,\n            d.dont.length ? h(\"div\", { class: \"dont\" }, sectionHead(\"Don't\"), bullets(d.dont)) : null,\n          ),\n        ),\n      ),\n    )\n  }\n\n  if (d.components?.length) {\n    blocks.push(\n      enter(\n        h(\n          \"section\",\n          {},\n          sectionHead(\"Components that fit\"),\n          h(\n            \"div\",\n            { class: \"components\" },\n            ...d.components.map((name) =>",
+    "contentHash": "a26ec6c79175e60d902d88028f0780eebcc16199171d56bd5d6a73b14ce7cbc9",
+    "claim": "Generates a structured 'direction card' that lays out do's, don'ts and which components fit a given design direction as plain HTML sections.",
+    "limitations": [
+     "Read statically; not executed."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_487838f445774241",
+    "repoId": 846123842,
+    "repoFullName": "lumm-c/pixie-ui",
+    "sha": "b61d7132329373b2778b2a210d658f698102b80c",
+    "path": "src/components/buttons/PuffButton.jsx",
+    "symbol": null,
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "code",
+    "url": "https://github.com/lumm-c/pixie-ui/blob/b61d7132329373b2778b2a210d658f698102b80c/src/components/buttons/PuffButton.jsx#L1-L24",
+    "observedAt": "2026-12-16T03:47:45.334Z",
+    "excerpt": "",
+    "contentHash": "cb6229048c124d8d5b1508db3561bb1777dc971d7a43c6a7c5fc3049f722f9c4",
+    "claim": "Ships a PuffButton React component that pulls font family, font weight and brand colors from a shared theme provider, alongside a graphic asset, to produce a playful cartoon-style button.",
+    "limitations": [
+     "Read statically; not executed."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_5bd03e7ac26d4b17",
+    "repoId": 762289766,
+    "repoFullName": "mui/base-ui",
+    "sha": "f4b2a21c6fd872ac9577b124934d8bd27ea7894c",
+    "path": "README.md",
+    "symbol": null,
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "docs",
+    "url": "https://github.com/mui/base-ui/blob/f4b2a21c6fd872ac9577b124934d8bd27ea7894c/README.md#L1-L24",
+    "observedAt": "2026-12-16T03:48:11.939Z",
+    "excerpt": "# Base UI\n\nFrom the creators of Radix, Floating UI, and Material UI, Base UI is an unstyled UI component library for building accessible user interfaces.\n\n---\n\n## Documentation\n\nTo get started, check out the [Base UI documentation](https://base-ui.com/react/overview/quick-start).\n\n## Contributing\n\nRead our [contributing guide](/CONTRIBUTING.md) to learn about our development process, how to propose bug fixes and improvements, and how to build and test your changes.\n\n## Releases\n\nTo see the latest updates, check out the [releases](https://base-ui.com/react/overview/releases).\n\n## Community\n\n- **Discord** For community support, questions, and tips, join our [Discord](https://discord.gg/g6C3hUtuxz).\n- **X** To stay up-to-date on new releases and announcements follow [Base UI on X](https://x.com/base_ui).\n- **Bluesky** We're also on [Bluesky](https://bsky.app/profile/base-ui.com).\n",
+    "contentHash": "8122d231cd78683c8c36b12e97756de09a6705a3161d19f6455a7fa4f8c8dc3c",
+    "claim": "Base UI is described in its README as an unstyled UI component library for building accessible user interfaces, giving builders primitives with no default theme to override.",
+    "limitations": [
+     "Read statically; not executed.",
+     "Documentation claim, not source code."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_1baac7db492f4717",
+    "repoId": 557759254,
+    "repoFullName": "chakra-ui/ark",
+    "sha": "987062be4dd26217071c7e070f7ac66435a44a2e",
+    "path": "packages/react/src/components/accordion/accordion-root.tsx",
+    "symbol": "RenderStrategyProps",
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "code",
+    "url": "https://github.com/chakra-ui/ark/blob/987062be4dd26217071c7e070f7ac66435a44a2e/packages/react/src/components/accordion/accordion-root.tsx#L1-L24",
+    "observedAt": "2026-12-16T03:48:12.110Z",
+    "excerpt": "'use client'\n\nimport { mergeProps } from '@zag-js/react'\nimport { forwardRef } from 'react'\nimport type { Assign } from '../../types.ts'\nimport { createSplitProps } from '../../utils/create-split-props.ts'\nimport {\n  type RenderStrategyProps,\n  RenderStrategyPropsProvider,\n  splitRenderStrategyProps,\n} from '../../utils/render-strategy.ts'\nimport { type HTMLProps, type PolymorphicProps, ark } from '../factory.ts'\nimport { type UseAccordionProps, useAccordion } from './use-accordion.ts'\nimport { AccordionProvider } from './use-accordion-context.ts'\n\nexport interface AccordionRootBaseProps extends UseAccordionProps, RenderStrategyProps, PolymorphicProps {}\nexport interface AccordionRootProps extends Assign<HTMLProps<'div'>, AccordionRootBaseProps> {}\n\nconst splitRootProps = createSplitProps<UseAccordionProps>()\n\nexport const AccordionRoot = forwardRef<HTMLDivElement, AccordionRootProps>((props, ref) => {\n  const [renderStrategyProps, accordionProps] = splitRenderStrategyProps(props)\n  const [useAccordionProps, localProps] = splitRootProps(accordionProps, [\n    'collapsible',",
+    "contentHash": "cf112113e1a596759344712f61153c213aa1fda8336a9f9da14ed9d46be517a7",
+    "claim": "Ark provides unstyled, accessible UI components that work across React, Vue, Solid, and Svelte, with a source file showing an accordion component built on a headless state library.",
+    "limitations": [
+     "Read statically; not executed.",
+     "Requirement keywords do not appear in this file; fit was judged by the model."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_98041e5cca964750",
+    "repoId": 657119460,
+    "repoFullName": "unovue/reka-ui",
+    "sha": "bd582a15a1fad67df6ee46204e3a47aa23cfba99",
+    "path": "CLAUDE.md",
+    "symbol": null,
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "docs",
+    "url": "https://github.com/unovue/reka-ui/blob/bd582a15a1fad67df6ee46204e3a47aa23cfba99/CLAUDE.md#L1-L24",
+    "observedAt": "2026-12-16T03:48:12.326Z",
+    "excerpt": "# reka-ui — agent notes\n\nVue 3 headless component library. pnpm monorepo. Node ≥ 22, pnpm 12.\n\n## Commands (from repo root)\n- Install: `pnpm i`\n- Test (one-shot): `pnpm --filter reka-ui exec vitest run [path]`  (`pnpm test` = watch mode — avoid in automation)\n- Browser tests (real Chromium, `*.browser.test.ts`): `pnpm test:browser` (first run: `pnpm --filter reka-ui exec playwright install chromium`)\n- Coverage: `pnpm --filter reka-ui test:coverage`\n- Type-check: `pnpm --filter reka-ui type-check`\n- Lint: `pnpm lint` (fix: `pnpm lint:fix`)\n- Build: `pnpm --filter reka-ui build` (vue-tsc + tsdown)\n- Published package check (publint, attw, Node load of every `exports` entry, consumer type-check): `pnpm build && pnpm package:check`\n- Regenerate API docs after changing public props/emits/slots: `pnpm docs:gen`\n\n## Layout\n- `packages/core/src/<Family>/` — one dir per component family; parts named `<Family><Part>.vue`; each family has `index.ts`; public surface = `packages/core/src/index.ts`.\n- `packages/core/src/shared/` — shared composables (`createContext`, `useForwardExpose`, prop/emit forwarding, …).\n- `packages/core/src/date/` — date/calendar utilities.\n- `packages/plugins` — build",
+    "contentHash": "c0e912f0fc78ee101536b3a2b49c1c97010c1d2e37d66dfe1c0aefccd25cc295",
+    "claim": "Reka UI is a Vue 3 headless component library, described in its own notes as a headless component library, meaning it ships accessible component behavior without styling.",
+    "limitations": [
+     "Read statically; not executed.",
+     "Documentation claim, not source code."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_47fd79bc9c6d4e3f",
+    "repoId": 295992065,
+    "repoFullName": "tailwindlabs/headlessui",
+    "sha": "eea57cf46fd6767ed1059012f7073b88eb159fba",
+    "path": "packages/@headlessui-react/src/components/button/button.tsx",
+    "symbol": "ElementType",
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "code",
+    "url": "https://github.com/tailwindlabs/headlessui/blob/eea57cf46fd6767ed1059012f7073b88eb159fba/packages/%40headlessui-react/src/components/button/button.tsx#L1-L24",
+    "observedAt": "2026-12-16T03:48:12.506Z",
+    "excerpt": "'use client'\n\nimport { useFocusRing } from '@react-aria/focus'\nimport { useHover } from '@react-aria/interactions'\nimport { type ElementType, type Ref } from 'react'\nimport { useActivePress } from '../../hooks/use-active-press'\nimport { useSlot } from '../../hooks/use-slot'\nimport { useDisabled } from '../../internal/disabled'\nimport type { Props } from '../../types'\nimport {\n  forwardRefWithAs,\n  mergeProps,\n  useRender,\n  type HasDisplayName,\n  type RefProp,\n} from '../../utils/render'\n\nlet DEFAULT_BUTTON_TAG = 'button' as const\n\ntype ButtonRenderPropArg = {\n  disabled: boolean\n  hover: boolean\n  focus: boolean\n  active: boolean",
+    "contentHash": "b13ddbf5cea93ca80a2a3a3c36b1b4adc739ed834fad2d0966b928b8d3e57f4d",
+    "claim": "Headless UI is described as completely unstyled, fully accessible UI components, with source code showing a button primitive that wires up focus, hover, and disabled behavior without imposing visual styles.",
+    "limitations": [
+     "Read statically; not executed."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_f33331b6295c49a1",
+    "repoId": 177318957,
+    "repoFullName": "system-ui/theme-specification",
+    "sha": "05fbbc7b6290492d9b6449920c4b05b8fe349e19",
+    "path": "README.md",
+    "symbol": null,
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "docs",
+    "url": "https://github.com/system-ui/theme-specification/blob/05fbbc7b6290492d9b6449920c4b05b8fe349e19/README.md#L1-L24",
+    "observedAt": "2026-12-16T03:48:58.328Z",
+    "excerpt": "",
+    "contentHash": "bf4099cecc4acbe3c1d3838a35ca630109d0eab7f69820649666cda9fad005b5",
+    "claim": "Defines a general-purpose theme object format for storing design system style values, scales, and design tokens, decoupled from any library implementation.",
+    "limitations": [
+     "Read statically; not executed.",
+     "Documentation claim, not source code."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_0cd91217e7e24268",
+    "repoId": 1444794403,
+    "repoFullName": "danieldev23/fluent-blue",
+    "sha": "bf296cb2937b2d942cddbc53bacfe9d648e20b0a",
+    "path": "README.md",
+    "symbol": null,
+    "lineStart": 229,
+    "lineEnd": 252,
+    "sourceKind": "docs",
+    "url": "https://github.com/danieldev23/fluent-blue/blob/bf296cb2937b2d942cddbc53bacfe9d648e20b0a/README.md#L229-L252",
+    "observedAt": "2026-12-16T03:48:58.513Z",
+    "excerpt": "from fluent_blue import ThemeManager, configure\n\nThemeManager.set_theme(\"dark\")\nThemeManager.toggle()                                   # light <-> dark\nThemeManager.theme_changed.connect(lambda name: print(\"now\", name))\n\nThemeManager.register_theme(\"ocean\", {\n    \"base\": \"dark\",\n    \"colors\": {\"primary\": \"#0EA5E9\", \"background\": \"#06121C\", \"surface\": \"#0B1A27\", \"text_primary\": \"#E6F4FF\"},\n    \"tokens\": {\"radius\": {\"md\": 8, \"lg\": 12}},\n})\nconfigure(font_scale=1.15, animations=False)            # scalable type, reduced motion\n```\n\nRead tokens anywhere: `ThemeManager.color(\"text-secondary\")`, `ThemeManager.qcolor(\"primary\")`, `ThemeManager.spacing(4)`, `ThemeManager.radius(\"lg\")`, `ThemeManager.font(\"heading-2\")`. Custom widgets subclass `ThemedMixin`, call `bind_theme()` and rebuild cached assets in `refresh_theme()`.\n\n## Design Studio\n\n`fluent-blue-studio` opens the showcase: an Overview board, Foundations, Colors, Typography and Icons references, one page per component group, a Themes page with a custom theme builder, and a Playground that runs any example as editable code. Press **Ctrl+K** to jump to a component.\n\nEvery component section has five tabs: a copyable Python example, ",
+    "contentHash": "4ed87281782977a93a09f5ac2e456e21a48069246c96eae3099163fdd2e15ae1",
+    "claim": "Lets a developer register a custom named theme with its own colours and radius tokens via ThemeManager.register_theme and scale type with configure(font_scale=...).",
+    "limitations": [
+     "Read statically; not executed.",
+     "Documentation claim, not source code."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_78378841f4a04253",
+    "repoId": 399459092,
+    "repoFullName": "nl-design-system/themes",
+    "sha": "05c059269690bee0ed238367e3f786f6db4f4712",
+    "path": "packages/basis-design-tokens/style-dictionary.config.mjs",
+    "symbol": null,
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "code",
+    "url": "https://github.com/nl-design-system/themes/blob/05c059269690bee0ed238367e3f786f6db4f4712/packages/basis-design-tokens/style-dictionary.config.mjs#L1-L24",
+    "observedAt": "2026-12-16T03:48:58.727Z",
+    "excerpt": "import { register } from '@tokens-studio/sd-transforms';\nimport StyleDictionary from 'style-dictionary';\nimport { typeDtcgDelegate } from 'style-dictionary/utils';\nimport { propertyFormatterHooksConfig } from './src/css-property-formatter.mjs';\n\nconst build = async () => {\n  StyleDictionary.registerPreprocessor({\n    name: 'dtcg-delegate',\n    preprocessor: typeDtcgDelegate,\n  });\n\n  register(StyleDictionary, {\n    excludeParentKeys: true,\n  });\n\n  // Special style dictionary build that only builds one property.css file\n  const sd = new StyleDictionary({\n    hooks: {\n      formats: {\n        ...propertyFormatterHooksConfig,\n      },\n    },\n    preprocessors: ['dtcg-delegate'],\n    source: ['src/tokens.json', 'src/**/*.tokens.json'],",
+    "contentHash": "0705ce0348cd30cef6312bfc578ebdec3069681b1df656a50c7777e1a67f19cd",
+    "claim": "Uses Style Dictionary with token-transformer integration to build design-token packages into generated CSS property files that form organisation themes.",
+    "limitations": [
+     "Read statically; not executed."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_4acd4ca386fe416f",
+    "repoId": 823738767,
+    "repoFullName": "ibelick/motion-primitives",
+    "sha": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+    "path": "app/docs/animated-background/animated-tabs-hover.tsx",
+    "symbol": "AnimatedTabsHover",
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "code",
+    "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-background/animated-tabs-hover.tsx#L1-L24",
+    "observedAt": "2026-12-16T03:49:29.130Z",
+    "excerpt": "import { AnimatedBackground } from '@/components/core/animated-background';\n\nexport function AnimatedTabsHover() {\n  const TABS = ['Home', 'About', 'Services', 'Contact'];\n\n  return (\n    <div className='flex flex-row'>\n      <AnimatedBackground\n        defaultValue={TABS[0]}\n        className='rounded-lg bg-zinc-100 dark:bg-zinc-800'\n        transition={{\n          type: 'spring',\n          bounce: 0.2,\n          duration: 0.3,\n        }}\n        enableHover\n      >\n        {TABS.map((tab, index) => (\n          <button\n            key={index}\n            data-id={tab}\n            type='button'\n            className='px-2 py-0.5 text-zinc-600 transition-colors duration-300 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-zinc-50'\n          >",
+    "contentHash": "f42b4c680ad95f2b63d633921d7382ffb95f508fcd303d79765daae4aea14882",
+    "claim": "Provides an AnimatedBackground component that animates a highlight between tabs using a spring transition and responds to hover, giving tabs a polished sliding indicator.",
+    "limitations": [
+     "Read statically; not executed."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_4626f17d20204fe2",
+    "repoId": 1242771507,
+    "repoFullName": "SoraLabsOSS/ui",
+    "sha": "e71342616bdbd0f4e6cad73490b74b944d5c62ad",
+    "path": ".agents/skills/animate/SKILL.md",
+    "symbol": "or",
+    "lineStart": 73,
+    "lineEnd": 96,
+    "sourceKind": "docs",
+    "url": "https://github.com/SoraLabsOSS/ui/blob/e71342616bdbd0f4e6cad73490b74b944d5c62ad/.agents/skills/animate/SKILL.md#L73-L96",
+    "observedAt": "2026-12-16T03:49:29.374Z",
+    "excerpt": "",
+    "contentHash": "08f9b53626a11f3b895d2c24f83055f0eec26b33687867de84db87dea6de0dff",
+    "claim": "Offers a written motion-selection guide that recommends CSS transitions for hover, press and state toggles and Motion for springs, layout and gesture-driven animations.",
+    "limitations": [
+     "Read statically; not executed.",
+     "Documentation claim, not source code."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_29c3f665786d422c",
+    "repoId": 74297382,
+    "repoFullName": "reactjs/react-transition-group",
+    "sha": "2989b5b87b4b4d1001f21c8efa503049ffb4fe8d",
+    "path": "src/CSSTransition.js",
+    "symbol": null,
+    "lineStart": 61,
+    "lineEnd": 84,
+    "sourceKind": "code",
+    "url": "https://github.com/reactjs/react-transition-group/blob/2989b5b87b4b4d1001f21c8efa503049ffb4fe8d/src/CSSTransition.js#L61-L84",
+    "observedAt": "2026-12-16T03:49:29.551Z",
+    "excerpt": "",
+    "contentHash": "324324b2fc65ad1ce77637882ecd02892d8339a8408c8fdc9270c9ba1b8c63d5",
+    "claim": "Its CSSTransition component applies sequenced enter and exit CSS classes so opacity and other properties animate when an element enters or leaves the DOM.",
+    "limitations": [
+     "Read statically; not executed."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_e144c7edd3fc446c",
+    "repoId": 904091501,
+    "repoFullName": "Sardar1208/react-native-micro-interactions",
+    "sha": "d07eb22ccd1eee53b96762f35b815e9851336d17",
+    "path": "src/hooks/useAnimation.tsx",
+    "symbol": null,
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "code",
+    "url": "https://github.com/Sardar1208/react-native-micro-interactions/blob/d07eb22ccd1eee53b96762f35b815e9851336d17/src/hooks/useAnimation.tsx#L1-L24",
+    "observedAt": "2026-12-16T03:49:29.747Z",
+    "excerpt": "import { buzz } from \"../animations/buzz\";\nimport { click } from \"../animations/click\";\nimport { dropIn } from \"../animations/drop_in\";\nimport { popIn } from \"../animations/pop_in\";\nimport { textSlideHorizontal } from \"../animations/text_slide_horizontal\";\nimport { textSlideVertical } from \"../animations/text_slide_vertical\";\nimport { useConfig } from \"../provider/MintProvider\";\nimport type { AnimationOptions, AnimationType, BuzzAnimOptions, ClickAnimOptions, DropInAnimOptions, PopInAnimOptions, TextSlideAnimOptions } from \"../types/animations\";\n\n\nexport const useAnimation = (type: AnimationType, options?: AnimationOptions) => {\n    const mintConfig = useConfig()\n    switch (type) {\n        case 'click':\n            return click(mintConfig.config.click, options as ClickAnimOptions,);\n        case 'buzz':\n            return buzz(mintConfig.config.buzz, options as BuzzAnimOptions);\n        case 'pop_in':\n            return popIn(mintConfig.config.popIn, options as PopInAnimOptions);\n        case 'drop_in':\n            return dropIn(mintConfig.config.dropIn, options as DropInAnimOptions);\n        case 'text_slide_vertical':\n            return textSlideVertical(mintConfig.config.textSl",
+    "contentHash": "4da6bb281f694fe9cd5f78279148f75a9c58d152ffcffd51d6df08a493922896",
+    "claim": "Exports a useAnimation hook that runs named micro-interaction presets including buzz, click, popIn, dropIn and horizontal or vertical text slides.",
+    "limitations": [
+     "Read statically; not executed."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_4a411b199f4f4e58",
+    "repoId": 695215907,
+    "repoFullName": "ibelick/animation",
+    "sha": "6ebf1716b3b9e36ec6052796618e34bc7706cd52",
+    "path": "components/app/animations.tsx",
+    "symbol": null,
+    "lineStart": 163,
+    "lineEnd": 186,
+    "sourceKind": "code",
+    "url": "https://github.com/ibelick/animation/blob/6ebf1716b3b9e36ec6052796618e34bc7706cd52/components/app/animations.tsx#L163-L186",
+    "observedAt": "2026-12-16T03:49:29.945Z",
+    "excerpt": "",
+    "contentHash": "761ee3a6b6fe4545b0e3be84dfbb6530d0098515ea0d23d30cc3762b746373e0",
+    "claim": "Ships prebuilt animation components such as FlipX, FlipInX, Bounce and Swing that wrap content and apply named animation classes.",
+    "limitations": [
+     "Read statically; not executed."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_b8dba086bb0e46e0",
+    "repoId": 638547900,
+    "repoFullName": "ibelick/ui-snippets",
+    "sha": "3c668290811702aca80f0b3cdcd843b85095ca91",
+    "path": "components/lab/card/CardTilt.tsx",
+    "symbol": "throttle",
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "code",
+    "url": "https://github.com/ibelick/ui-snippets/blob/3c668290811702aca80f0b3cdcd843b85095ca91/components/lab/card/CardTilt.tsx#L1-L24",
+    "observedAt": "2026-12-16T03:49:30.147Z",
+    "excerpt": "",
+    "contentHash": "51e670affc24ecec2630c6af329d302f0d3561e51e2d67f33fe7b035b0dfb855",
+    "claim": "The CardTilt component throttles pointer movement and uses the cursor position to rotate a card, creating a responsive tilt effect on hover.",
+    "limitations": [
+     "Read statically; not executed.",
+     "Requirement keywords do not appear in this file; fit was judged by the model."
+    ],
+    "verified": true
+   }
+  ],
+  "uncovered": [],
+  "excluded": [],
+  "repos": {
+   "tailwindlabs/headlessui": {
+    "id": 295992065,
+    "fullName": "tailwindlabs/headlessui",
+    "description": "Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.",
+    "defaultBranch": "main",
+    "language": "TypeScript",
+    "license": "MIT",
+    "stars": 28866,
+    "pushedAt": "2026-04-13T16:12:31Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "a11y",
+     "accessibility",
+     "components",
+     "headless-ui",
+     "headlessui",
+     "react",
+     "tailwindcss",
+     "vue"
+    ]
+   },
+   "ibelick/motion-primitives": {
+    "id": 823738767,
+    "fullName": "ibelick/motion-primitives",
+    "description": "UI kit to make beautiful, animated interfaces, faster. Customizable. Open Source.",
+    "defaultBranch": "main",
+    "language": "TypeScript",
+    "license": "MIT",
+    "stars": 7213,
+    "pushedAt": "2026-09-28T13:32:11Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "animate",
+     "animated",
+     "animation",
+     "components",
+     "framer-motion",
+     "library",
+     "motion",
+     "tailwindcss",
+     "ui"
+    ]
+   },
+   "unovue/reka-ui": {
+    "id": 657119460,
+    "fullName": "unovue/reka-ui",
+    "description": "An open-source UI component library for building high-quality, accessible design systems and web apps for Vue. Previously Radix Vue",
+    "defaultBranch": "v2",
+    "language": "TypeScript",
+    "license": "MIT",
+    "stars": 7011,
+    "pushedAt": "2026-12-15T23:57:42Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "accessibility",
+     "accessible",
+     "component-library",
+     "design-system",
+     "headless",
+     "nuxt",
+     "primitives",
+     "radix-ui",
+     "reka-ui",
+     "ui",
+     "ui-components",
+     "ui-kit",
+     "vue",
+     "vue-component-library",
+     "vue-components",
+     "vue-radix"
+    ]
+   },
+   "chakra-ui/ark": {
+    "id": 557759254,
+    "fullName": "chakra-ui/ark",
+    "description": "Unstyled, accessible UI components for your design System. Works in React, Vue, Solid, and Svelte.",
+    "defaultBranch": "main",
+    "language": "TypeScript",
+    "license": "MIT",
+    "stars": 5516,
+    "pushedAt": "2026-12-15T22:30:29Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "components",
+     "design-system",
+     "headless",
+     "primitives",
+     "react",
+     "solid",
+     "svelte",
+     "ui",
+     "unstyled",
+     "vue"
+    ]
+   },
+   "MrRyzen/villain-ui": {
+    "id": 1107589912,
+    "fullName": "MrRyzen/villain-ui",
+    "description": "A luxury Svelte 5 component library with a distinctive dark aesthetic, built with TypeScript and Tailwind CSS v4",
+    "defaultBranch": "main",
+    "language": "Svelte",
+    "license": "MIT",
+    "stars": 0,
+    "pushedAt": "2026-07-30T12:14:51Z",
+    "archived": false,
+    "fork": false,
+    "topics": []
+   },
+   "lumm-c/pixie-ui": {
+    "id": 846123842,
+    "fullName": "lumm-c/pixie-ui",
+    "description": "A playful and cute React UI component library offering simple, distinctive, and user-friendly elements for your apps.",
+    "defaultBranch": "main",
+    "language": "JavaScript",
+    "license": null,
+    "stars": 0,
+    "pushedAt": "2024-09-01T15:18:03Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "react",
+     "webpack"
+    ]
+   },
+   "DavidHDev/canvas-ui": {
+    "id": 1302826522,
+    "fullName": "DavidHDev/canvas-ui",
+    "description": "A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla.",
+    "defaultBranch": "main",
+    "language": "TypeScript",
+    "license": null,
+    "stars": 5936,
+    "pushedAt": "2026-12-02T11:34:59Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "animation",
+     "canvas",
+     "component-library",
+     "components",
+     "creative-coding",
+     "design-engineering",
+     "frontend",
+     "glsl",
+     "nextjs",
+     "react",
+     "shadcn",
+     "shaders",
+     "svelte",
+     "threejs",
+     "typescript",
+     "ui",
+     "ui-library",
+     "vue",
+     "weggl"
+    ]
+   },
+   "krutikkkkkkkkk/creative-ui": {
+    "id": 1053243730,
+    "fullName": "krutikkkkkkkkk/creative-ui",
+    "description": "React components and Claude skills with a designer's eye, installable with the shadcn CLI: npx shadcn add @creative-ui/<name>",
+    "defaultBranch": "main",
+    "language": "TypeScript",
+    "license": "MIT",
+    "stars": 37,
+    "pushedAt": "2026-11-30T15:23:57Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "claude-code",
+     "claude-skills",
+     "image-effects",
+     "nextjs",
+     "react",
+     "shadcn",
+     "shadcn-registry",
+     "shadcn-ui",
+     "tailwind",
+     "tailwindcss",
+     "typescript",
+     "ui-components"
+    ]
+   },
+   "mui/base-ui": {
+    "id": 762289766,
+    "fullName": "mui/base-ui",
+    "description": "Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.",
+    "defaultBranch": "master",
+    "language": "TypeScript",
+    "license": "MIT",
+    "stars": 11656,
+    "pushedAt": "2026-12-16T00:33:20Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "accessibility",
+     "base-ui",
+     "components",
+     "design-system",
+     "react",
+     "react-components",
+     "ui",
+     "wai-aria"
+    ]
+   },
+   "system-ui/theme-specification": {
+    "id": 177318957,
+    "fullName": "system-ui/theme-specification",
+    "description": "A specification for defining theme objects & design tokens for use with UI components",
+    "defaultBranch": "master",
+    "language": null,
+    "license": null,
+    "stars": 551,
+    "pushedAt": "2024-02-15T03:43:22Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "css",
+     "design",
+     "design-systems",
+     "design-tokens",
+     "themes",
+     "theming"
+    ]
+   },
+   "danieldev23/fluent-blue": {
+    "id": 1444794403,
+    "fullName": "danieldev23/fluent-blue",
+    "description": "A modern, token-driven UI design system for Python desktop applications. 109 components, dynamic theming, and an interactive Design Studio for PyQt6 & PySide6.",
+    "defaultBranch": "master",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 101,
+    "pushedAt": "2026-11-04T13:00:45Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "design-system",
+     "pyqt6",
+     "pyside6",
+     "python",
+     "ui-components",
+     "ui-design",
+     "ui-kit",
+     "ui-ux"
+    ]
+   },
+   "nl-design-system/themes": {
+    "id": 399459092,
+    "fullName": "nl-design-system/themes",
+    "description": "Design Tokens and NL Design System themes for organisations that don't have their own Storybook.",
+    "defaultBranch": "main",
+    "language": "TypeScript",
+    "license": "EUPL-1.2",
+    "stars": 13,
+    "pushedAt": "2026-12-15T16:54:42Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "nl-design-system",
+     "storybook"
+    ]
+   },
+   "Sardar1208/react-native-micro-interactions": {
+    "id": 904091501,
+    "fullName": "Sardar1208/react-native-micro-interactions",
+    "description": "Effortlessly enhance your React Native components with subtle micro-interactions and animations.",
+    "defaultBranch": "main",
+    "language": "TypeScript",
+    "license": "MIT",
+    "stars": 44,
+    "pushedAt": "2025-07-08T13:23:22Z",
+    "archived": false,
+    "fork": false,
+    "topics": []
+   },
+   "reactjs/react-transition-group": {
+    "id": 74297382,
+    "fullName": "reactjs/react-transition-group",
+    "description": "An easy way to perform animations when a React component enters or leaves the DOM",
+    "defaultBranch": "master",
+    "language": "JavaScript",
+    "license": null,
+    "stars": 10206,
+    "pushedAt": "2026-03-05T03:43:36Z",
+    "archived": false,
+    "fork": false,
+    "topics": []
+   },
+   "ibelick/ui-snippets": {
+    "id": 638547900,
+    "fullName": "ibelick/ui-snippets",
+    "description": "Collection of dark mode components and effects crafted in React and Tailwind CSS.",
+    "defaultBranch": "main",
+    "language": "TypeScript",
+    "license": null,
+    "stars": 554,
+    "pushedAt": "2024-07-31T22:18:22Z",
+    "archived": false,
+    "fork": false,
+    "topics": []
+   },
+   "ibelick/animation": {
+    "id": 695215907,
+    "fullName": "ibelick/animation",
+    "description": "Copy-paste ready Tailwind CSS animations",
+    "defaultBranch": "main",
+    "language": "TypeScript",
+    "license": null,
+    "stars": 218,
+    "pushedAt": "2023-10-05T18:01:47Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "animation",
+     "tailwind",
+     "tailwindcss"
+    ]
+   }
+  }
+ },
+ "run_c1d31a2ea4354e65": {
+  "run": {
+   "id": "run_c1d31a2ea4354e65",
+   "idea": "A local-first memory layer for coding agents that stores facts in SQLite and lets the agent recall them through an MCP server.",
+   "constraints": {
+    "license": "any",
+    "excludeArchived": true
+   },
+   "mode": "live",
+   "status": "completed",
+   "createdAt": "2026-12-16T04:03:49.539Z",
+   "updatedAt": "2026-12-16T04:05:38.941Z",
+   "error": null,
+   "usage": {
+    "githubRequests": 60,
+    "modelCalls": 13,
+    "estimatedModelTokens": 27881,
+    "reportedModelTokens": 45938
+   },
+   "strategy": "semantic:deepseek-flash"
+  },
+  "requirements": [
+   {
+    "id": "req_mxplvpyis0",
+    "capability": "MCP server implementation",
+    "keywords": [
+     "mcp",
+     "model context protocol",
+     "stdio",
+     "json-rpc",
+     "tools",
+     "server"
+    ],
+    "constraints": [],
+    "priority": "must",
+    "origin": "inferred",
+    "status": "active",
+    "intent": "Implement an MCP server that exposes memory tools (remember, recall, forget) over stdio so coding agents like Claude Code or Cursor can call it as a tool provider.",
+    "queries": [
+     "mcp server",
+     "mcp server sdk",
+     "model context protocol server",
+     "mcp tools server"
+    ]
+   },
+   {
+    "id": "req_mxplvpyis1",
+    "capability": "SQLite-backed local memory store",
+    "keywords": [
+     "sqlite",
+     "local-first",
+     "persistence",
+     "wal",
+     "storage",
+     "offline"
+    ],
+    "constraints": [],
+    "priority": "must",
+    "origin": "inferred",
+    "status": "active",
+    "intent": "Persist facts, notes and project context in a single embedded SQLite file so the memory layer works offline with no external database service.",
+    "queries": [
+     "sqlite memory store",
+     "local memory sqlite",
+     "sqlite key value store",
+     "embedded sqlite database"
+    ]
+   },
+   {
+    "id": "req_mxplvpyis2",
+    "capability": "Semantic recall over embeddings",
+    "keywords": [
+     "embedding",
+     "vector search",
+     "similarity",
+     "retrieval",
+     "semantic search",
+     "index"
+    ],
+    "constraints": [],
+    "priority": "should",
+    "origin": "inferred",
+    "status": "active",
+    "intent": "Retrieve the most relevant previously stored facts by meaning rather than exact keyword match, using embeddings and similarity search that run fully on the local machine.",
+    "queries": [
+     "sqlite vector search",
+     "local vector search",
+     "embedded vector database",
+     "hybrid search retrieval"
+    ]
+   }
+  ],
+  "events": [
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 0,
+    "at": "2026-12-16T04:03:49.771Z",
+    "kind": "run_started",
+    "summary": "Started live discovery for 3 capabilities",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 0,
+     "modelCalls": 0
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 1,
+    "at": "2026-12-16T04:03:49.782Z",
+    "kind": "requirements_set",
+    "summary": "Long-term agent memory · MCP server · Local storage with SQLite",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 0,
+     "modelCalls": 0
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 2,
+    "at": "2026-12-16T04:03:53.535Z",
+    "kind": "interpreted",
+    "summary": "Interpreted the idea as MCP server implementation · SQLite-backed local memory store · Semantic recall over embeddings",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 0,
+     "modelCalls": 1
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 3,
+    "at": "2026-12-16T04:03:54.186Z",
+    "kind": "search",
+    "summary": "Searched \"mcp server\" for MCP server implementation: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 1,
+     "modelCalls": 1
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 4,
+    "at": "2026-12-16T04:03:54.613Z",
+    "kind": "search",
+    "summary": "Searched \"mcp server sdk\" for MCP server implementation: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 2,
+     "modelCalls": 1
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 5,
+    "at": "2026-12-16T04:03:55.097Z",
+    "kind": "search",
+    "summary": "Searched \"model context protocol server\" for MCP server implementation: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 3,
+     "modelCalls": 1
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 6,
+    "at": "2026-12-16T04:03:55.557Z",
+    "kind": "search",
+    "summary": "Searched rising projects \"mcp server\" for MCP server implementation: 6 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 4,
+     "modelCalls": 1
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 7,
+    "at": "2026-12-16T04:03:56.104Z",
+    "kind": "search",
+    "summary": "Read Trendshift topic \"mcp\" for MCP server implementation: 12 trending repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 4,
+     "modelCalls": 1
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 8,
+    "at": "2026-12-16T04:03:56.500Z",
+    "kind": "search",
+    "summary": "Read Trendshift topic \"ai-agent\" for MCP server implementation: 20 trending repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 4,
+     "modelCalls": 1
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 9,
+    "at": "2026-12-16T04:04:01.451Z",
+    "kind": "shortlisted",
+    "summary": "Shortlisted 3 of 57 for MCP server implementation by intent",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 4,
+     "modelCalls": 2
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 10,
+    "at": "2026-12-16T04:04:01.880Z",
+    "kind": "contributors_read",
+    "summary": "Found 3 public contributors to modelcontextprotocol/servers",
+    "edgeIds": [
+     "edge_9609cfe9b0e7302a",
+     "edge_96149bd5f049e977",
+     "edge_b81b521dee8e33d4"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 5,
+     "modelCalls": 2
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 11,
+    "at": "2026-12-16T04:04:02.299Z",
+    "kind": "projects_read",
+    "summary": "Listed 30 public projects owned by cliffhall",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 6,
+     "modelCalls": 2
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 12,
+    "at": "2026-12-16T04:04:02.584Z",
+    "kind": "edge_followed",
+    "summary": "Followed cliffhall from modelcontextprotocol/servers to their own projects",
+    "edgeIds": [
+     "edge_9609cfe9b0e7302a",
+     "edge_7a6c272d3dcd3ef9",
+     "edge_6f679d6b6f871224",
+     "edge_12dd89ebc32a760a",
+     "edge_373b317dd1632aa5",
+     "edge_02ee98821967671f",
+     "edge_bf215df4240a1146",
+     "edge_250dd0015ee0e1df",
+     "edge_5c786316b0392450",
+     "edge_fb5de3f45a8a736a",
+     "edge_630809b2ee3bcdce",
+     "edge_af46c7da99980300",
+     "edge_8ebbfbff82539bce",
+     "edge_b6dbfdcbafb927f8",
+     "edge_93dab8fda9544ec0",
+     "edge_894061a8ebed4aad",
+     "edge_389dbe2f2f9e2ab7",
+     "edge_11a70ff0cad4106b",
+     "edge_71038c3c1fbd7931",
+     "edge_b66bc0c3e7ad8247"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 6,
+     "modelCalls": 2
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 13,
+    "at": "2026-12-16T04:04:03.011Z",
+    "kind": "projects_read",
+    "summary": "Listed 30 public projects owned by olaservo",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 7,
+     "modelCalls": 2
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 14,
+    "at": "2026-12-16T04:04:03.231Z",
+    "kind": "edge_followed",
+    "summary": "Followed olaservo from modelcontextprotocol/servers to their own projects",
+    "edgeIds": [
+     "edge_96149bd5f049e977",
+     "edge_2d3da02cf11fc01f",
+     "edge_2b8ef7ccd6744485",
+     "edge_efbfec5d2c82465a",
+     "edge_441eedbcaaf2912b",
+     "edge_d9f3403bdebe866a",
+     "edge_387d1ebce3a23034",
+     "edge_3510b748d3c2c129",
+     "edge_2b05f4701b951171",
+     "edge_a292f723baf2fbed",
+     "edge_8220f50cb5c78b80",
+     "edge_b6ae151bc1d3ead7",
+     "edge_93e4405f6ced2da1",
+     "edge_2e4f5f8007007250",
+     "edge_b4c6d5fc63823617",
+     "edge_75123b44954642ca",
+     "edge_6d146c6d597a2660",
+     "edge_33789329bdd75290",
+     "edge_848e26ac80ff3c55",
+     "edge_de2c22b26c043c9f"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 7,
+     "modelCalls": 2
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 15,
+    "at": "2026-12-16T04:04:04.102Z",
+    "kind": "shortlisted",
+    "summary": "Contributors' projects added 0 candidates for MCP server implementation",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 7,
+     "modelCalls": 3
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 16,
+    "at": "2026-12-16T04:04:04.701Z",
+    "kind": "tree_read",
+    "summary": "Listed 495 files in modelcontextprotocol/servers at 172e0d5",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 9,
+     "modelCalls": 3
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 17,
+    "at": "2026-12-16T04:04:05.392Z",
+    "kind": "tree_read",
+    "summary": "Listed 1767 files in modelcontextprotocol/python-sdk at ef34c57",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 11,
+     "modelCalls": 3
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 18,
+    "at": "2026-12-16T04:04:06.065Z",
+    "kind": "tree_read",
+    "summary": "Listed 1354 files in modelcontextprotocol/typescript-sdk at abf757e",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 13,
+     "modelCalls": 3
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 19,
+    "at": "2026-12-16T04:04:18.374Z",
+    "kind": "source_read",
+    "summary": "Inspected scripts/smoke-servers.mjs in modelcontextprotocol/servers",
+    "edgeIds": [
+     "edge_db2c3a13b63c4a76"
+    ],
+    "evidenceIds": [
+     "ev_293cbce0ce8446b3"
+    ],
+    "usage": {
+     "githubRequests": 14,
+     "modelCalls": 4
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 20,
+    "at": "2026-12-16T04:04:18.556Z",
+    "kind": "source_read",
+    "summary": "Inspected docs/servers/tools.md in modelcontextprotocol/python-sdk",
+    "edgeIds": [
+     "edge_4eb96bd87fbbb139"
+    ],
+    "evidenceIds": [
+     "ev_d8d8860b119e4c25"
+    ],
+    "usage": {
+     "githubRequests": 15,
+     "modelCalls": 4
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 21,
+    "at": "2026-12-16T04:04:18.737Z",
+    "kind": "source_read",
+    "summary": "Inspected examples/cli-client/server.ts in modelcontextprotocol/typescript-sdk",
+    "edgeIds": [
+     "edge_4894b16afe279e4e"
+    ],
+    "evidenceIds": [
+     "ev_80bb08c312a44dec"
+    ],
+    "usage": {
+     "githubRequests": 16,
+     "modelCalls": 4
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 22,
+    "at": "2026-12-16T04:04:25.264Z",
+    "kind": "judged",
+    "summary": "Judged 3 inspected candidates for MCP server implementation: 3 fit the intent",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 16,
+     "modelCalls": 5
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 23,
+    "at": "2026-12-16T04:04:26.197Z",
+    "kind": "search",
+    "summary": "Searched \"sqlite memory store\" for SQLite-backed local memory store: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 17,
+     "modelCalls": 5
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 24,
+    "at": "2026-12-16T04:04:26.693Z",
+    "kind": "search",
+    "summary": "Searched \"local memory sqlite\" for SQLite-backed local memory store: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 18,
+     "modelCalls": 5
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 25,
+    "at": "2026-12-16T04:04:27.228Z",
+    "kind": "search",
+    "summary": "Searched \"sqlite key value store\" for SQLite-backed local memory store: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 19,
+     "modelCalls": 5
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 26,
+    "at": "2026-12-16T04:04:27.708Z",
+    "kind": "search",
+    "summary": "Searched rising projects \"sqlite memory store\" for SQLite-backed local memory store: 6 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 20,
+     "modelCalls": 5
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 27,
+    "at": "2026-12-16T04:04:28.186Z",
+    "kind": "search",
+    "summary": "Read Trendshift topic \"ai-memory\" for SQLite-backed local memory store: 20 trending repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 20,
+     "modelCalls": 5
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 28,
+    "at": "2026-12-16T04:04:36.316Z",
+    "kind": "shortlisted",
+    "summary": "Shortlisted 4 of 45 for SQLite-backed local memory store by intent",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 20,
+     "modelCalls": 6
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 29,
+    "at": "2026-12-16T04:04:36.679Z",
+    "kind": "contributors_read",
+    "summary": "Found 2 public contributors to buildingjoshbetter/TrueMemory",
+    "edgeIds": [
+     "edge_43a596c2513f05ce",
+     "edge_8d1f11e4d3faba2f"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 21,
+     "modelCalls": 6
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 30,
+    "at": "2026-12-16T04:04:37.463Z",
+    "kind": "projects_read",
+    "summary": "Listed 22 public projects owned by buildingjoshbetter",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 22,
+     "modelCalls": 6
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 31,
+    "at": "2026-12-16T04:04:37.613Z",
+    "kind": "edge_followed",
+    "summary": "Followed buildingjoshbetter from buildingjoshbetter/TrueMemory to their own projects",
+    "edgeIds": [
+     "edge_43a596c2513f05ce",
+     "edge_958cfe28fea77718",
+     "edge_d1bd160248dd25ac",
+     "edge_6b036c9ed3d97612",
+     "edge_5a13e7a242db249e",
+     "edge_0d50447a22b26114",
+     "edge_22013ecb5752d611",
+     "edge_4b7f7603006e7b10",
+     "edge_cabba3abb9c9d1cf",
+     "edge_a8cd4d5ae74b6e69",
+     "edge_76838e6a0a6144ee",
+     "edge_a0eea0d89aa3f643",
+     "edge_31cf2c6cbcbb5c0a",
+     "edge_95bc9bef58c48bfe",
+     "edge_1a6ae78fb196c749",
+     "edge_57ea90924defc52e",
+     "edge_6f4648268b38ac17",
+     "edge_6bb847bbde1711d6",
+     "edge_38a4ef695b1da493",
+     "edge_c4358a714820b729"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 22,
+     "modelCalls": 6
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 32,
+    "at": "2026-12-16T04:04:38.621Z",
+    "kind": "projects_read",
+    "summary": "Listed 30 public projects owned by SoilChang",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 23,
+     "modelCalls": 6
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 33,
+    "at": "2026-12-16T04:04:38.835Z",
+    "kind": "edge_followed",
+    "summary": "Followed SoilChang from buildingjoshbetter/TrueMemory to their own projects",
+    "edgeIds": [
+     "edge_8d1f11e4d3faba2f",
+     "edge_deebb852dd1cee96",
+     "edge_ee05d405758378bb",
+     "edge_769434802b78ce78",
+     "edge_ec15bf536dbfa2e9",
+     "edge_3f550494159c55e5",
+     "edge_bfb4a1ef11550574",
+     "edge_6be08004bba8da54",
+     "edge_554879d9523a5781",
+     "edge_b3f05155696e9ec5",
+     "edge_72a9aff05f2860e3",
+     "edge_9263f8162b9dd05e",
+     "edge_b7a7aaad68d0f1ef",
+     "edge_dafda0cd4e498ceb",
+     "edge_c603f07dc0c2d8db",
+     "edge_c7d7052bc18e7c4b",
+     "edge_aa0a75ea2d29fa35",
+     "edge_c265b1ef3761889f",
+     "edge_a61851a2f4fbaa70",
+     "edge_2ad77f1afa8e65ef"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 23,
+     "modelCalls": 6
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 34,
+    "at": "2026-12-16T04:04:40.904Z",
+    "kind": "shortlisted",
+    "summary": "Contributors' projects added 2 candidates for SQLite-backed local memory store",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 23,
+     "modelCalls": 7
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 35,
+    "at": "2026-12-16T04:04:41.568Z",
+    "kind": "tree_read",
+    "summary": "Listed 395 files in buildingjoshbetter/TrueMemory at 063e5b8",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 25,
+     "modelCalls": 7
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 36,
+    "at": "2026-12-16T04:04:42.250Z",
+    "kind": "tree_read",
+    "summary": "Listed 2335 files in liliang-cn/cortexdb at 7c3aa37",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 27,
+     "modelCalls": 7
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 37,
+    "at": "2026-12-16T04:04:42.921Z",
+    "kind": "tree_read",
+    "summary": "Listed 1070 files in scope-recall/scope-recall-hermes at 43e3cfe",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 29,
+     "modelCalls": 7
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 38,
+    "at": "2026-12-16T04:04:43.518Z",
+    "kind": "tree_read",
+    "summary": "Listed 553 files in sanjayrohith/Dejavu at 1dcd900",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 31,
+     "modelCalls": 7
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 39,
+    "at": "2026-12-16T04:04:44.034Z",
+    "kind": "tree_read",
+    "summary": "Listed 112 files in buildingjoshbetter/peanut-core at e5f90ec",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 33,
+     "modelCalls": 7
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 40,
+    "at": "2026-12-16T04:04:44.516Z",
+    "kind": "tree_read",
+    "summary": "Listed 42 files in buildingjoshbetter/neuromem-ingest at a2ada18",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 35,
+     "modelCalls": 7
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 41,
+    "at": "2026-12-16T04:04:53.111Z",
+    "kind": "source_read",
+    "summary": "Inspected docs/architecture.md in buildingjoshbetter/TrueMemory",
+    "edgeIds": [
+     "edge_e128ff2ba21bca81"
+    ],
+    "evidenceIds": [
+     "ev_dc8f3f08379a4202"
+    ],
+    "usage": {
+     "githubRequests": 36,
+     "modelCalls": 8
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 42,
+    "at": "2026-12-16T04:04:53.297Z",
+    "kind": "source_read",
+    "summary": "Inspected cmd/cortexdb/main.go in liliang-cn/cortexdb",
+    "edgeIds": [
+     "edge_df0b879392c03bb3"
+    ],
+    "evidenceIds": [
+     "ev_13672a23f40c4b3e"
+    ],
+    "usage": {
+     "githubRequests": 37,
+     "modelCalls": 8
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 43,
+    "at": "2026-12-16T04:04:53.546Z",
+    "kind": "source_read",
+    "summary": "Inspected adapters/clients/store_service.py in scope-recall/scope-recall-hermes",
+    "edgeIds": [
+     "edge_74d36519b4030344"
+    ],
+    "evidenceIds": [
+     "ev_2b891e3ca7164db3"
+    ],
+    "usage": {
+     "githubRequests": 38,
+     "modelCalls": 8
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 44,
+    "at": "2026-12-16T04:04:53.734Z",
+    "kind": "source_read",
+    "summary": "Inspected docs/shared-memory-implementation-contract.md in sanjayrohith/Dejavu",
+    "edgeIds": [
+     "edge_52f48445a8fd0c36"
+    ],
+    "evidenceIds": [
+     "ev_9be422f50aed4824"
+    ],
+    "usage": {
+     "githubRequests": 39,
+     "modelCalls": 8
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 45,
+    "at": "2026-12-16T04:04:53.911Z",
+    "kind": "source_read",
+    "summary": "Inspected src/db/connection.ts in buildingjoshbetter/peanut-core",
+    "edgeIds": [
+     "edge_bea37623598c5de0"
+    ],
+    "evidenceIds": [
+     "ev_0c69ce33030c4b36"
+    ],
+    "usage": {
+     "githubRequests": 40,
+     "modelCalls": 8
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 46,
+    "at": "2026-12-16T04:04:54.143Z",
+    "kind": "source_read",
+    "summary": "Inspected neuromem_ingest/pipeline.py in buildingjoshbetter/neuromem-ingest",
+    "edgeIds": [
+     "edge_32f72a67e5546b8e"
+    ],
+    "evidenceIds": [
+     "ev_e716e3b60ded4ac4"
+    ],
+    "usage": {
+     "githubRequests": 41,
+     "modelCalls": 8
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 47,
+    "at": "2026-12-16T04:05:01.228Z",
+    "kind": "judged",
+    "summary": "Judged 6 inspected candidates for SQLite-backed local memory store: 6 fit the intent",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 41,
+     "modelCalls": 9
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 48,
+    "at": "2026-12-16T04:05:01.823Z",
+    "kind": "search",
+    "summary": "Searched \"sqlite vector search\" for Semantic recall over embeddings: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 42,
+     "modelCalls": 9
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 49,
+    "at": "2026-12-16T04:05:02.399Z",
+    "kind": "search",
+    "summary": "Searched \"local vector search\" for Semantic recall over embeddings: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 43,
+     "modelCalls": 9
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 50,
+    "at": "2026-12-16T04:05:03.020Z",
+    "kind": "search",
+    "summary": "Searched \"embedded vector database\" for Semantic recall over embeddings: 8 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 44,
+     "modelCalls": 9
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 51,
+    "at": "2026-12-16T04:05:03.452Z",
+    "kind": "search",
+    "summary": "Searched rising projects \"sqlite vector search\" for Semantic recall over embeddings: 6 repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 45,
+     "modelCalls": 9
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 52,
+    "at": "2026-12-16T04:05:04.522Z",
+    "kind": "search",
+    "summary": "Read Trendshift topic \"vector-database\" for Semantic recall over embeddings: 20 trending repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 45,
+     "modelCalls": 9
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 53,
+    "at": "2026-12-16T04:05:05.259Z",
+    "kind": "search",
+    "summary": "Read Trendshift topic \"rag\" for Semantic recall over embeddings: 18 trending repositories",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 45,
+     "modelCalls": 9
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 54,
+    "at": "2026-12-16T04:05:10.065Z",
+    "kind": "shortlisted",
+    "summary": "Shortlisted 4 of 65 for Semantic recall over embeddings by intent",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 45,
+     "modelCalls": 10
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 55,
+    "at": "2026-12-16T04:05:10.563Z",
+    "kind": "contributors_read",
+    "summary": "Found 3 public contributors to asg017/sqlite-vec",
+    "edgeIds": [
+     "edge_bd9e07d8a3a8cd83",
+     "edge_4c870327a9d7a2e7",
+     "edge_67db743fe3eb17f0"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 46,
+     "modelCalls": 10
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 56,
+    "at": "2026-12-16T04:05:11.047Z",
+    "kind": "projects_read",
+    "summary": "Listed 30 public projects owned by asg017",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 47,
+     "modelCalls": 10
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 57,
+    "at": "2026-12-16T04:05:11.259Z",
+    "kind": "edge_followed",
+    "summary": "Followed asg017 from asg017/sqlite-vec to their own projects",
+    "edgeIds": [
+     "edge_bd9e07d8a3a8cd83",
+     "edge_037bd8b05eb51e8c",
+     "edge_755f24054755af04",
+     "edge_3a59a1b2114cc16b",
+     "edge_15dd467e20799378",
+     "edge_d8935e9bbff584b4",
+     "edge_30bfb410dcade04d",
+     "edge_c8e25a5e3ac1b769",
+     "edge_f1002e45a1c2d3c4",
+     "edge_c44c3896253b1dc0",
+     "edge_59ab7c9fa42c8624",
+     "edge_2b4365b6a8a28f09",
+     "edge_b77b3f153bd8c5aa",
+     "edge_0d9fe542d3287ce6",
+     "edge_2ac24fd0c9dc6019",
+     "edge_b26e9faafbbf5917",
+     "edge_67275b7fad25de40",
+     "edge_b2a4733d722f5783",
+     "edge_ecf9d34f58df99eb",
+     "edge_dfeb1b695dfc3524"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 47,
+     "modelCalls": 10
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 58,
+    "at": "2026-12-16T04:05:11.727Z",
+    "kind": "projects_read",
+    "summary": "Listed 30 public projects owned by dleviminzi",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 48,
+     "modelCalls": 10
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 59,
+    "at": "2026-12-16T04:05:11.949Z",
+    "kind": "edge_followed",
+    "summary": "Followed dleviminzi from asg017/sqlite-vec to their own projects",
+    "edgeIds": [
+     "edge_4c870327a9d7a2e7",
+     "edge_ec71901b5aded31d",
+     "edge_707311c057380871",
+     "edge_f2f5360a3a88037a",
+     "edge_0c4b6811f47f8955",
+     "edge_d433febf9730d345",
+     "edge_092b2b36650605fb",
+     "edge_546a047ef679415a",
+     "edge_a79721a82f5d1e3b",
+     "edge_4a64455e8323a8fe",
+     "edge_bcb51e03bb7b6297",
+     "edge_76b9a650eff8cc55",
+     "edge_5a194a5507a47f89",
+     "edge_b7c164091631910b",
+     "edge_254ee4e7cd3b6062",
+     "edge_9db71e082ffcdc46",
+     "edge_5d7a0f0b056047a7",
+     "edge_972354bf5013718c",
+     "edge_39577c15b1153078",
+     "edge_d12cf64155951cac"
+    ],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 48,
+     "modelCalls": 10
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 60,
+    "at": "2026-12-16T04:05:22.872Z",
+    "kind": "shortlisted",
+    "summary": "Contributors' projects added 0 candidates for Semantic recall over embeddings",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 48,
+     "modelCalls": 11
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 61,
+    "at": "2026-12-16T04:05:23.492Z",
+    "kind": "tree_read",
+    "summary": "Listed 325 files in asg017/sqlite-vec at 04d28bd",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 50,
+     "modelCalls": 11
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 62,
+    "at": "2026-12-16T04:05:24.314Z",
+    "kind": "tree_read",
+    "summary": "Listed 99 files in sqliteai/sqlite-vector at 2c472d4",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 52,
+     "modelCalls": 11
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 63,
+    "at": "2026-12-16T04:05:25.079Z",
+    "kind": "tree_read",
+    "summary": "Listed 408 files in 1yefuwang1/vectorlite at bceed87",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 54,
+     "modelCalls": 11
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 64,
+    "at": "2026-12-16T04:05:25.804Z",
+    "kind": "tree_read",
+    "summary": "Listed 1716 files in alibaba/zvec at f3adc04",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 56,
+     "modelCalls": 11
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 65,
+    "at": "2026-12-16T04:05:33.945Z",
+    "kind": "source_read",
+    "summary": "Inspected sqlite-vec-ivf.c in asg017/sqlite-vec",
+    "edgeIds": [
+     "edge_9a93b442e5e3ba5d"
+    ],
+    "evidenceIds": [
+     "ev_1af02f19a47c4874"
+    ],
+    "usage": {
+     "githubRequests": 57,
+     "modelCalls": 12
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 66,
+    "at": "2026-12-16T04:05:34.128Z",
+    "kind": "source_read",
+    "summary": "Inspected src/sqlite-vector.h in sqliteai/sqlite-vector",
+    "edgeIds": [
+     "edge_da143a8deb907950"
+    ],
+    "evidenceIds": [
+     "ev_a9940e7ae47e4276"
+    ],
+    "usage": {
+     "githubRequests": 58,
+     "modelCalls": 12
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 67,
+    "at": "2026-12-16T04:05:34.325Z",
+    "kind": "source_read",
+    "summary": "Inspected vectorlite/ops/ops.cpp in 1yefuwang1/vectorlite",
+    "edgeIds": [
+     "edge_09e8d6f66f8fb984"
+    ],
+    "evidenceIds": [
+     "ev_938f2613638c4ff8"
+    ],
+    "usage": {
+     "githubRequests": 59,
+     "modelCalls": 12
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 68,
+    "at": "2026-12-16T04:05:34.530Z",
+    "kind": "source_read",
+    "summary": "Inspected python/zvec/executor/query_executor.py in alibaba/zvec",
+    "edgeIds": [
+     "edge_9d885e0ef41cd42e"
+    ],
+    "evidenceIds": [
+     "ev_8423859a3af5426f"
+    ],
+    "usage": {
+     "githubRequests": 60,
+     "modelCalls": 12
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 69,
+    "at": "2026-12-16T04:05:38.927Z",
+    "kind": "judged",
+    "summary": "Judged 4 inspected candidates for Semantic recall over embeddings: 4 fit the intent",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 60,
+     "modelCalls": 13
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 70,
+    "at": "2026-12-16T04:05:38.933Z",
+    "kind": "model_stopped",
+    "summary": "Strategy finished discovery",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 60,
+     "modelCalls": 13
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 71,
+    "at": "2026-12-16T04:05:38.971Z",
+    "kind": "ranking",
+    "summary": "Ranked 12 verified candidates across 3 capabilities",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 60,
+     "modelCalls": 13
+    }
+   },
+   {
+    "runId": "run_c1d31a2ea4354e65",
+    "seq": 72,
+    "at": "2026-12-16T04:05:38.975Z",
+    "kind": "run_finished",
+    "summary": "Finished (completed)",
+    "edgeIds": [],
+    "evidenceIds": [],
+    "usage": {
+     "githubRequests": 60,
+     "modelCalls": 13
+    }
+   }
+  ],
+  "recommendations": [
+   {
+    "id": "rec_ad3f1261ec1c4621",
+    "requirementId": "req_mxplvpyis0",
+    "repoId": 890668799,
+    "repoFullName": "modelcontextprotocol/servers",
+    "claim": "The smoke-test script starts each reference server the way a user's client does, over every transport it implements including stdio, connects an MCP client, lists the tools, and calls one.",
+    "evidenceIds": [
+     "ev_293cbce0ce8446b3"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"model context protocol server\" returned modelcontextprotocol/servers",
+      "locator": "https://github.com/modelcontextprotocol/servers"
+     },
+     {
+      "edgeId": null,
+      "label": "Read scripts/smoke-servers.mjs at 172e0d5",
+      "locator": "https://github.com/modelcontextprotocol/servers/blob/172e0d52ae4add9ce7bbade3bfa842fce34157ce/scripts/smoke-servers.mjs#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": null,
+    "useMode": "study",
+    "caveats": [
+     "No license detected. Treat as all rights reserved: study only.",
+     "Has test files; they were not run."
+    ],
+    "verification": "source-verified",
+    "rationale": "This is the canonical collection of reference MCP servers plus a harness that verifies stdio tool listing and invocation, which is exactly the connection pattern the intent needs; however, the excerpt shows no remember/recall/forget memory tools, so it is reusable infrastructure and examples rather  Found through search for \"model context protocol server\".",
+    "rank": 1,
+    "fit": "partial",
+    "fitReason": "This is the canonical collection of reference MCP servers plus a harness that verifies stdio tool listing and invocation, which is exactly the connection pattern the intent needs; however, the excerpt shows no remember/recall/forget memory tools, so it is reusable infrastructure and examples rather ",
+    "plain": "This is a kit of example tool servers that show how an assistant can launch a helper program, see what tools it offers, and ask it to do something. For your idea it gives you proven patterns and a testing routine for exposing tools, but you would still have to write the remembering and recalling itself.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_954d9ea86bb34ed0",
+    "requirementId": "req_mxplvpyis1",
+    "repoId": 1148369029,
+    "repoFullName": "buildingjoshbetter/peanut-core",
+    "claim": "Initializes a local SQLite database at a configured path, creating the missing directory and enabling WAL journal mode for concurrent access.",
+    "evidenceIds": [
+     "ev_0c69ce33030c4b36"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search reached buildingjoshbetter/TrueMemory",
+      "locator": "https://github.com/buildingjoshbetter/TrueMemory"
+     },
+     {
+      "edgeId": "edge_43a596c2513f05ce",
+      "label": "buildingjoshbetter contributed to buildingjoshbetter/TrueMemory",
+      "locator": "https://github.com/buildingjoshbetter/TrueMemory/graphs/contributors"
+     },
+     {
+      "edgeId": "edge_c4358a714820b729",
+      "label": "buildingjoshbetter owns buildingjoshbetter/peanut-core",
+      "locator": "https://github.com/buildingjoshbetter"
+     },
+     {
+      "edgeId": null,
+      "label": "Read src/db/connection.ts at e5f90ec",
+      "locator": "https://github.com/buildingjoshbetter/peanut-core/blob/e5f90ec8af14fec0ba28e400a6d5b8089b6a4cbf/src/db/connection.ts#L193-L216"
+     }
+    ],
+    "discoveredVia": "graph",
+    "license": null,
+    "useMode": "study",
+    "caveats": [
+     "No license detected. Treat as all rights reserved: study only.",
+     "Has test files; they were not run."
+    ],
+    "verification": "source-verified",
+    "rationale": "The excerpt shows the database bootstrap opening a SQLite file on the local disk with durability and concurrency settings, and the description frames the project as a local-first AI memory system, so the storage foundation directly serves the intent. Found through buildingjoshbetter, a contributor to buildingjoshbetter/TrueMemory.",
+    "rank": 1,
+    "fit": "strong",
+    "fitReason": "The excerpt shows the database bootstrap opening a SQLite file on the local disk with durability and concurrency settings, and the description frames the project as a local-first AI memory system, so the storage foundation directly serves the intent.",
+    "plain": "This is a local memory engine for AI assistants that keeps everything in a single database file on the user's machine, including search and entity recognition. It would supply the offline persistence layer for remembering facts, notes, and project context.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_ea0f4c5c3b6f4bf6",
+    "requirementId": "req_mxplvpyis2",
+    "repoId": 789538509,
+    "repoFullName": "asg017/sqlite-vec",
+    "claim": "sqlite-vec is a SQLite extension that stores vector embeddings in shadow index tables (shown for IVF cells) so they can be similarity-searched locally inside the database.",
+    "evidenceIds": [
+     "ev_1af02f19a47c4874"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"sqlite vector search\" returned asg017/sqlite-vec",
+      "locator": "https://github.com/asg017/sqlite-vec"
+     },
+     {
+      "edgeId": null,
+      "label": "Read sqlite-vec-ivf.c at 04d28bd",
+      "locator": "https://github.com/asg017/sqlite-vec/blob/04d28bd21773981e2d266bbf6aa4efbd011eb4f6/sqlite-vec-ivf.c#L463-L486"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "Apache-2.0",
+    "useMode": "adapt",
+    "caveats": [
+     "Has test files; they were not run."
+    ],
+    "verification": "source-verified",
+    "rationale": "It directly provides local vector storage and similarity search as an embeddable SQLite extension, needing no external service. Found through search for \"sqlite vector search\".",
+    "rank": 1,
+    "fit": "strong",
+    "fitReason": "It directly provides local vector storage and similarity search as an embeddable SQLite extension, needing no external service.",
+    "plain": "This is a plug-in for a local database that lets it store numeric representations of text or other content and find the closest matches by meaning, all on your own machine.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_28c9a48783d54721",
+    "requirementId": "req_mxplvpyis0",
+    "repoId": 862578138,
+    "repoFullName": "modelcontextprotocol/typescript-sdk",
+    "claim": "The excerpt is a runner shim that spawns the sibling todos-server example's entry point for a CLI client story, so the repository includes example MCP server code alongside client examples.",
+    "evidenceIds": [
+     "ev_80bb08c312a44dec"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"mcp server sdk\" returned modelcontextprotocol/typescript-sdk",
+      "locator": "https://github.com/modelcontextprotocol/typescript-sdk"
+     },
+     {
+      "edgeId": null,
+      "label": "Read examples/cli-client/server.ts at abf757e",
+      "locator": "https://github.com/modelcontextprotocol/typescript-sdk/blob/abf757e9914778291a167837c919cee97a7db75b/examples/cli-client/server.ts#L1-L7"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": null,
+    "useMode": "study",
+    "caveats": [
+     "No license detected. Treat as all rights reserved: study only.",
+     "Has test files; they were not run."
+    ],
+    "verification": "source-verified",
+    "rationale": "The official TypeScript SDK provides the server and stdio transport primitives needed to implement an MCP memory server, and the excerpt confirms a runnable example server exists, but nothing here addresses memory tools specifically and the shown file is client-side glue. Found through search for \"mcp server sdk\".",
+    "rank": 2,
+    "fit": "partial",
+    "fitReason": "The official TypeScript SDK provides the server and stdio transport primitives needed to implement an MCP memory server, and the excerpt confirms a runnable example server exists, but nothing here addresses memory tools specifically and the shown file is client-side glue.",
+    "plain": "This is the official building kit in JavaScript for making and connecting to assistant-facing tool servers, and it ships a small example server. It could be the foundation for your memory tool, but it contains no remembering or forgetting features out of the box.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_8d80376812294e99",
+    "requirementId": "req_mxplvpyis1",
+    "repoId": 1033618518,
+    "repoFullName": "liliang-cn/cortexdb",
+    "claim": "Stores local-first agent memory, including a knowledge graph with traceable reasoning, in one SQLite file and exposes it through a command line and MCP interface.",
+    "evidenceIds": [
+     "ev_13672a23f40c4b3e"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"local memory sqlite\" returned liliang-cn/cortexdb",
+      "locator": "https://github.com/liliang-cn/cortexdb"
+     },
+     {
+      "edgeId": null,
+      "label": "Read cmd/cortexdb/main.go at 7c3aa37",
+      "locator": "https://github.com/liliang-cn/cortexdb/blob/7c3aa373ade4b971e05218b0e969d245af6afd4d/cmd/cortexdb/main.go#L1-L15"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "MIT",
+    "useMode": "install",
+    "caveats": [
+     "Has test files; they were not run."
+    ],
+    "verification": "source-verified",
+    "rationale": "The description directly targets persistent agent memory in a single SQLite file, and the excerpt shows the CLI entry point that exposes the store as subcommands and tool calls, so it could back a local memory layer as-is. Found through search for \"local memory sqlite\".",
+    "rank": 2,
+    "fit": "strong",
+    "fitReason": "The description directly targets persistent agent memory in a single SQLite file, and the excerpt shows the CLI entry point that exposes the store as subcommands and tool calls, so it could back a local memory layer as-is.",
+    "plain": "This is a ready-made memory service that keeps what an assistant learns in a single file on your computer, organised so relationships between facts can be followed. It would give your product an offline memory that needs no separate database server.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_514b6d6098f448b2",
+    "requirementId": "req_mxplvpyis2",
+    "repoId": 701640971,
+    "repoFullName": "1yefuwang1/vectorlite",
+    "claim": "vectorlite implements vector operations with SIMD-based dynamic dispatch in ops.cpp, providing the distance calculations used by its in-process SQLite vector search.",
+    "evidenceIds": [
+     "ev_938f2613638c4ff8"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"sqlite vector search\" returned 1yefuwang1/vectorlite",
+      "locator": "https://github.com/1yefuwang1/vectorlite"
+     },
+     {
+      "edgeId": null,
+      "label": "Read vectorlite/ops/ops.cpp at bceed87",
+      "locator": "https://github.com/1yefuwang1/vectorlite/blob/bceed87a9777d8dad807a86a52d255a77a8515e9/vectorlite/ops/ops.cpp#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "Apache-2.0",
+    "useMode": "install",
+    "caveats": [
+     "Has test files; they were not run."
+    ],
+    "verification": "source-verified",
+    "rationale": "It is an in-process, SQL-driven vector search library for SQLite, so it can perform local similarity search over embeddings without a server. Found through search for \"sqlite vector search\".",
+    "rank": 2,
+    "fit": "strong",
+    "fitReason": "It is an in-process, SQL-driven vector search library for SQLite, so it can perform local similarity search over embeddings without a server.",
+    "plain": "This is a tool that adds fast meaning-based matching to a local database, letting an application find related stored items without sending anything to the cloud.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_395ba593f0694393",
+    "requirementId": "req_mxplvpyis0",
+    "repoId": 862584018,
+    "repoFullName": "modelcontextprotocol/python-sdk",
+    "claim": "The tools documentation shows declaring a tool such as search_books that returns text for the model and structured data for the client, then running the server under the MCP Inspector and calling the tool from the Tools tab.",
+    "evidenceIds": [
+     "ev_d8d8860b119e4c25"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"mcp server sdk\" returned modelcontextprotocol/python-sdk",
+      "locator": "https://github.com/modelcontextprotocol/python-sdk"
+     },
+     {
+      "edgeId": null,
+      "label": "Read docs/servers/tools.md at ef34c57",
+      "locator": "https://github.com/modelcontextprotocol/python-sdk/blob/ef34c57c9cf1f517ec48cab55b097bf805b10bbb/docs/servers/tools.md#L49-L72"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "MIT",
+    "useMode": "install",
+    "caveats": [
+     "Has test files; they were not run."
+    ],
+    "verification": "docs-only",
+    "rationale": "The official Python SDK supplies the tool-declaration and stdio-server plumbing needed to build a memory server, and the excerpt documents exactly how tools are defined and invoked; it is a framework, not an implementation of remember/recall/forget. Found through search for \"mcp server sdk\".",
+    "rank": 3,
+    "fit": "partial",
+    "fitReason": "The official Python SDK supplies the tool-declaration and stdio-server plumbing needed to build a memory server, and the excerpt documents exactly how tools are defined and invoked; it is a framework, not an implementation of remember/recall/forget.",
+    "plain": "This is the official building kit for making an assistant-facing tool server in Python, with a tester that lets you click and try your tools. You could use it to create your memory tool, but you would write the remembering and forgetting features yourself.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_72992d0f74244d4e",
+    "requirementId": "req_mxplvpyis1",
+    "repoId": 1239699520,
+    "repoFullName": "scope-recall/scope-recall-hermes",
+    "claim": "Keeps long-term agent memory in one local SQLite store with source-backed recall and tooling to inspect, correct, or delete remembered items.",
+    "evidenceIds": [
+     "ev_2b891e3ca7164db3"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"sqlite memory store\" returned scope-recall/scope-recall-hermes",
+      "locator": "https://github.com/scope-recall/scope-recall-hermes"
+     },
+     {
+      "edgeId": null,
+      "label": "Read adapters/clients/store_service.py at 43e3cfe",
+      "locator": "https://github.com/scope-recall/scope-recall-hermes/blob/43e3cfe8e2e7bbf2ace51d25b77b823e1b8bbb17/adapters/clients/store_service.py#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "MIT",
+    "useMode": "install",
+    "caveats": [
+     "Has test files; they were not run."
+    ],
+    "verification": "source-verified",
+    "rationale": "The description names a single SQLite store for local long-term memory with recall and correction tools, which matches the intent of persisting facts and context offline in one embedded file; the excerpt shows the control layer managing the resident recall process. Found through search for \"sqlite memory store\".",
+    "rank": 3,
+    "fit": "strong",
+    "fitReason": "The description names a single SQLite store for local long-term memory with recall and correction tools, which matches the intent of persisting facts and context offline in one embedded file; the excerpt shows the control layer managing the resident recall process.",
+    "plain": "This is a local memory system for AI assistants that saves what has been learned in one file on the machine and lets you review, fix, or remove it. It would let your product remember user facts and project context without any external database.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_acdb7a30a73e40f7",
+    "requirementId": "req_mxplvpyis2",
+    "repoId": 961916425,
+    "repoFullName": "sqliteai/sqlite-vector",
+    "claim": "The repository defines an exported SQLite extension header for adding vector capabilities to an embedded database, though the excerpt shows only the header boilerplate and no search code.",
+    "evidenceIds": [
+     "ev_a9940e7ae47e4276"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"sqlite vector search\" returned sqliteai/sqlite-vector",
+      "locator": "https://github.com/sqliteai/sqlite-vector"
+     },
+     {
+      "edgeId": null,
+      "label": "Read src/sqlite-vector.h at 2c472d4",
+      "locator": "https://github.com/sqliteai/sqlite-vector/blob/2c472d49162238eac8d10f99f69ed6318b0f80d4/src/sqlite-vector.h#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "Apache-2.0",
+    "useMode": "adapt",
+    "caveats": [
+     "Has test files; they were not run."
+    ],
+    "verification": "source-verified",
+    "rationale": "The description states it is a cross-platform vector search extension for SQLite, which serves the intent, but the read excerpt provides no substantive search or embedding logic to verify. Found through search for \"sqlite vector search\".",
+    "rank": 3,
+    "fit": "partial",
+    "fitReason": "The description states it is a cross-platform vector search extension for SQLite, which serves the intent, but the read excerpt provides no substantive search or embedding logic to verify.",
+    "plain": "This project aims to add meaning-based search to a small local database as an add-on, but the visible code only shows the setup file, not the search itself.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_2915c36131a24a40",
+    "requirementId": "req_mxplvpyis1",
+    "repoId": 1185711493,
+    "repoFullName": "buildingjoshbetter/TrueMemory",
+    "claim": "Provides automatic capture and recall of AI assistant memory stored entirely in one local SQLite file with zero cloud dependency.",
+    "evidenceIds": [
+     "ev_dc8f3f08379a4202"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"local memory sqlite\" returned buildingjoshbetter/TrueMemory",
+      "locator": "https://github.com/buildingjoshbetter/TrueMemory"
+     },
+     {
+      "edgeId": null,
+      "label": "Read docs/architecture.md at 063e5b8",
+      "locator": "https://github.com/buildingjoshbetter/TrueMemory/blob/063e5b8844af735a52fde886217a5d26a0f13064/docs/architecture.md#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "AGPL-3.0",
+    "useMode": "study",
+    "caveats": [
+     "AGPL-3.0 is copyleft; reuse carries obligations.",
+     "Has test files; they were not run."
+    ],
+    "verification": "docs-only",
+    "rationale": "The description states the memory is kept in a single SQLite file with no cloud, which is exactly the requested offline, embedded persistence for facts and context; the excerpt confirms adapter hooks feed this memory from multiple coding assistants. Found through search for \"local memory sqlite\".",
+    "rank": 4,
+    "fit": "strong",
+    "fitReason": "The description states the memory is kept in a single SQLite file with no cloud, which is exactly the requested offline, embedded persistence for facts and context; the excerpt confirms adapter hooks feed this memory from multiple coding assistants.",
+    "plain": "This is a memory add-on for AI coding assistants that remembers what you worked on and stores it on your own machine, with no account or internet service needed. It would let you build an assistant that recalls past facts and project context while working fully offline.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_f419627122fc45c5",
+    "requirementId": "req_mxplvpyis2",
+    "repoId": 1110443421,
+    "repoFullName": "alibaba/zvec",
+    "claim": "zvec contains a query executor module for its lightweight in-process vector database, but the excerpt shows only a license header and no executable search logic.",
+    "evidenceIds": [
+     "ev_8423859a3af5426f"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"embedded vector database\" returned alibaba/zvec",
+      "locator": "https://github.com/alibaba/zvec"
+     },
+     {
+      "edgeId": null,
+      "label": "Read python/zvec/executor/query_executor.py at f3adc04",
+      "locator": "https://github.com/alibaba/zvec/blob/f3adc04d3a64025bfc65c85f168dc12d88233776/python/zvec/executor/query_executor.py#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": "Apache-2.0",
+    "useMode": "install",
+    "caveats": [
+     "Has test files; they were not run."
+    ],
+    "verification": "source-verified",
+    "rationale": "The description identifies it as an in-process vector database, which matches the intent, but the visible source is only a copyright notice so specifics cannot be confirmed. Found through search for \"embedded vector database\".",
+    "rank": 4,
+    "fit": "partial",
+    "fitReason": "The description identifies it as an in-process vector database, which matches the intent, but the visible source is only a copyright notice so specifics cannot be confirmed.",
+    "plain": "This is a small self-contained database for comparing meaning-based representations, which could power on-device recall, but the shown code snippet is too thin to judge the details.",
+    "decision": "none"
+   },
+   {
+    "id": "rec_e5854357ae324f96",
+    "requirementId": "req_mxplvpyis1",
+    "repoId": 1313835429,
+    "repoFullName": "sanjayrohith/Dejavu",
+    "claim": "Stores repository-scoped decisions, pitfalls, and handoffs for coding agents in one inspectable local SQLite file so agents can continue instead of starting over.",
+    "evidenceIds": [
+     "ev_9be422f50aed4824"
+    ],
+    "lineage": [
+     {
+      "edgeId": null,
+      "label": "Search \"sqlite memory store\" returned sanjayrohith/Dejavu",
+      "locator": "https://github.com/sanjayrohith/Dejavu"
+     },
+     {
+      "edgeId": null,
+      "label": "Read docs/shared-memory-implementation-contract.md at 1dcd900",
+      "locator": "https://github.com/sanjayrohith/Dejavu/blob/1dcd900ebe803e668448d002c6089488695a41ef/docs/shared-memory-implementation-contract.md#L1-L24"
+     }
+    ],
+    "discoveredVia": "search",
+    "license": null,
+    "useMode": "study",
+    "caveats": [
+     "No license detected. Treat as all rights reserved: study only.",
+     "Has test files; they were not run."
+    ],
+    "verification": "docs-only",
+    "rationale": "The description matches the intent closely: project context and notes persisted in a single local file, inspectable, with no external service implied for the local component; the excerpt adds a contract for optionally sharing that memory, which does not change the embedded local store. Found through search for \"sqlite memory store\".",
+    "rank": 5,
+    "fit": "strong",
+    "fitReason": "The description matches the intent closely: project context and notes persisted in a single local file, inspectable, with no external service implied for the local component; the excerpt adds a contract for optionally sharing that memory, which does not change the embedded local store.",
+    "plain": "This tool keeps notes about a software project, such as past decisions, known pitfalls, and where work was left off, in one file on your computer that you can open and read. It would give your assistant a durable project memory that survives restarts and works offline.",
+    "decision": "none"
+   }
+  ],
+  "evidence": [
+   {
+    "id": "ev_293cbce0ce8446b3",
+    "repoId": 890668799,
+    "repoFullName": "modelcontextprotocol/servers",
+    "sha": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
+    "path": "scripts/smoke-servers.mjs",
+    "symbol": null,
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "code",
+    "url": "https://github.com/modelcontextprotocol/servers/blob/172e0d52ae4add9ce7bbade3bfa842fce34157ce/scripts/smoke-servers.mjs#L1-L24",
+    "observedAt": "2026-12-16T04:04:18.359Z",
+    "excerpt": "",
+    "contentHash": "eceb15c091ef535ec861a7199607cab27f6c79bd28582daceaf2beac82a0f856",
+    "claim": "The smoke-test script starts each reference server the way a user's client does, over every transport it implements including stdio, connects an MCP client, lists the tools, and calls one.",
+    "limitations": [
+     "Read statically; not executed."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_d8d8860b119e4c25",
+    "repoId": 862584018,
+    "repoFullName": "modelcontextprotocol/python-sdk",
+    "sha": "ef34c57c9cf1f517ec48cab55b097bf805b10bbb",
+    "path": "docs/servers/tools.md",
+    "symbol": "as",
+    "lineStart": 49,
+    "lineEnd": 72,
+    "sourceKind": "docs",
+    "url": "https://github.com/modelcontextprotocol/python-sdk/blob/ef34c57c9cf1f517ec48cab55b097bf805b10bbb/docs/servers/tools.md#L49-L72",
+    "observedAt": "2026-12-16T04:04:18.544Z",
+    "excerpt": "```\n\n`content` is the text the **model** reads. `structured_content` is typed data for the **client application**. It's there because you declared the return type as `-> str`.\n\nDon't worry about `structured_content` yet. Return real Python objects from your tools and the right thing happens; the **[Structured Output](structured-output.md)** page is all about it.\n\n### Try it\n\nRun the server with the MCP Inspector:\n\n```console\nuv run mcp dev server.py\n```\n\nOpen the URL it prints, go to the **Tools** tab, and call `search_books`.\n\nThe Inspector renders a form with a required `query` text field and a required `limit` number field. It built that form from your type hints. So will every other MCP client.\n\n## Optional arguments\n\nGive a parameter a default value and it stops being required. That's it. It's just Python.\n\n```python title=\"server.py\" hl_lines=\"7\"\n--8<-- \"docs_src/tools/tutorial002.py\"",
+    "contentHash": "8fb21879d52e5fe182ea9a3891283232a4fb96147a60f358e04f4f443d9ed282",
+    "claim": "The tools documentation shows declaring a tool such as search_books that returns text for the model and structured data for the client, then running the server under the MCP Inspector and calling the tool from the Tools tab.",
+    "limitations": [
+     "Read statically; not executed.",
+     "Documentation claim, not source code."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_80bb08c312a44dec",
+    "repoId": 862578138,
+    "repoFullName": "modelcontextprotocol/typescript-sdk",
+    "sha": "abf757e9914778291a167837c919cee97a7db75b",
+    "path": "examples/cli-client/server.ts",
+    "symbol": null,
+    "lineStart": 1,
+    "lineEnd": 7,
+    "sourceKind": "code",
+    "url": "https://github.com/modelcontextprotocol/typescript-sdk/blob/abf757e9914778291a167837c919cee97a7db75b/examples/cli-client/server.ts#L1-L7",
+    "observedAt": "2026-12-16T04:04:18.722Z",
+    "excerpt": "",
+    "contentHash": "7ac7f271446a49a28adb4db91ce58eefd8abb804487a2978cf1d65999873b0d1",
+    "claim": "The excerpt is a runner shim that spawns the sibling todos-server example's entry point for a CLI client story, so the repository includes example MCP server code alongside client examples.",
+    "limitations": [
+     "Read statically; not executed."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_dc8f3f08379a4202",
+    "repoId": 1185711493,
+    "repoFullName": "buildingjoshbetter/TrueMemory",
+    "sha": "063e5b8844af735a52fde886217a5d26a0f13064",
+    "path": "docs/architecture.md",
+    "symbol": null,
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "docs",
+    "url": "https://github.com/buildingjoshbetter/TrueMemory/blob/063e5b8844af735a52fde886217a5d26a0f13064/docs/architecture.md#L1-L24",
+    "observedAt": "2026-12-16T04:04:53.100Z",
+    "excerpt": "# Multi-CLI Architecture\n\n## How TrueMemory Connects to CLIs\n\n```\n┌─────────────┐  ┌──────────┐  ┌──────────────┐  ┌──────────┐\n│ Claude Code │  │ Kimi CLI │  │ Hermes Agent │  │ OpenClaw │\n└──────┬──────┘  └────┬─────┘  └──────┬───────┘  └────┬─────┘\n       │              │               │                │\n       ▼              ▼               ▼                ▼\n┌──────────────────────────────────────────────────────────────┐\n│                    Hook Adapters                              │\n│  claude.py    kimi.py    hermes.py    openclaw.py            │\n│  (JSON)       (TOML)     (YAML)       (JSON5+JS)            │\n└──────────────────────────┬───────────────────────────────────┘\n                           │\n                           ▼\n┌──────────────────────────────────────────────────────────────┐\n│                     Core Hook Logic                           │\n│  recall_memories()  buffer_message()  run_background_ingestion() │\n│  save_snapshot()    prune_old_buffers()                       │\n└──────────────────────────┬───────────────────────────────────┘\n                           │\n                           ▼",
+    "contentHash": "7460ef589e0718ed6e9b74fc762b23e8a38f7c9359233c7dba0579292ea0f692",
+    "claim": "Provides automatic capture and recall of AI assistant memory stored entirely in one local SQLite file with zero cloud dependency.",
+    "limitations": [
+     "Read statically; not executed.",
+     "Documentation claim, not source code.",
+     "Requirement keywords do not appear in this file; fit was judged by the model."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_13672a23f40c4b3e",
+    "repoId": 1033618518,
+    "repoFullName": "liliang-cn/cortexdb",
+    "sha": "7c3aa373ade4b971e05218b0e969d245af6afd4d",
+    "path": "cmd/cortexdb/main.go",
+    "symbol": "main",
+    "lineStart": 1,
+    "lineEnd": 15,
+    "sourceKind": "code",
+    "url": "https://github.com/liliang-cn/cortexdb/blob/7c3aa373ade4b971e05218b0e969d245af6afd4d/cmd/cortexdb/main.go#L1-L15",
+    "observedAt": "2026-12-16T04:04:53.287Z",
+    "excerpt": "// Command cortexdb is CortexDB's command line: every mode of\n// cortexdb-mcp-stdio as a subcommand, and every MCP tool callable from a\n// shell. Run `cortexdb --help`.\npackage main\n\nimport (\n\t\"os\"\n\n\t\"github.com/liliang-cn/cortexdb/v2/internal/cli\"\n)\n\nfunc main() {\n\tos.Exit(cli.Main(cli.ProgCortexDB, os.Args[1:]))\n}\n",
+    "contentHash": "6dee3d929e05e1a23e4c5a5f18602032eed3af6cb8af0dd35322c948424171d4",
+    "claim": "Stores local-first agent memory, including a knowledge graph with traceable reasoning, in one SQLite file and exposes it through a command line and MCP interface.",
+    "limitations": [
+     "Read statically; not executed.",
+     "Requirement keywords do not appear in this file; fit was judged by the model."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_2b891e3ca7164db3",
+    "repoId": 1239699520,
+    "repoFullName": "scope-recall/scope-recall-hermes",
+    "sha": "43e3cfe8e2e7bbf2ace51d25b77b823e1b8bbb17",
+    "path": "adapters/clients/store_service.py",
+    "symbol": "_verified_env_path",
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "code",
+    "url": "https://github.com/scope-recall/scope-recall-hermes/blob/43e3cfe8e2e7bbf2ace51d25b77b823e1b8bbb17/adapters/clients/store_service.py#L1-L24",
+    "observedAt": "2026-12-16T04:04:53.537Z",
+    "excerpt": "\"\"\"Worker control of the single resident recall process belonging to a local library or standalone Hermes store.\"\"\"\n\nfrom __future__ import annotations\n\nimport json\nimport stat\nimport time\nfrom pathlib import Path\nfrom types import SimpleNamespace\n\nfrom ...runtime.scheduling import read_control\nfrom ...runtime.validation import strict_int\nfrom ..attachment_paths import HermesIdentityError, UnverifiedAttachmentPath, local_attachment_stat, same_local_path\nfrom ..installation_receipt import read_receipt\nfrom .hermes_resident import resident_entries, shared_resident_entries\nfrom .local_endpoint import configured_minutes, ensure_resident, resident_alive, stop_residents\n\n_MAX_ENV_FILE_BYTES = 1048576\n\n\ndef _verified_env_path(raw: object) -> Path | None:\n    \"\"\"Validate a local, regular, link-free environment file on this machine.\"\"\"\n    if type(raw) is not str or not raw.strip():\n        return None",
+    "contentHash": "8dc1f23fb32bd9183f45e182600a48030ac387bbdfef9862b9a8fbc9fc215bb5",
+    "claim": "Keeps long-term agent memory in one local SQLite store with source-backed recall and tooling to inspect, correct, or delete remembered items.",
+    "limitations": [
+     "Read statically; not executed.",
+     "Requirement keywords do not appear in this file; fit was judged by the model."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_9be422f50aed4824",
+    "repoId": 1313835429,
+    "repoFullName": "sanjayrohith/Dejavu",
+    "sha": "1dcd900ebe803e668448d002c6089488695a41ef",
+    "path": "docs/shared-memory-implementation-contract.md",
+    "symbol": null,
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "docs",
+    "url": "https://github.com/sanjayrohith/Dejavu/blob/1dcd900ebe803e668448d002c6089488695a41ef/docs/shared-memory-implementation-contract.md#L1-L24",
+    "observedAt": "2026-12-16T04:04:53.723Z",
+    "excerpt": "",
+    "contentHash": "b7cf04588db4ed35b39e857efdc5b11ed594fda349346edcd993ca12c8a01280",
+    "claim": "Stores repository-scoped decisions, pitfalls, and handoffs for coding agents in one inspectable local SQLite file so agents can continue instead of starting over.",
+    "limitations": [
+     "Read statically; not executed.",
+     "Documentation claim, not source code."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_0c69ce33030c4b36",
+    "repoId": 1148369029,
+    "repoFullName": "buildingjoshbetter/peanut-core",
+    "sha": "e5f90ec8af14fec0ba28e400a6d5b8089b6a4cbf",
+    "path": "src/db/connection.ts",
+    "symbol": "getDb",
+    "lineStart": 193,
+    "lineEnd": 216,
+    "sourceKind": "code",
+    "url": "https://github.com/buildingjoshbetter/peanut-core/blob/e5f90ec8af14fec0ba28e400a6d5b8089b6a4cbf/src/db/connection.ts#L193-L216",
+    "observedAt": "2026-12-16T04:04:53.901Z",
+    "excerpt": "",
+    "contentHash": "a8cc7c0fd4bb7324767da7450c086a37779e2c4531e76527db45e5d1d2f20975",
+    "claim": "Initializes a local SQLite database at a configured path, creating the missing directory and enabling WAL journal mode for concurrent access.",
+    "limitations": [
+     "Read statically; not executed."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_e716e3b60ded4ac4",
+    "repoId": 1202365746,
+    "repoFullName": "buildingjoshbetter/neuromem-ingest",
+    "sha": "a2ada185e60264e09d820abe2f2c4c103c9938cc",
+    "path": "neuromem_ingest/pipeline.py",
+    "symbol": null,
+    "lineStart": 313,
+    "lineEnd": 336,
+    "sourceKind": "code",
+    "url": "https://github.com/buildingjoshbetter/neuromem-ingest/blob/a2ada185e60264e09d820abe2f2c4c103c9938cc/neuromem_ingest/pipeline.py#L313-L336",
+    "observedAt": "2026-12-16T04:04:54.133Z",
+    "excerpt": "",
+    "contentHash": "0e8aed8170c53f835bd16be98b3e68613897613968af90d2071350aa44598fa7",
+    "claim": "An ingestion pipeline that deduplicates captured facts and writes them into a SQLite-backed store, catching transient database lock or open errors so the rest of the transcript still processes.",
+    "limitations": [
+     "Read statically; not executed."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_1af02f19a47c4874",
+    "repoId": 789538509,
+    "repoFullName": "asg017/sqlite-vec",
+    "sha": "04d28bd21773981e2d266bbf6aa4efbd011eb4f6",
+    "path": "sqlite-vec-ivf.c",
+    "symbol": null,
+    "lineStart": 463,
+    "lineEnd": 486,
+    "sourceKind": "code",
+    "url": "https://github.com/asg017/sqlite-vec/blob/04d28bd21773981e2d266bbf6aa4efbd011eb4f6/sqlite-vec-ivf.c#L463-L486",
+    "observedAt": "2026-12-16T04:05:33.933Z",
+    "excerpt": "      p->schemaName, p->tableName, col_idx);\n  if (!zSql) return SQLITE_NOMEM;\n  rc = sqlite3_prepare_v2(p->db, zSql, -1, &stmt, NULL); sqlite3_free(zSql);\n  if (rc != SQLITE_OK || sqlite3_step(stmt) != SQLITE_DONE) { sqlite3_finalize(stmt); return SQLITE_ERROR; }\n  sqlite3_finalize(stmt);\n\n  // cell_id is rowid (auto-increment), centroid_id is indexed\n  zSql = sqlite3_mprintf(\n      \"CREATE TABLE \" VEC0_SHADOW_IVF_CELLS_NAME\n      \" (centroid_id INTEGER NOT NULL,\"\n      \"  n_vectors INTEGER NOT NULL DEFAULT 0,\"\n      \"  validity BLOB NOT NULL,\"\n      \"  rowids BLOB NOT NULL,\"\n      \"  vectors BLOB NOT NULL)\",\n      p->schemaName, p->tableName, col_idx);\n  if (!zSql) return SQLITE_NOMEM;\n  rc = sqlite3_prepare_v2(p->db, zSql, -1, &stmt, NULL); sqlite3_free(zSql);\n  if (rc != SQLITE_OK || sqlite3_step(stmt) != SQLITE_DONE) { sqlite3_finalize(stmt); return SQLITE_ERROR; }\n  sqlite3_finalize(stmt);\n\n  // Index on centroid_id for cell lookup\n  zSql = sqlite3_mprintf(\n      \"CREATE INDEX \\\"%w_ivf_cells%02d_centroid\\\" ON \\\"%w_ivf_cells%02d\\\" (centroid_id)\",\n      p->tableName, col_idx, p->tableName, col_idx);",
+    "contentHash": "0506a3c493990eb80466ae8c0fdcf1e3fa4b63955713c053e7350b7451ec7c39",
+    "claim": "sqlite-vec is a SQLite extension that stores vector embeddings in shadow index tables (shown for IVF cells) so they can be similarity-searched locally inside the database.",
+    "limitations": [
+     "Read statically; not executed."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_a9940e7ae47e4276",
+    "repoId": 961916425,
+    "repoFullName": "sqliteai/sqlite-vector",
+    "sha": "2c472d49162238eac8d10f99f69ed6318b0f80d4",
+    "path": "src/sqlite-vector.h",
+    "symbol": "__SQLITE_VECTOR__",
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "code",
+    "url": "https://github.com/sqliteai/sqlite-vector/blob/2c472d49162238eac8d10f99f69ed6318b0f80d4/src/sqlite-vector.h#L1-L24",
+    "observedAt": "2026-12-16T04:05:34.119Z",
+    "excerpt": "//\n//  sqlite-vector.h\n//  sqlitevector\n//\n//  Created by Marco Bambini on 06/05/25.\n//\n\n#ifndef __SQLITE_VECTOR__\n#define __SQLITE_VECTOR__\n\n#ifndef SQLITE_CORE\n#include \"sqlite3ext.h\"\n#else\n#include \"sqlite3.h\"\n#endif\n\n#ifdef _WIN32\n  #define SQLITE_VECTOR_API __declspec(dllexport)\n#else\n  #define SQLITE_VECTOR_API\n#endif\n\n#ifdef __cplusplus\nextern \"C\" {",
+    "contentHash": "6a563a04f52654fda5a9dc924ce7070b906d8a2175842685954256897c963494",
+    "claim": "The repository defines an exported SQLite extension header for adding vector capabilities to an embedded database, though the excerpt shows only the header boilerplate and no search code.",
+    "limitations": [
+     "Read statically; not executed.",
+     "Requirement keywords do not appear in this file; fit was judged by the model."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_938f2613638c4ff8",
+    "repoId": 701640971,
+    "repoFullName": "1yefuwang1/vectorlite",
+    "sha": "bceed87a9777d8dad807a86a52d255a77a8515e9",
+    "path": "vectorlite/ops/ops.cpp",
+    "symbol": "HWY_TARGET_INCLUDE",
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "code",
+    "url": "https://github.com/1yefuwang1/vectorlite/blob/bceed87a9777d8dad807a86a52d255a77a8515e9/vectorlite/ops/ops.cpp#L1-L24",
+    "observedAt": "2026-12-16T04:05:34.315Z",
+    "excerpt": "#include \"ops.h\"\n\n#include <algorithm>\n#include <cmath>\n#include <type_traits>\n#include <vector>\n\n#include \"hwy/base.h\"\n// >>>> for dynamic dispatch only, skip if you want static dispatch\n\n// For dynamic dispatch, specify the name of the current file (unfortunately\n// __FILE__ is not reliable) so that foreach_target.h can re-include it.\n#undef HWY_TARGET_INCLUDE\n#define HWY_TARGET_INCLUDE \"ops.cpp\"\n// Generates code for each enabled target by re-including this source file.\n// VECTORLITE_CLANGD is defined via .clangd config. foreach_target.h re-includes\n// the main file, which breaks clangd's preamble builder.\n#ifdef VECTORLITE_CLANGD\n#include \"hwy/detect_targets.h\"\n#undef HWY_ONCE\n#define HWY_ONCE 1\n#undef HWY_TARGET\n#define HWY_TARGET HWY_STATIC_TARGET\n// Force HWY_IDE so highway.h uses simplified single-target HWY_EXPORT/DISPATCH.",
+    "contentHash": "3c07df1e7af093576017e64f41b3b66b96f26b143bbde3d0cfe963e13ab947a9",
+    "claim": "vectorlite implements vector operations with SIMD-based dynamic dispatch in ops.cpp, providing the distance calculations used by its in-process SQLite vector search.",
+    "limitations": [
+     "Read statically; not executed.",
+     "Requirement keywords do not appear in this file; fit was judged by the model."
+    ],
+    "verified": true
+   },
+   {
+    "id": "ev_8423859a3af5426f",
+    "repoId": 1110443421,
+    "repoFullName": "alibaba/zvec",
+    "sha": "f3adc04d3a64025bfc65c85f168dc12d88233776",
+    "path": "python/zvec/executor/query_executor.py",
+    "symbol": null,
+    "lineStart": 1,
+    "lineEnd": 24,
+    "sourceKind": "code",
+    "url": "https://github.com/alibaba/zvec/blob/f3adc04d3a64025bfc65c85f168dc12d88233776/python/zvec/executor/query_executor.py#L1-L24",
+    "observedAt": "2026-12-16T04:05:34.519Z",
+    "excerpt": "# Copyright 2025-present the zvec project\n#\n# Licensed under the Apache License, Version 2.0 (the \"License\");\n# you may not use this file except in compliance with the License.\n# You may obtain a copy of the License at\n#\n#     http://www.apache.org/licenses/LICENSE-2.0\n#\n# Unless required by applicable law or agreed to in writing, software\n# distributed under the License is distributed on an \"AS IS\" BASIS,\n# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n# See the License for the specific language governing permissions and\n# limitations under the License.\nfrom __future__ import annotations\n\nfrom typing import Optional, Union\n\nimport numpy as np\n\nfrom zvec._zvec import _Collection, _MultiQuery\nfrom zvec._zvec.param import _Fts, _SearchQuery, _SubQuery\n\nfrom ..extension import CallbackReRanker, ReRanker, RrfReRanker, WeightedReRanker\nfrom ..model.doc import Doc, DocList",
+    "contentHash": "a16bcdd4b61057782c4c0ee3ffea148355ee8fcdf00c177e4b6dd58d3c788fe6",
+    "claim": "zvec contains a query executor module for its lightweight in-process vector database, but the excerpt shows only a license header and no executable search logic.",
+    "limitations": [
+     "Read statically; not executed.",
+     "Requirement keywords do not appear in this file; fit was judged by the model."
+    ],
+    "verified": true
+   }
+  ],
+  "uncovered": [],
+  "excluded": [],
+  "repos": {
+   "modelcontextprotocol/servers": {
+    "id": 890668799,
+    "fullName": "modelcontextprotocol/servers",
+    "description": "Model Context Protocol Reference Servers",
+    "defaultBranch": "main",
+    "language": "TypeScript",
+    "license": null,
+    "stars": 92923,
+    "pushedAt": "2026-12-13T09:08:17Z",
+    "createdAt": "2024-11-19T01:10:17Z",
+    "archived": false,
+    "fork": false,
+    "topics": []
+   },
+   "modelcontextprotocol/python-sdk": {
+    "id": 862584018,
+    "fullName": "modelcontextprotocol/python-sdk",
+    "description": "The official Python SDK for Model Context Protocol servers and clients",
+    "defaultBranch": "main",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 25169,
+    "pushedAt": "2026-12-15T21:18:58Z",
+    "createdAt": "2024-09-24T21:01:35Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "mcp",
+     "mcp-client",
+     "mcp-server",
+     "python"
+    ]
+   },
+   "modelcontextprotocol/typescript-sdk": {
+    "id": 862578138,
+    "fullName": "modelcontextprotocol/typescript-sdk",
+    "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
+    "defaultBranch": "main",
+    "language": "TypeScript",
+    "license": null,
+    "stars": 13926,
+    "pushedAt": "2026-12-15T21:13:46Z",
+    "createdAt": "2024-09-24T20:45:31Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "mcp",
+     "mcp-client",
+     "mcp-server",
+     "typescript"
+    ]
+   },
+   "scope-recall/scope-recall-hermes": {
+    "id": 1239699520,
+    "fullName": "scope-recall/scope-recall-hermes",
+    "description": "Local long-term memory for Hermes, Codex, Claude Code, WorkBuddy and dsh agents: one SQLite store, source-backed recall, and tools to inspect, correct or delete what is remembered.",
+    "defaultBranch": "main",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 542,
+    "pushedAt": "2026-12-15T09:27:13Z",
+    "createdAt": "2026-05-15T10:56:00Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "agent",
+     "ai-agent",
+     "ai-memory",
+     "claude-code",
+     "codex",
+     "hermes",
+     "hermes-agent",
+     "hermes-plugin",
+     "hybrid-retrieval",
+     "lancedb",
+     "llm-agent",
+     "mcp",
+     "memory",
+     "memory-plugin",
+     "python",
+     "scope-isolation",
+     "scope-recall",
+     "sqlite",
+     "vector-search"
+    ]
+   },
+   "liliang-cn/cortexdb": {
+    "id": 1033618518,
+    "fullName": "liliang-cn/cortexdb",
+    "description": "Local-first AI agent memory with a knowledge graph, ontology constraints, and traceable reasoning—all in one SQLite file.",
+    "defaultBranch": "main",
+    "language": "Go",
+    "license": "MIT",
+    "stars": 550,
+    "pushedAt": "2026-12-16T03:32:44Z",
+    "createdAt": "2025-08-07T05:15:45Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "agent-memory",
+     "ai-memory",
+     "claude-code",
+     "codex",
+     "embeddings",
+     "full-text-search",
+     "go",
+     "golang",
+     "graphrag",
+     "hindsight",
+     "knowledge-graph",
+     "llm",
+     "mcp",
+     "rag",
+     "rdf",
+     "sparql",
+     "sqlite",
+     "vector-database",
+     "vector-search"
+    ]
+   },
+   "sanjayrohith/Dejavu": {
+    "id": 1313835429,
+    "fullName": "sanjayrohith/Dejavu",
+    "description": "Repository-scoped memory for coding agent's decisions, pitfalls, and handoffs stored in one inspectable SQLite file, so agents continue instead of starting over.",
+    "defaultBranch": "main",
+    "language": "TypeScript",
+    "license": null,
+    "stars": 24,
+    "pushedAt": "2026-08-25T11:25:19Z",
+    "createdAt": "2026-07-27T12:46:05Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "agent-memory",
+     "bun",
+     "cli",
+     "coding-agent",
+     "llm-tools",
+     "mcp",
+     "model-context-protocol",
+     "rag-alternative",
+     "sqlite",
+     "typescript"
+    ]
+   },
+   "buildingjoshbetter/peanut-core": {
+    "id": 1148369029,
+    "fullName": "buildingjoshbetter/peanut-core",
+    "description": "Local-first AI memory system with entity resolution, hybrid search, and personality adaptation",
+    "defaultBranch": "main",
+    "language": "TypeScript",
+    "license": null,
+    "stars": 0,
+    "pushedAt": "2026-02-03T14:05:40Z",
+    "createdAt": "2026-02-02T22:12:08Z",
+    "archived": false,
+    "fork": false,
+    "topics": []
+   },
+   "sqliteai/sqlite-vector": {
+    "id": 961916425,
+    "fullName": "sqliteai/sqlite-vector",
+    "description": "SQLite-Vector is a cross-platform, ultra-efficient SQLite extension that brings vector search capabilities to your embedded database.",
+    "defaultBranch": "main",
+    "language": "C",
+    "license": "Apache-2.0",
+    "stars": 1242,
+    "pushedAt": "2026-11-30T15:04:20Z",
+    "createdAt": "2025-04-07T11:17:59Z",
+    "archived": false,
+    "fork": false,
+    "topics": []
+   },
+   "alibaba/zvec": {
+    "id": 1110443421,
+    "fullName": "alibaba/zvec",
+    "description": "A lightweight, lightning-fast, in-process vector database",
+    "defaultBranch": "main",
+    "language": "C++",
+    "license": "Apache-2.0",
+    "stars": 16356,
+    "pushedAt": "2026-12-16T03:08:34Z",
+    "createdAt": "2025-12-05T07:45:38Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "agent-skills",
+     "db",
+     "embedded",
+     "faiss",
+     "fts",
+     "fulltext-search",
+     "hnsw",
+     "llm-memory",
+     "local",
+     "rag",
+     "search-engine",
+     "semantic-search",
+     "similarity-search",
+     "vector-database",
+     "vector-db"
+    ]
+   },
+   "asg017/sqlite-vec": {
+    "id": 789538509,
+    "fullName": "asg017/sqlite-vec",
+    "description": "A vector search SQLite extension that runs anywhere!",
+    "defaultBranch": "main",
+    "language": "C",
+    "license": "Apache-2.0",
+    "stars": 8303,
+    "pushedAt": "2026-05-18T06:50:45Z",
+    "createdAt": "2024-04-20T20:43:01Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "sqlite",
+     "sqlite-extension"
+    ]
+   },
+   "1yefuwang1/vectorlite": {
+    "id": 701640971,
+    "fullName": "1yefuwang1/vectorlite",
+    "description": "Fast, SQL powered, in-process vector search for any language with an SQLite driver",
+    "defaultBranch": "main",
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "stars": 360,
+    "pushedAt": "2026-12-15T15:25:29Z",
+    "createdAt": "2023-10-07T06:18:07Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "cpp17",
+     "hnsw",
+     "python3",
+     "sqlite3",
+     "vector-database"
+    ]
+   },
+   "buildingjoshbetter/TrueMemory": {
+    "id": 1185711493,
+    "fullName": "buildingjoshbetter/TrueMemory",
+    "description": "The memory your AI should have had from the start. Automatic capture, automatic recall, 100% local. One SQLite file, zero cloud. Works with Claude Code, Claude CLI, Cursor, Codex CLI, Gemini CLI.",
+    "defaultBranch": "main",
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "stars": 385,
+    "pushedAt": "2026-12-11T20:48:28Z",
+    "createdAt": "2026-03-18T21:44:12Z",
+    "archived": false,
+    "fork": false,
+    "topics": [
+     "agent-memory",
+     "ai",
+     "ai-agent",
+     "ai-agents",
+     "ai-memory",
+     "anthropic",
+     "claude",
+     "claude-code",
+     "developer-tools",
+     "embeddings",
+     "generative-ai",
+     "llm",
+     "mcp",
+     "mcp-server",
+     "model-context-protocol",
+     "python",
+     "rag",
+     "semantic-search",
+     "sqlite",
+     "vector-search"
+    ]
+   }
+  }
+ }
+}
